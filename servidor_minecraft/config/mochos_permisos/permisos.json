@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "name": "default",
+      "display": "",
+      "weight": 0,
+      "parents": [],
+      "permissions": {},
+      "prefix": "{chip:user}",
+      "suffix": ""
+    },
+    {
+      "name": "vip",
+      "display": "VIP",
+      "weight": 10,
+      "parents": [
+        "default"
+      ],
+      "permissions": {},
+      "prefix": "{chip:vip}",
+      "suffix": ""
+    },
+    {
+      "name": "vip_plus",
+      "display": "VIP+",
+      "weight": 20,
+      "parents": [
+        "vip"
+      ],
+      "permissions": {},
+      "prefix": "{chip:vip_plus}",
+      "suffix": ""
+    },
+    {
+      "name": "mvp",
+      "display": "MVP",
+      "weight": 30,
+      "parents": [
+        "vip_plus"
+      ],
+      "permissions": {},
+      "prefix": "{chip:mvp}",
+      "suffix": ""
+    },
+    {
+      "name": "builder",
+      "display": "Constructor",
+      "weight": 40,
+      "parents": [
+        "default"
+      ],
+      "permissions": {},
+      "prefix": "{chip:builder}",
+      "suffix": ""
+    },
+    {
+      "name": "helper",
+      "display": "Ayudante",
+      "weight": 50,
+      "parents": [
+        "default"
+      ],
+      "permissions": {},
+      "prefix": "{chip:helper}",
+      "suffix": ""
+    },
+    {
+      "name": "mod",
+      "display": "Moderador",
+      "weight": 60,
+      "parents": [
+        "helper"
+      ],
+      "permissions": {
+        "command.kick": true,
+        "command.tp": true
+      },
+      "prefix": "{chip:mod}",
+      "suffix": ""
+    },
+    {
+      "name": "admin",
+      "display": "Administrador",
+      "weight": 80,
+      "parents": [
+        "mod"
+      ],
+      "permissions": {
+        "mochos_esenciales.admin": true
+      },
+      "prefix": "{chip:admin}",
+      "suffix": ""
+    },
+    {
+      "name": "owner",
+      "display": "Dueño",
+      "weight": 100,
+      "parents": [
+        "admin"
+      ],
+      "permissions": {
+        "*": true
+      },
+      "prefix": "{chip:owner}",
+      "suffix": ""
+    }
+  ],
+  "users": [
+    {
+      "uuid": "eea1cc73-2ca4-3f52-b852-ce4cf1a5e48a",
+      "name": "Foxi_Castillo",
+      "groups": [
+        "admin",
+        "owner"
+      ],
+      "permissions": {},
+      "prefix": "",
+      "suffix": ""
+    }
+  ],
+  "chips": [
+    {
+      "id": "owner",
+      "text": "OWNER",
+      "textColor": "#FFFFFF",
+      "top": "#61AD61",
+      "bottom": "#378837",
+      "border": "#1C461C",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    },
+    {
+      "id": "admin",
+      "text": "ADMIN",
+      "textColor": "#FFFFFF",
+      "top": "#DF595F",
+      "bottom": "#BE2E35",
+      "border": "#61171B",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    },
+    {
+      "id": "mod",
+      "text": "MOD",
+      "textColor": "#FFFFFF",
+      "top": "#5490D2",
+      "bottom": "#296AB0",
+      "border": "#15365A",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    },
+    {
+      "id": "helper",
+      "text": "HELPER",
+      "textColor": "#FFFFFF",
+      "top": "#926FDD",
+      "bottom": "#6B46BC",
+      "border": "#372460",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    },
+    {
+      "id": "builder",
+      "text": "BUILDER",
+      "textColor": "#FFFFFF",
+      "top": "#DF8547",
+      "bottom": "#BE5D1A",
+      "border": "#61300E",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    },
+    {
+      "id": "mvp",
+      "text": "MVP",
+      "textColor": "#FFFFFF",
+      "top": "#CF6EAC",
+      "bottom": "#AC4588",
+      "border": "#582345",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    },
+    {
+      "id": "vip_plus",
+      "text": "VIP+",
+      "textColor": "#FFFFFF",
+      "top": "#40A395",
+      "bottom": "#137E6F",
+      "border": "#0A4039",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    },
+    {
+      "id": "vip",
+      "text": "VIP",
+      "textColor": "#FFFFFF",
+      "top": "#D3B343",
+      "bottom": "#B18F17",
+      "border": "#5A490C",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    },
+    {
+      "id": "user",
+      "text": "USER",
+      "textColor": "#FFFFFF",
+      "top": "#868990",
+      "bottom": "#5E626A",
+      "border": "#303236",
+      "shape": "rounded",
+      "outline": true,
+      "bold": false,
+      "icon": ""
+    }
+  ]
+}

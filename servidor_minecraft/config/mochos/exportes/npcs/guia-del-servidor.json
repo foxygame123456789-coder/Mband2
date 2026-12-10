@@ -1,0 +1,271 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "NPC de interfaz: con clic derecho abre una ventana con páginas, texto en Markdown, imágenes y botones (páginas, pestañas, warps, comandos y enlaces). Edita las páginas con mayús + clic derecho en creativo.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&b&lGuía del servidor",
+  "name_visible": true,
+  "glow": false,
+  "banker": false,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:villager",
+  "profession": "minecraft:librarian",
+  "biome": "minecraft:plains",
+  "server": true,
+  "unlimited": true,
+  "size": 108,
+  "notify": true,
+  "trades": [],
+  "role": "dialog",
+  "dialog": [
+    {
+      "title": "&b¡Bienvenido al servidor!",
+      "text": "# Hola, aventurero 👋\nSoy la **guía del servidor**. Aquí tienes todo lo que puedes hacer sin escribir comandos: el inventario tiene **pestañas a la izquierda** con el mapa, los terrenos, los jugadores, los viajes, la economía, la ayuda y los ajustes.\n\n![Pestañas en el inventario](https://i.imgur.com/RjoYhgv.png)\n\nElige un tema para saber más:",
+      "buttons": [
+        {
+          "label": "Economía",
+          "action": "page",
+          "value": "2",
+          "icon": "mochos_esenciales:ceitil"
+        },
+        {
+          "label": "Viajes y portales",
+          "action": "page",
+          "value": "3",
+          "icon": "minecraft:ender_pearl"
+        },
+        {
+          "label": "Grupos y chat",
+          "action": "page",
+          "value": "4",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "label": "Mapa y terrenos",
+          "action": "page",
+          "value": "5",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "label": "Addons del servidor",
+          "action": "page",
+          "value": "6",
+          "icon": "minecraft:enchanted_book"
+        },
+        {
+          "label": "Reglas y ayuda",
+          "action": "page",
+          "value": "8",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "label": "Cerrar",
+          "action": "close",
+          "icon": "minecraft:barrier"
+        }
+      ]
+    },
+    {
+      "title": "&6Economía",
+      "text": "La moneda es el **{coin}**. Llevas monedas en el inventario y guardas el resto en el **banco**, que agrupa y separa monedas solo.\n\n- **Tienda del servidor**: compra y vende por lotes desde la pestaña Economía.\n- **Comerciantes**: jugadores y NPCs con su propia tienda (Mochos NPCs).\n- **Banqueros** y **comerciantes de experiencia** en el Mercado.\n\n> Consejo: pasa por el *Mercado* para ver los comerciantes del servidor.",
+      "buttons": [
+        {
+          "label": "Abrir Economía",
+          "action": "tab",
+          "value": "economy",
+          "icon": "minecraft:emerald"
+        },
+        {
+          "label": "Ir al Mercado",
+          "action": "warp",
+          "value": "Mercado",
+          "icon": "minecraft:chest"
+        },
+        {
+          "label": "Volver al inicio",
+          "action": "page",
+          "value": "1",
+          "icon": "minecraft:oak_door"
+        }
+      ]
+    },
+    {
+      "title": "&aViajes y portales",
+      "text": "Desde la pestaña **Viajes** puedes ir a tus **casas**, a los **warps** del servidor o pedir viajar con un amigo. Al viajar se abre un **portal** delante de ti: crúzalo caminando, y al otro lado se abre otro para volver.\n\n- Guarda casas y compártelas con tus grupos.\n- Los warps del servidor son públicos.\n- Cada viaje tiene precio y tiempo de espera según el tipo.",
+      "buttons": [
+        {
+          "label": "Abrir Viajes",
+          "action": "tab",
+          "value": "travel",
+          "icon": "minecraft:compass"
+        },
+        {
+          "label": "Ir al Spawn",
+          "action": "warp",
+          "value": "Spawn",
+          "icon": "minecraft:grass_block"
+        },
+        {
+          "label": "Volver al inicio",
+          "action": "page",
+          "value": "1",
+          "icon": "minecraft:oak_door"
+        }
+      ]
+    },
+    {
+      "title": "&dGrupos y chat",
+      "text": "Crea **grupos** con tus amigos: chat del grupo, casas compartidas, la **brújula** arriba de la pantalla con la cabeza de cada miembro y el PvP del grupo.\n\n![Brújula con un miembro del grupo](https://i.imgur.com/Lk0vsdW.png)\n\nEl **chat** tiene pestañas para el chat global, los grupos y los mensajes directos.",
+      "buttons": [
+        {
+          "label": "Abrir Jugadores",
+          "action": "tab",
+          "value": "players",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "label": "Saludar a todos",
+          "action": "command",
+          "value": "me saluda a todos",
+          "icon": "minecraft:bell"
+        },
+        {
+          "label": "Volver al inicio",
+          "action": "page",
+          "value": "1",
+          "icon": "minecraft:oak_door"
+        }
+      ]
+    },
+    {
+      "title": "&eMapa y terrenos",
+      "text": "Con **Diorama** el inventario tiene un **mapa** con lo que exploraste tú y tus grupos, y los waypoints públicos del servidor.\n\nEn **Terrenos** reclamas chunks para proteger tus construcciones y eliges quién puede construir, abrir cofres o pelear en ellos.",
+      "buttons": [
+        {
+          "label": "Abrir Mapa",
+          "action": "tab",
+          "value": "map",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "label": "Abrir Terrenos",
+          "action": "tab",
+          "value": "claims",
+          "icon": "minecraft:shield"
+        },
+        {
+          "label": "Volver al inicio",
+          "action": "page",
+          "value": "1",
+          "icon": "minecraft:oak_door"
+        }
+      ]
+    },
+    {
+      "title": "&bAddons del servidor (1/2)",
+      "text": "- **Trabajos**: gana {coins} y niveles minando, talando, cultivando o pescando.\n- **Misiones**: árboles de misiones con historia y recompensas.\n- **Tareas**: tu lista de pendientes, fijable en pantalla.\n- **Ranking**: podios de los más ricos, los que más venden, compran o juegan.\n- **Anuncios**: tablones para publicar anuncios de tu tienda o tu grupo.\n- **Forja**: crea objetos con modelos propios.\n\n![Árbol de misiones](https://i.imgur.com/gyBE6VZ.png)\n\n*Los botones solo abren las pestañas de los addons instalados.*",
+      "buttons": [
+        {
+          "label": "Trabajos",
+          "action": "tab",
+          "value": "mochos_trabajos:jobs",
+          "icon": "minecraft:iron_pickaxe"
+        },
+        {
+          "label": "Misiones",
+          "action": "tab",
+          "value": "mochos_misiones:missions",
+          "icon": "minecraft:map"
+        },
+        {
+          "label": "Tareas",
+          "action": "tab",
+          "value": "mochos_tareas:tasks",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "label": "Ranking",
+          "action": "tab",
+          "value": "mochos_ranking:ranking",
+          "icon": "minecraft:gold_ingot"
+        },
+        {
+          "label": "Anuncios",
+          "action": "tab",
+          "value": "mochos_anuncios:ads",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "label": "Forja",
+          "action": "tab",
+          "value": "mochos_forja:forge",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "label": "Más addons",
+          "action": "page",
+          "value": "7",
+          "icon": "minecraft:arrow"
+        },
+        {
+          "label": "Volver al inicio",
+          "action": "page",
+          "value": "1",
+          "icon": "minecraft:oak_door"
+        }
+      ]
+    },
+    {
+      "title": "&bAddons del servidor (2/2)",
+      "text": "- **NPCs**: comerciantes de jugadores, banqueros, aldeanos, guías como yo y **misiones aleatorias** con recompensas de colores: gris, verde, azul, morado y dorado.\n- **Apariencia**: tu propia skin SD o HD.\n- **Acciones**: rueda de acciones rápidas.\n- **Tiempo**: tiempo de juego por día.\n- **Recursos**: el paquete de recursos del servidor.\n- **Mapa web**: el mapa del servidor en el navegador.\n- **Tablist**: una lista de jugadores nueva.\n\n![Comerciantes de ejemplo](https://i.imgur.com/2t7ezy2.png)",
+      "buttons": [
+        {
+          "label": "Addons (1/2)",
+          "action": "page",
+          "value": "6",
+          "icon": "minecraft:arrow"
+        },
+        {
+          "label": "Volver al inicio",
+          "action": "page",
+          "value": "1",
+          "icon": "minecraft:oak_door"
+        }
+      ]
+    },
+    {
+      "title": "&cReglas y ayuda",
+      "text": "# Reglas del servidor (ejemplo)\n1. Respeta a todos los jugadores.\n2. Nada de trampas ni mods de ventaja.\n3. No destruyas ni robes construcciones ajenas: reclama tus terrenos.\n4. El PvP solo donde está permitido.\n\nLas páginas de **Ayuda** del servidor tienen más guías. ¿Dudas? Escribe a un administrador.",
+      "buttons": [
+        {
+          "label": "Abrir Ayuda",
+          "action": "tab",
+          "value": "help",
+          "icon": "minecraft:book"
+        },
+        {
+          "label": "Web del servidor",
+          "action": "url",
+          "value": "https://example.com",
+          "icon": "minecraft:paper"
+        },
+        {
+          "label": "Visión nocturna (1 min)",
+          "action": "command",
+          "value": "effect give {player} minecraft:night_vision 60",
+          "icon": "minecraft:golden_carrot",
+          "console": true
+        },
+        {
+          "label": "Volver al inicio",
+          "action": "page",
+          "value": "1",
+          "icon": "minecraft:oak_door"
+        }
+      ]
+    }
+  ]
+}

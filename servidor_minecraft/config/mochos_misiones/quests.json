@@ -1,0 +1,2302 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "inicio",
+      "title": "Primeros pasos",
+      "description": "Sobrevive tu primer día: madera, herramientas, comida y un techo.",
+      "icon": "minecraft:oak_sapling",
+      "color": "#5BE07F"
+    },
+    {
+      "id": "hierro",
+      "title": "La edad del hierro",
+      "description": "Mina, funde y equípate. El hierro es la base de casi todo.",
+      "icon": "minecraft:iron_ingot",
+      "color": "#C8C8D0"
+    },
+    {
+      "id": "diamantes",
+      "title": "Diamantes",
+      "description": "Baja a las profundidades y consigue el material más valioso.",
+      "icon": "minecraft:diamond",
+      "color": "#4EE0E0"
+    },
+    {
+      "id": "nether",
+      "title": "El Nether",
+      "description": "Una dimensión de fuego y lava donde están las varas de blaze que necesitas.",
+      "icon": "minecraft:netherrack",
+      "color": "#E0503C"
+    },
+    {
+      "id": "ojo",
+      "title": "El ojo del End",
+      "description": "Fabrica ojos de ender y encuentra la fortaleza donde está el portal.",
+      "icon": "minecraft:ender_eye",
+      "color": "#30C090"
+    },
+    {
+      "id": "dragon",
+      "title": "El Dragón",
+      "description": "El jefe final del juego… y lo que hay después.",
+      "icon": "minecraft:dragon_head",
+      "color": "#B57BFF"
+    },
+    {
+      "id": "aldeas",
+      "title": "Granjas y aldeas",
+      "description": "Comida sin fin, animales y comercio con los aldeanos.",
+      "icon": "minecraft:emerald",
+      "color": "#40D070"
+    },
+    {
+      "id": "magia",
+      "title": "Encantamientos y pociones",
+      "description": "Mejora tu equipo y prepara pociones para cada peligro.",
+      "icon": "minecraft:enchanting_table",
+      "color": "#A060FF"
+    },
+    {
+      "id": "jefes",
+      "title": "Jefes y desafíos",
+      "description": "Los enemigos más duros del juego, para cuando quieras más.",
+      "icon": "minecraft:wither_skeleton_skull",
+      "color": "#707080"
+    },
+    {
+      "id": "mundo",
+      "title": "Explora el mundo",
+      "description": "Biomas, estructuras y lugares lejanos.",
+      "icon": "minecraft:compass",
+      "color": "#50A0E0"
+    },
+    {
+      "id": "oficios",
+      "title": "Oficios",
+      "description": "Con Mochos Trabajos: elige un oficio y gana dinero con lo que ya haces.",
+      "icon": "minecraft:iron_pickaxe",
+      "color": "#F0B43C"
+    },
+    {
+      "id": "01",
+      "title": "Guerra interna",
+      "description": "",
+      "icon": "armageddon_mod:calamitous_core",
+      "color": "#FF5D73",
+      "hidden": true
+    }
+  ],
+  "quests": [
+    {
+      "id": "madera",
+      "chapter": "inicio",
+      "title": "Golpea un árbol",
+      "description": "Todo empieza con madera. Mantén pulsado el clic izquierdo sobre un tronco hasta romperlo.\nConsejo: los troncos se convierten en tablones en tu cuadrícula de crafteo del inventario.",
+      "icon": "minecraft:oak_log",
+      "x": 0,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "#minecraft:logs",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:apple",
+          "count": 3
+        },
+        {
+          "type": "xp",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "mesa",
+      "chapter": "inicio",
+      "title": "La mesa de trabajo",
+      "description": "Con 4 tablones haces una mesa de trabajo: te da una cuadrícula de 3x3 para recetas más grandes.",
+      "icon": "minecraft:crafting_table",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "madera"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:crafting_table",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:stick",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "herramientas_madera",
+      "chapter": "inicio",
+      "title": "Herramientas de madera",
+      "description": "Un pico de madera te permite picar piedra. Un hacha corta madera más rápido.",
+      "icon": "minecraft:wooden_pickaxe",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "mesa"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:wooden_pickaxe",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "#minecraft:axes",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "id": "piedra",
+      "chapter": "inicio",
+      "title": "Edad de piedra",
+      "description": "Pica piedra: es el material de tus primeras herramientas de verdad y de tu horno.",
+      "icon": "minecraft:cobblestone",
+      "x": 3,
+      "y": 1,
+      "requires": [
+        "herramientas_madera"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:cobblestone",
+          "count": 32
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:torch",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "id": "herramientas_piedra",
+      "chapter": "inicio",
+      "title": "Herramientas de piedra",
+      "description": "Las herramientas de piedra duran más y el pico de piedra puede picar hierro.",
+      "icon": "minecraft:stone_pickaxe",
+      "x": 4,
+      "y": 0,
+      "requires": [
+        "piedra"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:stone_pickaxe",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:stone_sword",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 20
+        },
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "horno",
+      "chapter": "inicio",
+      "title": "Fuego y horno",
+      "description": "Con 8 de piedra haces un horno. Cocina comida y funde minerales. Sin carbón puedes quemar troncos para hacer carbón vegetal.",
+      "icon": "minecraft:furnace",
+      "x": 4,
+      "y": 2,
+      "requires": [
+        "piedra"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:furnace",
+          "count": 1
+        },
+        {
+          "type": "smelt",
+          "target": "*",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:coal",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "comida",
+      "chapter": "inicio",
+      "title": "Algo que comer",
+      "description": "Si la barra de hambre baja, dejas de regenerar vida. La carne cocinada llena mucho más que la cruda.",
+      "icon": "minecraft:cooked_beef",
+      "x": 1,
+      "y": 3,
+      "requires": [
+        "madera"
+      ],
+      "objectives": [
+        {
+          "type": "eat",
+          "target": "*",
+          "count": 5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:bread",
+          "count": 6
+        },
+        {
+          "type": "xp",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "refugio",
+      "chapter": "inicio",
+      "title": "Un techo",
+      "description": "La primera noche trae monstruos. Construye un refugio con puerta y antorchas: los monstruos aparecen en la oscuridad.",
+      "icon": "minecraft:oak_door",
+      "x": 2,
+      "y": 3,
+      "requires": [
+        "madera"
+      ],
+      "objectives": [
+        {
+          "type": "place",
+          "target": "*",
+          "count": 64
+        },
+        {
+          "type": "craft",
+          "target": "#minecraft:doors",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:torch",
+          "count": 16
+        },
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "cama",
+      "chapter": "inicio",
+      "title": "Dulces sueños",
+      "description": "Una cama (3 lana y 3 tablones) pasa la noche y guarda tu punto de reaparición. Las ovejas dan lana: esquílalas o derrótalas.",
+      "icon": "minecraft:red_bed",
+      "x": 3,
+      "y": 3,
+      "requires": [
+        "refugio"
+      ],
+      "objectives": [
+        {
+          "type": "stat",
+          "target": "minecraft:sleep_in_bed",
+          "count": 1,
+          "label": "Duerme en una cama"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 30
+        },
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "antorchas",
+      "chapter": "inicio",
+      "title": "Luz en la oscuridad",
+      "description": "Carbón y palos hacen antorchas. Ilumina tu casa y tus minas.",
+      "icon": "minecraft:torch",
+      "x": 5,
+      "y": 2,
+      "requires": [
+        "horno"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:torch",
+          "count": 32
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:lantern",
+          "count": 2
+        },
+        {
+          "type": "xp",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "id": "mineral_hierro",
+      "chapter": "hierro",
+      "title": "Mineral de hierro",
+      "description": "El hierro aparece en cuevas y montañas, como piedra con manchas color melocotón. Necesitas al menos un pico de piedra.",
+      "icon": "minecraft:iron_ore",
+      "x": 0,
+      "y": 1,
+      "requires": [
+        "herramientas_piedra"
+      ],
+      "objectives": [
+        {
+          "type": "break",
+          "target": "#minecraft:iron_ores",
+          "count": 12
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 30
+        },
+        {
+          "type": "job_xp",
+          "target": "minero",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "lingotes",
+      "chapter": "hierro",
+      "title": "Fundición",
+      "description": "Funde el hierro en bruto en el horno para conseguir lingotes.",
+      "icon": "minecraft:iron_ingot",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "mineral_hierro",
+        "horno"
+      ],
+      "objectives": [
+        {
+          "type": "smelt",
+          "target": "minecraft:iron_ingot",
+          "count": 16
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:coal",
+          "count": 16
+        },
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "herramientas_hierro",
+      "chapter": "hierro",
+      "title": "Herramientas de hierro",
+      "description": "El pico de hierro puede picar oro, redstone y diamantes.",
+      "icon": "minecraft:iron_pickaxe",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "lingotes"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:iron_pickaxe",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_sword",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 50
+        },
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "armadura_hierro",
+      "chapter": "hierro",
+      "title": "Armadura de hierro",
+      "description": "Con armadura completa resistes mucho más. Prepárate bien antes de viajar al Nether.",
+      "icon": "minecraft:iron_chestplate",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "lingotes"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:iron_helmet",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_chestplate",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_leggings",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_boots",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 80
+        },
+        {
+          "type": "xp",
+          "count": 50
+        }
+      ],
+      "locks": [
+        {
+          "type": "dimension",
+          "target": "minecraft:the_nether"
+        }
+      ]
+    },
+    {
+      "id": "escudo",
+      "chapter": "hierro",
+      "title": "Escudo",
+      "description": "Un escudo (clic derecho) bloquea flechas y golpes, incluso la explosión de un creeper.",
+      "icon": "minecraft:shield",
+      "x": 3,
+      "y": 2,
+      "requires": [
+        "armadura_hierro"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:shield",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "cubo",
+      "chapter": "hierro",
+      "title": "Agua y lava",
+      "description": "Un cubo lleva agua o lava. El agua te salva de caídas y apaga el fuego; agua sobre lava crea obsidiana.",
+      "icon": "minecraft:water_bucket",
+      "x": 3,
+      "y": 0,
+      "requires": [
+        "herramientas_hierro"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:bucket",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:water_bucket",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "monstruos",
+      "chapter": "hierro",
+      "title": "Cazador de la noche",
+      "description": "Zombis, esqueletos y creepers: los monstruos dan materiales útiles (huesos, pólvora, cuerda).",
+      "icon": "minecraft:iron_sword",
+      "x": 4,
+      "y": 1,
+      "requires": [
+        "herramientas_hierro"
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:zombie",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:skeleton",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:creeper",
+          "count": 3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:arrow",
+          "count": 32
+        },
+        {
+          "type": "money",
+          "count": 60
+        },
+        {
+          "type": "xp",
+          "count": 40
+        },
+        {
+          "type": "job_xp",
+          "target": "cazador",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "chapter": "hierro",
+      "title": "Arco y flechas",
+      "description": "Un arco te deja atacar de lejos: imprescindible para el Dragón.",
+      "icon": "minecraft:bow",
+      "x": 5,
+      "y": 1,
+      "requires": [
+        "monstruos"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:bow",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:arrow",
+          "count": 32
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "profundidades",
+      "chapter": "diamantes",
+      "title": "Las profundidades",
+      "description": "Los diamantes abundan cerca de Y -58. La pizarra profunda marca que estás cerca. Lleva antorchas, comida y un cubo de agua por si encuentras lava.",
+      "icon": "minecraft:deepslate",
+      "x": 0,
+      "y": 1,
+      "requires": [
+        "herramientas_hierro"
+      ],
+      "objectives": [
+        {
+          "type": "break",
+          "target": "#minecraft:deepslate_ore_replaceables",
+          "count": 64
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:torch",
+          "count": 32
+        },
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "diamante",
+      "chapter": "diamantes",
+      "title": "¡Diamantes!",
+      "description": "Pícalos con pico de hierro o mejor. Consejo: un pico con Fortuna saca más.",
+      "icon": "minecraft:diamond",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "profundidades"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:diamond",
+          "count": 5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 150
+        },
+        {
+          "type": "xp",
+          "count": 80
+        },
+        {
+          "type": "job_xp",
+          "target": "minero",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "id": "pico_diamante",
+      "chapter": "diamantes",
+      "title": "Pico de diamante",
+      "description": "El único pico que puede picar obsidiana.",
+      "icon": "minecraft:diamond_pickaxe",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "diamante"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_pickaxe",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "id": "obsidiana",
+      "chapter": "diamantes",
+      "title": "Obsidiana",
+      "description": "Echa agua sobre lava quieta para crear obsidiana y pícala con el pico de diamante. Necesitas 10 para un portal al Nether.",
+      "icon": "minecraft:obsidian",
+      "x": 3,
+      "y": 0,
+      "requires": [
+        "pico_diamante"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:obsidian",
+          "count": 10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:flint_and_steel",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "id": "espada_diamante",
+      "chapter": "diamantes",
+      "title": "Filo de diamante",
+      "description": "Una espada de diamante hace mucho más daño. Te vendrá bien contra el Dragón.",
+      "icon": "minecraft:diamond_sword",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "diamante"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_sword",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "armadura_diamante",
+      "chapter": "diamantes",
+      "title": "Armadura de diamante",
+      "description": "La mejor protección antes de la netherita. Opcional, pero muy recomendable para el End.",
+      "icon": "minecraft:diamond_chestplate",
+      "x": 3,
+      "y": 2,
+      "requires": [
+        "espada_diamante"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_helmet",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_chestplate",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_leggings",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_boots",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 200
+        },
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "portal",
+      "chapter": "nether",
+      "title": "El portal",
+      "description": "Coloca la obsidiana en un marco de 4x5 (las esquinas no hacen falta) y enciéndelo con el mechero.",
+      "icon": "minecraft:obsidian",
+      "x": 0,
+      "y": 1,
+      "requires": [
+        "obsidiana"
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "target": "minecraft:the_nether",
+          "count": 1,
+          "label": "Entra al Nether"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:golden_carrot",
+          "count": 8
+        },
+        {
+          "type": "money",
+          "count": 100
+        },
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "oro",
+      "chapter": "nether",
+      "title": "Amigos de oro",
+      "description": "Los piglins te atacan salvo que lleves una pieza de armadura de oro. Lánzales lingotes de oro y te darán cosas a cambio (¡incluidas perlas de ender!).",
+      "icon": "minecraft:golden_helmet",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "portal"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "#minecraft:piglin_loved",
+          "count": 1,
+          "label": "Craftea algo de oro"
+        },
+        {
+          "type": "item",
+          "target": "minecraft:gold_ingot",
+          "count": 16
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "fortaleza",
+      "chapter": "nether",
+      "title": "La fortaleza del Nether",
+      "description": "Las fortalezas son de ladrillo oscuro. Busca en una sola dirección: suelen estar en franjas norte-sur.",
+      "icon": "minecraft:nether_bricks",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "portal"
+      ],
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:nether/find_fortress",
+          "count": 1,
+          "label": "Encuentra una fortaleza"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 100
+        },
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "blazes",
+      "chapter": "nether",
+      "title": "Varas de blaze",
+      "description": "Los blazes aparecen junto a sus jaulas en la fortaleza. Disparan bolas de fuego: una poción de resistencia al fuego ayuda. Necesitas varas para los ojos de ender.",
+      "icon": "minecraft:blaze_rod",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "fortaleza"
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:blaze",
+          "count": 6
+        },
+        {
+          "type": "item",
+          "target": "minecraft:blaze_rod",
+          "count": 7
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:golden_apple",
+          "count": 2
+        },
+        {
+          "type": "money",
+          "count": 150
+        },
+        {
+          "type": "xp",
+          "count": 100
+        },
+        {
+          "type": "job_xp",
+          "target": "cazador",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "verruga",
+      "chapter": "nether",
+      "title": "Verrugas del Nether",
+      "description": "Crecen sobre arena de almas en las fortalezas. Son la base de casi todas las pociones.",
+      "icon": "minecraft:nether_wart",
+      "x": 2,
+      "y": 3,
+      "requires": [
+        "fortaleza"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:nether_wart",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "bastion",
+      "chapter": "nether",
+      "title": "Restos de bastión",
+      "description": "Los bastiones guardan tesoros… y piglins brutos. Ve bien equipado.",
+      "icon": "minecraft:gilded_blackstone",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "oro"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:nether/find_bastion",
+          "count": 1,
+          "label": "Encuentra un bastión"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 100
+        },
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "netherita",
+      "chapter": "nether",
+      "title": "Netherita",
+      "description": "Los restos ancestrales están muy hondo en el Nether (cerca de Y 15). Funde 4 chatarras con 4 de oro.",
+      "icon": "minecraft:netherite_ingot",
+      "x": 3,
+      "y": 0,
+      "requires": [
+        "bastion"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:netherite_ingot",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "perlas",
+      "chapter": "ojo",
+      "title": "Perlas de ender",
+      "description": "Los endermans las sueltan (no los mires a los ojos… o sí, si estás listo). Los piglins también las dan al comerciar con oro.",
+      "icon": "minecraft:ender_pearl",
+      "x": 0,
+      "y": 0,
+      "requires": [
+        "herramientas_hierro"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:ender_pearl",
+          "count": 12
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:enderman",
+          "count": 3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 100
+        },
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "polvo",
+      "chapter": "ojo",
+      "title": "Polvo de blaze",
+      "description": "Cada vara de blaze da 2 de polvo.",
+      "icon": "minecraft:blaze_powder",
+      "x": 0,
+      "y": 2,
+      "requires": [
+        "blazes"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:blaze_powder",
+          "count": 12
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "ojos",
+      "chapter": "ojo",
+      "title": "Ojos de ender",
+      "description": "Perla + polvo de blaze = ojo de ender. Necesitarás unos 12 para activar el portal (algunos se rompen al lanzarlos).",
+      "icon": "minecraft:ender_eye",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "perlas",
+        "polvo"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:ender_eye",
+          "count": 12
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ],
+      "locks": [
+        {
+          "type": "dimension",
+          "target": "minecraft:the_end"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza_end",
+      "chapter": "ojo",
+      "title": "Sigue al ojo",
+      "description": "Lanza un ojo (clic derecho): vuela hacia la fortaleza. Cuando baje en vez de avanzar, cava: estás encima.",
+      "icon": "minecraft:stone_bricks",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "ojos"
+      ],
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:story/follow_ender_eye",
+          "count": 1,
+          "label": "Encuentra la fortaleza"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 150
+        },
+        {
+          "type": "xp",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "id": "portal_end",
+      "chapter": "ojo",
+      "title": "El portal del End",
+      "description": "Pon un ojo en cada marco vacío del portal. Antes de saltar: cama no (¡explota!), lleva bloques, comida, arco, flechas y agua.",
+      "icon": "minecraft:end_portal_frame",
+      "x": 3,
+      "y": 1,
+      "requires": [
+        "fortaleza_end"
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "target": "minecraft:the_end",
+          "count": 1,
+          "label": "Entra al End"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "preparacion",
+      "chapter": "dragon",
+      "title": "Preparación",
+      "description": "Destruye los cristales del End de las torres con flechas: curan al dragón. Algunos están en jaulas: sube con bloques.",
+      "icon": "minecraft:arrow",
+      "x": 0,
+      "y": 1,
+      "requires": [
+        "portal_end"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:arrow",
+          "count": 64
+        },
+        {
+          "type": "item",
+          "target": "minecraft:bow",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "matar_dragon",
+      "chapter": "dragon",
+      "title": "El Dragón del End",
+      "description": "Cuando se pose en el portal del centro, golpéalo con todo. Cuidado con su aliento morado.",
+      "icon": "minecraft:dragon_head",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "preparacion"
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:ender_dragon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:enchanted_golden_apple",
+          "count": 1
+        },
+        {
+          "type": "money",
+          "count": 2000
+        },
+        {
+          "type": "xp",
+          "count": 1000
+        }
+      ]
+    },
+    {
+      "id": "huevo",
+      "chapter": "dragon",
+      "title": "El huevo del dragón",
+      "description": "Tras la batalla, el huevo queda sobre el portal. No se puede picar: empújalo con un pistón o rompe el bloque de debajo con una antorcha preparada.",
+      "icon": "minecraft:dragon_egg",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "matar_dragon"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:dragon_egg",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 500
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "ciudad_end",
+      "chapter": "dragon",
+      "title": "Ciudades del End",
+      "description": "Lanza una perla a la entrada que aparece tras matar al dragón: lleva a islas lejanas con ciudades.",
+      "icon": "minecraft:purpur_block",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "matar_dragon"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:end/find_end_city",
+          "count": 1,
+          "label": "Encuentra una ciudad del End"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "elitros",
+      "chapter": "dragon",
+      "title": "Élitros",
+      "description": "Los barcos del End guardan unos élitros: alas para planear. Con cohetes, vuelas.",
+      "icon": "minecraft:elytra",
+      "x": 3,
+      "y": 2,
+      "requires": [
+        "ciudad_end"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:elytra",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:firework_rocket",
+          "count": 32
+        },
+        {
+          "type": "money",
+          "count": 500
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "cultivos",
+      "chapter": "aldeas",
+      "title": "Agricultura",
+      "description": "Ara la tierra con una azada junto al agua y planta semillas. El pan sale del trigo.",
+      "icon": "minecraft:wheat",
+      "x": 0,
+      "y": 1,
+      "requires": [
+        "mesa"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:wheat",
+          "count": 32
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:bone_meal",
+          "count": 16
+        },
+        {
+          "type": "xp",
+          "count": 30
+        },
+        {
+          "type": "job_xp",
+          "target": "granjero",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "animales",
+      "chapter": "aldeas",
+      "title": "Ganadería",
+      "description": "Dale de comer a dos animales iguales para que tengan una cría.",
+      "icon": "minecraft:wheat",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "cultivos"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "stat",
+          "target": "minecraft:animals_bred",
+          "count": 5,
+          "label": "Cría 5 animales"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:lead",
+          "count": 2
+        },
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "mascota",
+      "chapter": "aldeas",
+      "title": "Un amigo fiel",
+      "description": "Doma un lobo con huesos o un gato con pescado crudo.",
+      "icon": "minecraft:bone",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "cultivos"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:husbandry/tame_an_animal",
+          "count": 1,
+          "label": "Doma un animal"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:name_tag",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "comercio",
+      "chapter": "aldeas",
+      "title": "Comerciante",
+      "description": "Los aldeanos con oficio comercian esmeraldas. Pon un bloque de trabajo cerca de un aldeano sin oficio para darle uno (atril = bibliotecario, ¡libros encantados!).",
+      "icon": "minecraft:emerald",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "cultivos"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "stat",
+          "target": "minecraft:traded_with_villager",
+          "count": 5,
+          "label": "Comercia 5 veces con aldeanos"
+        },
+        {
+          "type": "item",
+          "target": "minecraft:emerald",
+          "count": 5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 100
+        },
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "pesca",
+      "chapter": "aldeas",
+      "title": "Paciencia de pescador",
+      "description": "Una caña de pescar (palos y cuerda) da pescado… y a veces tesoros.",
+      "icon": "minecraft:fishing_rod",
+      "x": 0,
+      "y": 3,
+      "requires": [
+        "madera"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "stat",
+          "target": "minecraft:fish_caught",
+          "count": 10,
+          "label": "Pesca 10 veces"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:cooked_cod",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "count": 30
+        },
+        {
+          "type": "job_xp",
+          "target": "pescador",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "heroe",
+      "chapter": "aldeas",
+      "title": "Héroe de la aldea",
+      "description": "Con el efecto Mal presagio (de los capitanes saqueadores), entra a una aldea: empieza una invasión. Gánala.",
+      "icon": "minecraft:white_banner",
+      "x": 3,
+      "y": 1,
+      "requires": [
+        "comercio",
+        "armadura_hierro"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/hero_of_the_village",
+          "count": 1,
+          "label": "Defiende una aldea de una invasión"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:totem_of_undying",
+          "count": 1
+        },
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "mesa_encantamientos",
+      "chapter": "magia",
+      "title": "Mesa de encantamientos",
+      "description": "Libro, 2 diamantes y 4 de obsidiana. Encanta con niveles de experiencia y lapislázuli.",
+      "icon": "minecraft:enchanting_table",
+      "x": 0,
+      "y": 1,
+      "requires": [
+        "obsidiana"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:enchanting_table",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:lapis_lazuli",
+          "count": 16
+        },
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "encantar",
+      "chapter": "magia",
+      "title": "Primer encantamiento",
+      "description": "Encanta cualquier herramienta o arma.",
+      "icon": "minecraft:enchanted_book",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "mesa_encantamientos"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "stat",
+          "target": "minecraft:enchant_item",
+          "count": 3,
+          "label": "Encanta 3 objetos"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "id": "biblioteca",
+      "chapter": "magia",
+      "title": "Nivel 30",
+      "description": "Rodea la mesa con 15 estanterías (dejando un hueco de aire) para los mejores encantamientos.",
+      "icon": "minecraft:bookshelf",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "mesa_encantamientos"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:bookshelf",
+          "count": 15
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "yunque",
+      "chapter": "magia",
+      "title": "El yunque",
+      "description": "Combina libros encantados con tu equipo y repáralo.",
+      "icon": "minecraft:anvil",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "encantar"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:anvil",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "alquimia",
+      "chapter": "magia",
+      "title": "Alquimia",
+      "description": "Un soporte para pociones (vara de blaze + piedra). Agua + verruga = poción rara, la base de casi todo.",
+      "icon": "minecraft:brewing_stand",
+      "x": 1,
+      "y": 3,
+      "requires": [
+        "blazes"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:brewing_stand",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:nether_wart",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "id": "resistencia_fuego",
+      "chapter": "magia",
+      "title": "Resistencia al fuego",
+      "description": "Poción rara + crema de magma = resistencia al fuego. ¡La lava ya no te mata!",
+      "icon": "minecraft:magma_cream",
+      "x": 2,
+      "y": 3,
+      "requires": [
+        "alquimia"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:magma_cream",
+          "count": 2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "guardian",
+      "chapter": "jefes",
+      "title": "El guardián anciano",
+      "description": "Los monumentos oceánicos tienen 3 guardianes ancianos que causan fatiga minera. Lleva pociones de respiración acuática.",
+      "icon": "minecraft:prismarine_shard",
+      "x": 0,
+      "y": 0,
+      "requires": [
+        "armadura_hierro"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:elder_guardian",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:sponge",
+          "count": 4
+        },
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "calaveras",
+      "chapter": "jefes",
+      "title": "Tres calaveras",
+      "description": "Los esqueletos wither de las fortalezas a veces sueltan su calavera. Necesitas 3.",
+      "icon": "minecraft:wither_skeleton_skull",
+      "x": 0,
+      "y": 2,
+      "requires": [
+        "fortaleza"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:wither_skeleton_skull",
+          "count": 3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "wither",
+      "chapter": "jefes",
+      "title": "El Wither",
+      "description": "4 de arena de almas en T y las 3 calaveras encima. ¡Hazlo lejos de casa! Suelta una estrella del Nether.",
+      "icon": "minecraft:nether_star",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "calaveras"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:wither",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1500
+        },
+        {
+          "type": "xp",
+          "count": 800
+        }
+      ]
+    },
+    {
+      "id": "faro",
+      "chapter": "jefes",
+      "title": "Un faro",
+      "description": "La estrella del Nether hace un faro: efectos para toda tu base.",
+      "icon": "minecraft:beacon",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "wither"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:beacon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "camaras",
+      "chapter": "jefes",
+      "title": "Cámaras de desafío",
+      "description": "Bajo tierra hay cámaras de cobre con generadores de desafío y breezes.",
+      "icon": "minecraft:trial_key",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "herramientas_hierro"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:breeze",
+          "count": 3
+        },
+        {
+          "type": "item",
+          "target": "minecraft:trial_key",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "ciudad_antigua",
+      "chapter": "jefes",
+      "title": "La ciudad antigua",
+      "description": "En la oscuridad profunda, bajo las montañas, hay ciudades en ruinas llenas de sculk. Camina agachado: los chilladores llaman al Warden.",
+      "icon": "minecraft:sculk_catalyst",
+      "x": 0,
+      "y": 4,
+      "requires": [
+        "herramientas_hierro"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:ancient_city",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:echo_shard",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "warden",
+      "chapter": "jefes",
+      "title": "El Warden",
+      "description": "Es ciego, te encuentra por el ruido y el olfato, y golpea a través de los escudos. Mejor esquivarlo... pero si quieres el desafío: armadura de netherite, pociones de fuerza y arcos.",
+      "icon": "minecraft:sculk_shrieker",
+      "x": 1,
+      "y": 4,
+      "requires": [
+        "ciudad_antigua"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:warden",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:netherite_upgrade_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "money",
+          "count": 2500
+        },
+        {
+          "type": "xp",
+          "count": 1200
+        }
+      ]
+    },
+    {
+      "id": "sigilo",
+      "chapter": "jefes",
+      "title": "Sigilo",
+      "description": "Agáchate junto a un sensor o un chillador de sculk sin que te detecte.",
+      "icon": "minecraft:sculk_sensor",
+      "x": 2,
+      "y": 4,
+      "requires": [
+        "ciudad_antigua"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/avoid_vibration",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "lejos",
+      "chapter": "mundo",
+      "title": "Más allá del horizonte",
+      "description": "Aléjate 1.000 bloques del punto de aparición. Un mapa o una brújula ayudan a volver.",
+      "icon": "minecraft:compass",
+      "x": 0,
+      "y": 1,
+      "requires": [
+        "herramientas_piedra"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "distance",
+          "count": 1000
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:map",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "id": "biomas",
+      "chapter": "mundo",
+      "title": "Turista",
+      "description": "Cada bioma tiene sus recursos. Visita estos tres.",
+      "icon": "minecraft:sand",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "lejos"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:desert",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "#minecraft:is_jungle",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "#minecraft:is_ocean",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 150
+        },
+        {
+          "type": "xp",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "id": "montana",
+      "chapter": "mundo",
+      "title": "La cima",
+      "description": "Sube a una montaña nevada.",
+      "icon": "minecraft:snow_block",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "lejos"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "#minecraft:is_mountain",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "muy_lejos",
+      "chapter": "mundo",
+      "title": "Nómada",
+      "description": "Aléjate 5.000 bloques del punto de aparición.",
+      "icon": "minecraft:filled_map",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "biomas"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "distance",
+          "count": 5000
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "caminante",
+      "chapter": "mundo",
+      "title": "Caminante",
+      "description": "Camina 100 km en total (se cuenta desde que empezaste a jugar).",
+      "icon": "minecraft:leather_boots",
+      "x": 3,
+      "y": 1,
+      "requires": [
+        "lejos"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "stat",
+          "target": "minecraft:walk_one_cm",
+          "count": 10000000,
+          "label": "Camina 100 km"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "oficio",
+      "chapter": "oficios",
+      "title": "Un oficio",
+      "description": "Abre la pestaña Trabajos del inventario y únete a uno. Subes de nivel trabajando.",
+      "icon": "minecraft:iron_pickaxe",
+      "x": 0,
+      "y": 1,
+      "requires": [
+        "madera"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "job_level",
+          "target": "*",
+          "count": 2,
+          "label": "Llega a nivel 2 en un trabajo"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 100
+        },
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "oficio_10",
+      "chapter": "oficios",
+      "title": "Oficial",
+      "description": "Las ventajas de los trabajos se desbloquean al subir de nivel.",
+      "icon": "minecraft:golden_pickaxe",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "oficio"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "job_level",
+          "target": "*",
+          "count": 10,
+          "label": "Llega a nivel 10 en un trabajo"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "oficio_25",
+      "chapter": "oficios",
+      "title": "Maestro artesano",
+      "description": "Solo los más constantes llegan hasta aquí.",
+      "icon": "minecraft:diamond_pickaxe",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "oficio_10"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "job_level",
+          "target": "*",
+          "count": 25,
+          "label": "Llega a nivel 25 en un trabajo"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1500
+        },
+        {
+          "type": "xp",
+          "count": 300
+        }
+      ]
+    },
+    {
+      "id": "mision_1",
+      "chapter": "01",
+      "title": "Los Muertos Regresan",
+      "description": "",
+      "icon": "butchery:drained_zombie_corpse",
+      "x": 0,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:zombie",
+          "count": 35
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "mochos_esenciales:bolsa_ceitiles",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

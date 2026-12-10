@@ -1,0 +1,296 @@
+{
+  "mochos": "server_shop",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Puesto del aventurero. Equipo de hierro, armas, utilidades de viaje y libros de nivel bajo. Compra botín de monstruos barato. No vende diamante, pociones, perlas ni nada del Nether o del End. Cárgala desde Administración > Configuraciones > Tienda del servidor. Las tiendas temáticas no repiten objetos: carga la primera con «Reemplazar» y las demás con «Añadir». price = lo que paga el jugador por un lote; buy_price = lo que paga el servidor por un lote (0 = no compra); lot = objetos por lote.",
+  "data": {
+    "listings": [
+      {
+        "item": "minecraft:iron_sword",
+        "lot": 1,
+        "price": 120,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_pickaxe",
+        "lot": 1,
+        "price": 180,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_axe",
+        "lot": 1,
+        "price": 180,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_shovel",
+        "lot": 1,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_helmet",
+        "lot": 1,
+        "price": 220,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_chestplate",
+        "lot": 1,
+        "price": 360,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_leggings",
+        "lot": 1,
+        "price": 320,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_boots",
+        "lot": 1,
+        "price": 180,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:shield",
+        "lot": 1,
+        "price": 90,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bow",
+        "lot": 1,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:crossbow",
+        "lot": 1,
+        "price": 140,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:arrow",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:fishing_rod",
+        "lot": 1,
+        "price": 45,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:compass",
+        "lot": 1,
+        "price": 120,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:clock",
+        "lot": 1,
+        "price": 150,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:map",
+        "lot": 1,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:spyglass",
+        "lot": 1,
+        "price": 120,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:oak_boat",
+        "lot": 1,
+        "price": 20,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:minecart",
+        "lot": 1,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:rail",
+        "lot": 32,
+        "price": 96,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:water_bucket",
+        "lot": 1,
+        "price": 70,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:name_tag",
+        "lot": 1,
+        "price": 250,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:saddle",
+        "lot": 1,
+        "price": 300,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": {
+          "id": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:efficiency": 2
+              }
+            }
+          }
+        },
+        "lot": 1,
+        "price": 450,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": {
+          "id": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:unbreaking": 2
+              }
+            }
+          }
+        },
+        "lot": 1,
+        "price": 450,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": {
+          "id": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:protection": 2
+              }
+            }
+          }
+        },
+        "lot": 1,
+        "price": 500,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:rotten_flesh",
+        "lot": 64,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bone",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:string",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:spider_eye",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:gunpowder",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 24,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:slime_ball",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 24,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:ink_sac",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:phantom_membrane",
+        "lot": 4,
+        "price": 0,
+        "buy_price": 24,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "lot": 4,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:blaze_rod",
+        "lot": 4,
+        "price": 0,
+        "buy_price": 32,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:ghast_tear",
+        "lot": 1,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "pricePerHour": 5,
+  "featuredPerHour": 20,
+  "notifyPrice": 60,
+  "locationPrice": 40,
+  "minHours": 1,
+  "maxHours": 168,
+  "maxPerPlayer": 2,
+  "maxActive": 40,
+  "maxFeatured": 3,
+  "approval": false,
+  "images": true,
+  "imagePrice": 50,
+  "imageApproval": true,
+  "imageMaxPixels": 512,
+  "imageMaxKb": 512,
+  "imageDisplay": 64,
+  "keepDays": 7
+}

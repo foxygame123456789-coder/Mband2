@@ -1,0 +1,344 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Ejemplo de Mochos NPCs. Impórtalo desde Administración > NPCs (Crear aquí, Importar desde archivo o desde el portapapeles): se crea delante de ti. mode sell = el comerciante vende (price en ceitiles y/o cost_a/cost_b en ítems); mode buy = el comerciante compra y paga price. server = sin dueño; unlimited = nunca se agota.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&bElena &7la aventurera",
+  "name_visible": true,
+  "glow": false,
+  "banker": false,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:player",
+  "profession": "minecraft:none",
+  "biome": "minecraft:plains",
+  "server": true,
+  "unlimited": true,
+  "size": 108,
+  "notify": true,
+  "trades": [
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      },
+      "price": 120
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      },
+      "price": 180
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      },
+      "price": 180
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_helmet",
+        "count": 1
+      },
+      "price": 220
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_chestplate",
+        "count": 1
+      },
+      "price": 360
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_leggings",
+        "count": 1
+      },
+      "price": 320
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_boots",
+        "count": 1
+      },
+      "price": 180
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:shield",
+        "count": 1
+      },
+      "price": 90
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:bow",
+        "count": 1
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:crossbow",
+        "count": 1
+      },
+      "price": 140
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:arrow",
+        "count": 32
+      },
+      "price": 64
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:fishing_rod",
+        "count": 1
+      },
+      "price": 45
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:compass",
+        "count": 1
+      },
+      "price": 120
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:clock",
+        "count": 1
+      },
+      "price": 150
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:map",
+        "count": 1
+      },
+      "price": 40
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:spyglass",
+        "count": 1
+      },
+      "price": 120
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:oak_boat",
+        "count": 1
+      },
+      "price": 20
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:minecart",
+        "count": 1
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:rail",
+        "count": 32
+      },
+      "price": 96
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:water_bucket",
+        "count": 1
+      },
+      "price": 70
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:name_tag",
+        "count": 1
+      },
+      "price": 250
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:saddle",
+        "count": 1
+      },
+      "price": 300
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "minecraft:efficiency": 2
+            }
+          }
+        },
+        "count": 1
+      },
+      "price": 450
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "minecraft:unbreaking": 2
+            }
+          }
+        },
+        "count": 1
+      },
+      "price": 450
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "minecraft:protection": 2
+            }
+          }
+        },
+        "count": 1
+      },
+      "price": 500
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:rotten_flesh",
+        "count": 64
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:bone",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:string",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:spider_eye",
+        "count": 16
+      },
+      "price": 8
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:gunpowder",
+        "count": 16
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:slime_ball",
+        "count": 16
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:ink_sac",
+        "count": 16
+      },
+      "price": 8
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:phantom_membrane",
+        "count": 4
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:ender_pearl",
+        "count": 4
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:blaze_rod",
+        "count": 4
+      },
+      "price": 32
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:ghast_tear",
+        "count": 1
+      },
+      "price": 16
+    }
+  ],
+  "skin": {
+    "slim": false,
+    "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABJ0lEQVR4nO3aoRJBQRjF8V3jDciSIN8RJYwsi9oVZFm6Iwqi6CGMkUQPIMvegSbux6z1Z/b8mrmGM2d22b13/e2wubuA+aIKXXbrahG8bmkOZz7qAyLVyC//BSqADkBTAXQAmgqgA9D8pNsKrgNS252vWgeQ6rErOYu1kqRlPwJeKqAxKF1vVTxf91aFawzKZKG+yVuboVjWFPirH8Hjdu+O232qLIj6O2/uT0epcmB8pzOJmwLj5YeipHGp2sEppn8BOgBNBdABaCqADkBTAXQAmgqgA9CyL+CtzRDhNIzbfTaNG1LZjwAVQAcQEREREREREfm26OMp9PkC6/m/Jfs7QiqADkBTAXQAmgqgA9BUAB2ApgLoADT8fEDq5/+W7EeACqAD0B6MkyqkPjpgewAAAABJRU5ErkJggg=="
+  }
+}

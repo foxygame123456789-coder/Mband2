@@ -1,0 +1,269 @@
+{
+  "mochos": "server_shop",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Taller de decoración. Tintes, flores, velas y adornos. Solo vende: es un sumidero de dinero para los que construyen. Cárgala desde Administración > Configuraciones > Tienda del servidor. Las tiendas temáticas no repiten objetos: carga la primera con «Reemplazar» y las demás con «Añadir». price = lo que paga el jugador por un lote; buy_price = lo que paga el servidor por un lote (0 = no compra); lot = objetos por lote.",
+  "data": {
+    "listings": [
+      {
+        "item": "minecraft:white_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:light_gray_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:gray_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:black_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:brown_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:red_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:orange_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:yellow_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:lime_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:green_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cyan_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:light_blue_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:blue_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:purple_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:magenta_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:pink_dye",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:poppy",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:dandelion",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cornflower",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:allium",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:blue_orchid",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:lily_of_the_valley",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:sunflower",
+        "lot": 4,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:oak_leaves",
+        "lot": 32,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:moss_block",
+        "lot": 32,
+        "price": 48,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:vine",
+        "lot": 16,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:lily_pad",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:white_carpet",
+        "lot": 32,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:white_candle",
+        "lot": 4,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:white_banner",
+        "lot": 1,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:painting",
+        "lot": 4,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:item_frame",
+        "lot": 4,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:glow_item_frame",
+        "lot": 4,
+        "price": 48,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:flower_pot",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:armor_stand",
+        "lot": 1,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:campfire",
+        "lot": 1,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:jack_o_lantern",
+        "lot": 4,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "NPC de tipo Aldeano: abre la ventana de comercios de Minecraft con estos comercios (se reponen cada mañana). Puede tener cualquier aspecto; este usa una skin de jugador.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&2Anselmo &7el aldeano",
+  "name_visible": true,
+  "glow": false,
+  "banker": false,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:player",
+  "profession": "minecraft:none",
+  "biome": "minecraft:plains",
+  "server": true,
+  "unlimited": true,
+  "size": 108,
+  "notify": true,
+  "trades": [],
+  "role": "villager",
+  "skin": {
+    "slim": false,
+    "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABJ0lEQVR4nO3aoRJBQRjF8V3jDciSIN8RJYwsi9oVZFm6Iwqi6CGMkUQPIMvegSbux6z1Z/b8mrmGM2d22b13/e2wubuA+aIKXXbrahG8bmkOZz7qAyLVyC//BSqADkBTAXQAmgqgA9D8pNsKrgNS252vWgeQ6rErOYu1kqRlPwJeKqAxKF1vVTxf91aFawzKZKG+yVuboVjWFPirH8Hjdu+O232qLIj6O2/uT0epcmB8pzOJmwLj5YeipHGp2sEppn8BOgBNBdABaCqADkBTAXQAmgqgA9CyL+CtzRDhNIzbfTaNG1LZjwAVQAcQEREREREREfm26OMp9PkC6/m/Jfs7QiqADkBTAXQAmgqgA9BUAB2ApgLoADT8fEDq5/+W7EeACqAD0B6MkyqkPjpgewAAAABJRU5ErkJggg=="
+  },
+  "offers": [
+    {
+      "buy": {
+        "id": "minecraft:emerald",
+        "count": 1
+      },
+      "sell": {
+        "id": "minecraft:bread",
+        "count": 6
+      },
+      "max_uses": 16,
+      "xp": -1
+    },
+    {
+      "buy": {
+        "id": "minecraft:wheat",
+        "count": 20
+      },
+      "sell": {
+        "id": "minecraft:emerald",
+        "count": 1
+      },
+      "max_uses": 16,
+      "xp": -1
+    },
+    {
+      "buy": {
+        "id": "minecraft:emerald",
+        "count": 3
+      },
+      "buy_b": {
+        "id": "minecraft:book",
+        "count": 1
+      },
+      "sell": {
+        "id": "minecraft:bookshelf",
+        "count": 1
+      },
+      "max_uses": 8,
+      "xp": 5
+    },
+    {
+      "buy": {
+        "id": "minecraft:emerald",
+        "count": 12
+      },
+      "sell": {
+        "id": "minecraft:golden_apple",
+        "count": 1
+      },
+      "max_uses": -1,
+      "xp": 0
+    }
+  ]
+}

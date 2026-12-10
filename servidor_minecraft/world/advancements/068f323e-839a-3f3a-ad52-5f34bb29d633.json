@@ -1,0 +1,4936 @@
+{
+  "armageddon_mod:grant_book_on_first_join": {
+    "criteria": {
+      "tick": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "rpg_series:root": {
+    "criteria": {
+      "always": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "naturalist:recipes/food/cooked_egg": {
+    "criteria": {
+      "has_eggs": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "mowziesmobs:root": {
+    "criteria": {
+      "custom_test_name": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "armageddon_mod:choups_ores_keeper_advancement": {
+    "criteria": {
+      "choups_ores_keeper_advancement_0": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "remnant_mobs:root": {
+    "criteria": {
+      "done": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "exposure:recipes/decorations/lightroom": {
+    "criteria": {
+      "has_developed_film": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "armageddon_mod:armageddon_mod_relics": {
+    "criteria": {
+      "armageddon_mod_relics_0": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "butchery:firstjoin": {
+    "criteria": {
+      "firstjoin_0": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/misc/bouquet": {
+    "criteria": {
+      "has_item": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "betterdungeons:root": {
+    "criteria": {
+      "always": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "toms_storage:unlock_redstone": {
+    "criteria": {
+      "inv_changed-redstone": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "rpg_series:misc_items": {
+    "criteria": {
+      "always": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "armageddon_mod:armageddon_progression_advancement": {
+    "criteria": {
+      "armageddon_progression_advancement_0": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "lootr:root": {
+    "criteria": {
+      "always_true": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-11-27 03:55:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-11-27 04:41:22 +0000",
+      "minecraft:sparse_jungle": "2026-11-27 04:38:16 +0000",
+      "minecraft:deep_ocean": "2026-11-27 04:35:32 +0000",
+      "minecraft:river": "2026-11-27 04:42:57 +0000",
+      "minecraft:lukewarm_ocean": "2026-12-03 07:06:25 +0000",
+      "minecraft:lush_caves": "2026-11-27 05:10:40 +0000",
+      "minecraft:dripstone_caves": "2026-12-03 07:42:12 +0000",
+      "minecraft:ocean": "2026-11-27 03:55:07 +0000",
+      "minecraft:jungle": "2026-11-27 04:43:02 +0000",
+      "minecraft:birch_forest": "2026-11-27 04:52:44 +0000",
+      "minecraft:old_growth_spruce_taiga": "2026-11-27 04:52:55 +0000",
+      "minecraft:bamboo_jungle": "2026-11-27 05:26:07 +0000",
+      "minecraft:plains": "2026-11-27 05:24:50 +0000"
+    },
+    "done": false
+  },
+  "mca:root": {
+    "criteria": {
+      "village": "2026-11-27 03:57:07 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/dog_food": {
+    "criteria": {
+      "has_any_ingredient": "2026-11-27 04:16:27 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/organic_compost_from_rotten_flesh": {
+    "criteria": {
+      "has_rotten_flesh": "2026-11-27 04:16:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
+    "criteria": {
+      "has_chicken": "2026-11-27 04:38:21 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/chicken_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-11-27 04:38:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-11-27 04:38:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-11-27 04:38:21 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/food/raw_meatball": {
+    "criteria": {
+      "has_raw_meats": "2026-11-27 04:38:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/jungle_wood": {
+    "criteria": {
+      "has_log": "2026-11-27 04:38:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2026-11-27 04:38:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/jungle_planks": {
+    "criteria": {
+      "has_logs": "2026-11-27 04:38:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/ladder": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_axe": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_hoe": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_shovel": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/antique_mini_table": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_sword": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/combat/flint_knife": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_pickaxe": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/cutting_board": {
+    "criteria": {
+      "has_stick": "2026-11-27 04:38:47 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/general_store_cabinet": {
+    "criteria": {
+      "has_sapling": "2026-11-27 04:39:35 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/misc/family_tree": {
+    "criteria": {
+      "has_item": "2026-11-27 04:39:55 +0000"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/banana": {
+    "criteria": {
+      "banana": "2026-11-27 04:40:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-11-27 04:40:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/balanced_diet": {
+    "criteria": {
+      "apple": "2026-11-27 04:44:45 +0000",
+      "chicken": "2026-11-27 04:40:31 +0000",
+      "bread": "2026-11-27 04:51:22 +0000",
+      "potato": "2026-11-27 04:55:08 +0000",
+      "cooked_cod": "2026-12-03 06:19:05 +0000",
+      "baked_potato": "2026-11-27 05:16:07 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/oak_planks": {
+    "criteria": {
+      "has_logs": "2026-11-27 04:40:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_wood": {
+    "criteria": {
+      "has_log": "2026-11-27 04:40:41 +0000"
+    },
+    "done": true
+  },
+  "crittersandcompanions:recipes/misc/acorn_hat": {
+    "criteria": {
+      "has_acorn": "2026-11-27 04:40:46 +0000"
+    },
+    "done": true
+  },
+  "naturalist:recipes/food/cake": {
+    "criteria": {
+      "has_the_recipe": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "incubation:recipes/food/scrambled_eggs": {
+    "criteria": {
+      "has_eggs": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/fried_egg_from_campfire_cooking": {
+    "criteria": {
+      "fried_egg": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/baked_cod_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "incubation:recipes/food/fried_egg_from_smoking": {
+    "criteria": {
+      "has_eggs": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/fried_egg_from_smoking": {
+    "criteria": {
+      "fried_egg": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cake": {
+    "criteria": {
+      "has_egg": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/fried_rice": {
+    "criteria": {
+      "has_any_ingredient": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "incubation:recipes/food/fried_egg_from_campfire_cooking": {
+    "criteria": {
+      "has_eggs": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/misc/potions": {
+    "criteria": {
+      "has_item": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "incubation:recipes/food/fried_egg": {
+    "criteria": {
+      "has_eggs": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/fried_egg": {
+    "criteria": {
+      "fried_egg": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "incubation:recipes/building_blocks/chicken_egg_crate": {
+    "criteria": {
+      "has_egg": "2026-11-27 04:41:16 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/apple_chair": {
+    "criteria": {
+      "has_apple": "2026-11-27 04:42:12 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/apple_cider": {
+    "criteria": {
+      "has_apple": "2026-11-27 04:42:12 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/food/apple_platter": {
+    "criteria": {
+      "has_ingredient": "2026-11-27 04:42:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "promenade:recipes/transportation/palm_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "promenade:recipes/transportation/sakura_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "promenade:recipes/transportation/maple_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-11-27 04:42:54 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_nightstand": {
+    "criteria": {
+      "has_oak_nightstand": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/oak_sign": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/wooden_french_door": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/crimsonbutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_fancy_bed": {
+    "criteria": {
+      "has_oak_fancy_bed": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/long_bench": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_table": {
+    "criteria": {
+      "has_oak_table": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_corner_trim": {
+    "criteria": {
+      "has_oak_corner_trim": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_drawer": {
+    "criteria": {
+      "has_oak_drawer": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/salmon_trophy": {
+    "criteria": {
+      "has_salmon_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/silverfish_trophy": {
+    "criteria": {
+      "has_silverfish_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_shelf": {
+    "criteria": {
+      "has_oak_shelf": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/bear_trophy": {
+    "criteria": {
+      "has_bear_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_slab": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/oakcounterrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/cyan_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_dining_bench": {
+    "criteria": {
+      "has_oak_dining_bench": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_desk": {
+    "criteria": {
+      "has_oak_desk": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/warpedbutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/acaciabutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/white_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_door": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/goat_trophy": {
+    "criteria": {
+      "has_goat_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/cook_stool_oak": {
+    "criteria": {
+      "has_wood": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/barrel": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/green_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/sprucebutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/blaze_trophy": {
+    "criteria": {
+      "has_blaze_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_counter": {
+    "criteria": {
+      "has_oak_counter": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/wolf_trophy": {
+    "criteria": {
+      "has_wolf_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/mangrovebutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/oakdisplayrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/light_gray_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/blue_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/purple_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/red_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_stairs": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_bench": {
+    "criteria": {
+      "has_oak_bench": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/oak_fence": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/darkoakbutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/magenta_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/spitroastrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/fox_trophy": {
+    "criteria": {
+      "has_fox_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/pestle_and_mortar_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/tropical_fish_trophy": {
+    "criteria": {
+      "has_tropical_fish_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_couch": {
+    "criteria": {
+      "has_oak_couch": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_button": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spider_trophy": {
+    "criteria": {
+      "has_spider_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_pillar_trim": {
+    "criteria": {
+      "has_oak_pillar_trim": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/junglebutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_chair": {
+    "criteria": {
+      "has_oak_chair": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/pufferfish_trophy": {
+    "criteria": {
+      "has_pufferfish_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/taxidermystationrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/wooden_screen_door": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/lime_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/birchbutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/black_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_cupboard": {
+    "criteria": {
+      "has_oak_cupboard": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/pink_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/orange_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/brown_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oak_side_table": {
+    "criteria": {
+      "has_oak_side_table": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/yellow_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/art_nouveau_door": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/skeleton_horse_trophy": {
+    "criteria": {
+      "has_skeleton_horse_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/chopping_board": {
+    "criteria": {
+      "has_wood": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/light_blue_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/gray_oak_crib": {
+    "criteria": {
+      "has_oak_planks": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/wither_skeleton_trophy": {
+    "criteria": {
+      "has_wither_skeleton_trophy": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/oakbutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:45:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/workbench/botanist_workbench": {
+    "criteria": {
+      "has_botanist_workbench": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/workbench/carpenters_table": {
+    "criteria": {
+      "has_carpenters_table": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/workbench/glassblower": {
+    "criteria": {
+      "has_glassblower": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/workbench/tinkering_table": {
+    "criteria": {
+      "has_tinkering_table": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/workbench/loom_table": {
+    "criteria": {
+      "has_loom_table": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/workbench/mason_table": {
+    "criteria": {
+      "has_mason_table": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "cataclysm:root": {
+    "criteria": {
+      "crafting_table": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/workbench/alchemy_bench": {
+    "criteria": {
+      "has_alchemy_bench": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-11-27 04:45:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_stone": {
+    "criteria": {
+      "get_stone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/furnace": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_pickaxe": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/building_blocks/headstones": {
+    "criteria": {
+      "has_ingredients": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_shovel": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lever": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/stone_sword": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_axe": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_hoe": {
+    "criteria": {
+      "has_cobblestone": "2026-11-27 04:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-11-27 04:46:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smoker": {
+    "criteria": {
+      "has_furnace": "2026-11-27 04:50:04 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/onion_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-11-27 04:51:20 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sliced_bread": {
+    "criteria": {
+      "has_bread": "2026-11-27 04:51:20 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/dorado_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_counter_sink": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_cabinet_glass": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_cabinet_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_cabinet_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/black_cat_counter_right_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/black_cat_counter_right_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/black_cat_counter_drawers": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_cabinet_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_counter": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_counter_sink": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_cabinet_glass": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/purple_outer_counter_right_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/purple_outer_counter_right_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/card_index": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/light_green_outer_counter_right_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/light_green_outer_counter_right_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/red_mushroom_wardrobe": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_counter_sink": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "toms_storage:unlock_chest": {
+    "criteria": {
+      "inv_changed-chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_cabinet_mini": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_cabinet_glass": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/mermaid_dresser": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_cabinet_outer_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_cabinet_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_counter_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_cabinet_open": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_counter_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_counter": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_cabinet_mini": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/yellow_outer_counter_left_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/yellow_outer_counter_left_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sweetheart_counter_right_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sweetheart_counter_right_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_cabinet_outer_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/blue_mushroom_wardrobe": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_cabinet_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_counter_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/black_cat_table": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/fruit_basket": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/white_outer_counter_left_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/white_outer_counter_left_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/pink_outer_counter_right_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/pink_outer_counter_right_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/purple_outer_counter_left_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_cabinet_outer_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/purple_outer_counter_left_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_counter": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/havana_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_cabinet_outer_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/brown_outer_counter_left_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/brown_outer_counter_left_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_cabinet_mini": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_cabinet_open": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sweetheart_counter_left_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sweetheart_counter_left_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/pink_outer_counter_left_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/pink_outer_counter_left_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_counter_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_cabinet_mini": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_cabinet_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_cabinet_outer_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/briefcase_blank": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/yellow_outer_counter_right_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/yellow_outer_counter_right_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_counter": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_cabinet_open": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_counter": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sweetheart_sink": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_counter_sink": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/black_cat_sink": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/brown_outer_counter_right_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/brown_outer_counter_right_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_yellow_cabinet_glass": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_counter_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_cabinet_open": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_cabinet_mini": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sweetheart_counter_drawers": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/white_outer_counter_right_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/white_outer_counter_right_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_cabinet_open": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_cabinet_open": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_cabinet_outer_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_light_green_counter_sink": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_counter_inner_corner": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sweetheart_table": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_purple_cabinet_mini": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/black_cat_counter_left_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/black_cat_counter_left_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/light_green_outer_counter_left_recipe_1": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/light_green_outer_counter_left_recipe_2": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/murex_cabinet": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_cabinet_glass": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_pink_counter_sink": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_white_cabinet_glass": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/kitchen_set_brown_counter": {
+    "criteria": {
+      "has_chest": "2026-11-27 04:51:45 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/rabbit_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-11-27 04:51:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
+    "criteria": {
+      "has_potato": "2026-11-27 04:51:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato": {
+    "criteria": {
+      "has_potato": "2026-11-27 04:51:53 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/beef_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-11-27 04:51:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_smoking": {
+    "criteria": {
+      "has_potato": "2026-11-27 04:51:53 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/potato_crate": {
+    "criteria": {
+      "has_potato": "2026-11-27 04:51:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/torch": {
+    "criteria": {
+      "has_stone_pickaxe": "2026-11-27 04:52:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/upgrade_tools": {
+    "criteria": {
+      "stone_pickaxe": "2026-11-27 04:52:22 +0000"
+    },
+    "done": true
+  },
+  "incubation:recipes/decorations/hay_nest": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/bread": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/hay_block": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_1_wheat": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_7_wheat": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_6_wheat": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_2_wheat": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/pie_crust": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/wheat_dough_from_egg": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_8_wheat": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_5_wheat": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_4_wheat": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_3_wheat": {
+    "criteria": {
+      "has_wheat": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "nenus_pop_plushies:recipes/plush_filler_craft": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-27 04:53:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_wood": {
+    "criteria": {
+      "has_log": "2026-11-27 04:54:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_planks": {
+    "criteria": {
+      "has_logs": "2026-11-27 04:54:07 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/darkwood_clock": {
+    "criteria": {
+      "has_spruce_log": "2026-11-27 04:54:09 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/darkwood_stool": {
+    "criteria": {
+      "has_spruce_log": "2026-11-27 04:54:09 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/darkwood_bed_geometric": {
+    "criteria": {
+      "has_spruce_log": "2026-11-27 04:54:09 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/darkwood_bed_quilted": {
+    "criteria": {
+      "has_spruce_log": "2026-11-27 04:54:09 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/darkwood_bed_southern_flair": {
+    "criteria": {
+      "has_spruce_log": "2026-11-27 04:54:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_wood": {
+    "criteria": {
+      "has_log": "2026-11-27 04:54:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_logs": "2026-11-27 04:54:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dispenser": {
+    "criteria": {
+      "has_bow": "2026-11-27 04:54:26 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/steamer": {
+    "criteria": {
+      "has_bamboo": "2026-11-27 04:57:37 +0000"
+    },
+    "done": true
+  },
+  "mowziesmobs:recipes/combat/blowgun": {
+    "criteria": {
+      "has_bamboo": "2026-11-27 04:57:37 +0000"
+    },
+    "done": true
+  },
+  "naturalist:recipes/naturalist/capture_net": {
+    "criteria": {
+      "has_bamboo": "2026-11-27 04:57:37 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/food/raw_bamboo_tube_rice": {
+    "criteria": {
+      "has_bamboo": "2026-11-27 04:57:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick_from_bamboo_item": {
+    "criteria": {
+      "has_bamboo": "2026-11-27 04:57:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_block": {
+    "criteria": {
+      "has_bamboo": "2026-11-27 04:57:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/scaffolding": {
+    "criteria": {
+      "has_bamboo": "2026-11-27 04:57:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-11-27 04:58:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_blasting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-11-27 04:59:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_copper_block": {
+    "criteria": {
+      "has_raw_copper": "2026-11-27 04:59:05 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/cashregisterrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 04:59:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_smelting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-11-27 04:59:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/sleep_in_bed": {
+    "criteria": {
+      "slept_in_bed": "2026-11-27 05:04:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-11-27 05:05:55 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/spool_of_thread_yellow": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/spool_of_thread_pink": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/eye_block": {
+    "criteria": {
+      "has_spider_eye": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/ragrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/polaroid_garland_recipe_2": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/polaroid_garland_recipe_1": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:skeleton": "2026-11-27 05:40:10 +0000",
+      "minecraft:spider": "2026-11-27 05:08:32 +0000",
+      "minecraft:zombie": "2026-11-27 05:32:24 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/redstone/tripwire_hook": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/candle": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/garland_black_cat": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/scissors_and_thread": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/crossbow": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/spool_of_thread_green": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/wicker_block": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "nenus_pop_plushies:recipes/string_roll_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/garland_bunny": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/bow": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/garland_starry": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/garland_blossom": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/fishing_rod": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/spool_of_thread_purple": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/misc/needle_and_thread": {
+    "criteria": {
+      "has_item": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/mini_hanging_terrariums": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/fermented_spider_eye": {
+    "criteria": {
+      "has_spider_eye": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/hanging_shelves_plants": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/garland_sunflower": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sewing_machine_antique": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/hanging_shelves_pottery": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_wool_from_string": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:spider": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/loom": {
+    "criteria": {
+      "has_string": "2026-11-27 05:08:32 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/steak_and_potatoes": {
+    "criteria": {
+      "has_baked_potato": "2026-11-27 05:16:04 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/stuffed_potato": {
+    "criteria": {
+      "has_baked_potato": "2026-11-27 05:16:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_wood": {
+    "criteria": {
+      "has_log": "2026-11-27 05:30:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_planks": {
+    "criteria": {
+      "has_log": "2026-11-27 05:30:33 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/tools/twinbound_feather": {
+    "criteria": {
+      "has_feather": "2026-11-27 05:32:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/arrow": {
+    "criteria": {
+      "has_feather": "2026-11-27 05:32:36 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/birdhouse_unpainted": {
+    "criteria": {
+      "has_feather": "2026-11-27 05:32:36 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_thin_pot": {
+    "criteria": {
+      "has_terracotta_thin_pot": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/tiles_kitchen": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_cup": {
+    "criteria": {
+      "has_terracotta_cup": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/aura_tiles": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_medium_pot": {
+    "criteria": {
+      "has_terracotta_medium_pot": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/black_amaryllis_tiles": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_plate": {
+    "criteria": {
+      "has_terracotta_plate": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/seismic_tiles": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_wide_pot": {
+    "criteria": {
+      "has_terracotta_wide_pot": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_bowl": {
+    "criteria": {
+      "has_terracotta_bowl": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/rosette_tiles": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/colosseo_pillar": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/x_tile_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_thick_pot": {
+    "criteria": {
+      "has_terracotta_thick_pot": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/bifurcating_tiles": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/building_blocks/x_tile_terracotta_inverse": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gray_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-11-27 05:39:12 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/bonebarrelcrafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 05:40:11 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/bonehacksawrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 05:40:11 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/bonehammerrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 05:40:11 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bone_meal": {
+    "criteria": {
+      "has_bone": "2026-11-27 05:40:11 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/bone_broth": {
+    "criteria": {
+      "has_bone": "2026-11-27 05:40:11 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/boneskinningkniferecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-27 05:40:11 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/fwish_ottoman": {
+    "criteria": {
+      "has_fish": "2026-12-03 06:18:47 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/fwish_armchair": {
+    "criteria": {
+      "has_fish": "2026-12-03 06:18:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_iron_block": {
+    "criteria": {
+      "has_raw_iron": "2026-12-03 06:20:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_blasting_raw_iron": {
+    "criteria": {
+      "has_raw_iron": "2026-12-03 06:20:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_smelting_raw_iron": {
+    "criteria": {
+      "has_raw_iron": "2026-12-03 06:20:37 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/blue_mushroom_bed": {
+    "criteria": {
+      "has_bed": "2026-12-03 06:22:37 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/red_mushroom_bed": {
+    "criteria": {
+      "has_bed": "2026-12-03 06:22:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_pillar_trim": {
+    "criteria": {
+      "has_jungle_pillar_trim": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/junglecounterrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_side_table": {
+    "criteria": {
+      "has_jungle_side_table": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/magenta_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/lime_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/gray_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/jungle_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/orange_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_dining_bench": {
+    "criteria": {
+      "has_jungle_dining_bench": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_nightstand": {
+    "criteria": {
+      "has_jungle_nightstand": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/jungle_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_drawer": {
+    "criteria": {
+      "has_jungle_drawer": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/jungle_sign": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/jungle_door": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/jungle_fence": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/light_blue_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_corner_trim": {
+    "criteria": {
+      "has_jungle_corner_trim": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_cupboard": {
+    "criteria": {
+      "has_jungle_cupboard": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/green_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_shelf": {
+    "criteria": {
+      "has_jungle_shelf": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/cyan_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/jungle_slab": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/light_gray_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_table": {
+    "criteria": {
+      "has_jungle_table": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/blue_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/black_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_chair": {
+    "criteria": {
+      "has_jungle_chair": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_desk": {
+    "criteria": {
+      "has_jungle_desk": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/jungle_button": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/cook_stool_jungle": {
+    "criteria": {
+      "has_wood": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/jungle_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/yellow_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/purple_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/red_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_bench": {
+    "criteria": {
+      "has_jungle_bench": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/pink_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_couch": {
+    "criteria": {
+      "has_jungle_couch": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_fancy_bed": {
+    "criteria": {
+      "has_jungle_fancy_bed": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/brown_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/jungledisplayrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/jungle_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/jungle_counter": {
+    "criteria": {
+      "has_jungle_counter": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/white_jungle_crib": {
+    "criteria": {
+      "has_jungle_planks": "2026-12-03 06:26:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_button": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/blue_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_table": {
+    "criteria": {
+      "has_acacia_table": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/black_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_shelf": {
+    "criteria": {
+      "has_acacia_shelf": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_cupboard": {
+    "criteria": {
+      "has_acacia_cupboard": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_chair": {
+    "criteria": {
+      "has_acacia_chair": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_desk": {
+    "criteria": {
+      "has_acacia_desk": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/cook_stool_acacia": {
+    "criteria": {
+      "has_wood": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_door": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_fancy_bed": {
+    "criteria": {
+      "has_acacia_fancy_bed": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/light_gray_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_dining_bench": {
+    "criteria": {
+      "has_acacia_dining_bench": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_corner_trim": {
+    "criteria": {
+      "has_acacia_corner_trim": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/orange_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/acacia_sign": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/light_blue_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/green_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_couch": {
+    "criteria": {
+      "has_acacia_couch": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_pillar_trim": {
+    "criteria": {
+      "has_acacia_pillar_trim": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_bench": {
+    "criteria": {
+      "has_acacia_bench": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/brown_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_slab": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/cyan_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_drawer": {
+    "criteria": {
+      "has_acacia_drawer": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/acaciadisplayrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_side_table": {
+    "criteria": {
+      "has_acacia_side_table": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/lime_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_nightstand": {
+    "criteria": {
+      "has_acacia_nightstand": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/magenta_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/acacia_counter": {
+    "criteria": {
+      "has_acacia_counter": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/gray_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/acacia_fence": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/white_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/yellow_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/acaciacounterrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/pink_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/purple_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/red_acacia_crib": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-03 06:28:40 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_juice": {
+    "criteria": {
+      "has_melon_slice": "2026-12-03 06:30:14 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_popsicle": {
+    "criteria": {
+      "has_melon": "2026-12-03 06:30:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/melon": {
+    "criteria": {
+      "has_melon": "2026-12-03 06:30:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/melon_seeds": {
+    "criteria": {
+      "has_melon": "2026-12-03 06:30:14 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/food/watermelon_platter": {
+    "criteria": {
+      "has_ingredient": "2026-12-03 06:30:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/glistering_melon_slice": {
+    "criteria": {
+      "has_melon": "2026-12-03 06:30:14 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/orange_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/purple_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/cook_stool_birch": {
+    "criteria": {
+      "has_wood": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_button": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_door": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/lime_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/birch_fence": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_shelf": {
+    "criteria": {
+      "has_birch_shelf": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/birchdisplayrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/birch_sign": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_nightstand": {
+    "criteria": {
+      "has_birch_nightstand": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_table": {
+    "criteria": {
+      "has_birch_table": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_slab": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/black_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_cupboard": {
+    "criteria": {
+      "has_birch_cupboard": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_side_table": {
+    "criteria": {
+      "has_birch_side_table": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/light_blue_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_counter": {
+    "criteria": {
+      "has_birch_counter": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/gray_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/brown_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_corner_trim": {
+    "criteria": {
+      "has_birch_corner_trim": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/red_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_desk": {
+    "criteria": {
+      "has_birch_desk": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/white_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_couch": {
+    "criteria": {
+      "has_birch_couch": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/yellow_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_fancy_bed": {
+    "criteria": {
+      "has_birch_fancy_bed": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_pillar_trim": {
+    "criteria": {
+      "has_birch_pillar_trim": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/light_gray_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/pink_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/blue_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/cottage_chair": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_dining_bench": {
+    "criteria": {
+      "has_birch_dining_bench": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_chair": {
+    "criteria": {
+      "has_birch_chair": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_bench": {
+    "criteria": {
+      "has_birch_bench": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_drawer": {
+    "criteria": {
+      "has_birch_drawer": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/green_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/birchcounterrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/cyan_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/decorations/magenta_birch_crib": {
+    "criteria": {
+      "has_birch_planks": "2026-12-03 06:36:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lightning_rod": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/copper_block": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/brush": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "immersive_melodies:recipes/instruments": {
+    "criteria": {
+      "has_item": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/food/teapot": {
+    "criteria": {
+      "has_ingot_copper": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "naturalist:recipes/naturalist/whistle": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "galosphere:recipes/tools/glow_flare": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/copper_trapdoor": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/steampunk_lamp": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/copper_door": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/brass_key": {
+    "criteria": {
+      "has_copper_ingot": "2026-12-03 06:36:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stripped_jungle_wood": {
+    "criteria": {
+      "has_log": "2026-12-03 06:41:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/jungle_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-03 06:41:15 +0000"
+    },
+    "done": true
+  },
+  "crittersandcompanions:recipes/tools/grappling_hook": {
+    "criteria": {
+      "has_silk": "2026-12-03 06:45:40 +0000"
+    },
+    "done": true
+  },
+  "crittersandcompanions:recipes/misc/string_from_silk": {
+    "criteria": {
+      "has_silk": "2026-12-03 06:45:40 +0000"
+    },
+    "done": true
+  },
+  "crittersandcompanions:recipes/tools/silk_lead": {
+    "criteria": {
+      "has_silk": "2026-12-03 06:45:40 +0000"
+    },
+    "done": true
+  },
+  "nenus_pop_plushies:recipes/sewing_needle_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 06:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lantern": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-03 06:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_nuggets": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-03 06:45:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chain": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-03 06:45:44 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/rubiks_cube_pastel": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-03 06:45:44 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/rubiks_cube": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-03 06:45:44 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/button_stool": {
+    "criteria": {
+      "has_wood_button": "2026-12-03 06:49:21 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/puzzle_piece_table_pastel_purple": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/puzzle_piece_table_red": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/puzzle_piece_table_blue": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/flower_shelf_purple": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/flower_shelf_pink": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sewing_table_with_tablecloth": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/flower_shelf_yellow": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/puzzle_piece_table_pastel_pink": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/wood_cup": {
+    "criteria": {
+      "has_wood_cup": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/puzzle_piece_table_pastel_yellow": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/flower_shelf_pastel_yellow": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/composter": {
+    "criteria": {
+      "has_wood_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/flower_shelf_blue": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/puzzle_piece_table_yellow": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/flower_shelf_green": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/puzzle_piece_table_green": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/wood_bowl": {
+    "criteria": {
+      "has_wood_bowl": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/puzzle_piece_table_pastel_blue": {
+    "criteria": {
+      "has_wooden_slab": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/wood_plate": {
+    "criteria": {
+      "has_wood_plate": "2026-12-03 06:51:14 +0000"
+    },
+    "done": true
+  },
+  "irons_artifice:recipes/misc/blackpowder_from_charcoal": {
+    "criteria": {
+      "has_charcoal": "2026-12-03 06:52:43 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/shoot_arrow": {
+    "criteria": {
+      "shot_arrow": "2026-12-03 07:01:39 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sand_seal_plush_green": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sand_seal_plush_red": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glass": {
+    "criteria": {
+      "has_smelts_to_glass": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/sand_seal_plush_blue": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gray_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-03 07:03:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_helmet": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/caged_bulb": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tile_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "irons_artifice:recipes/misc/blunderbuss": {
+    "criteria": {
+      "has_precursor": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lapis_block": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-03 07:48:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/straw_hat": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_helmet": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_stairs": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_torch": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/kitchenware_racks": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/roast_chicken_block": {
+    "criteria": {
+      "has_cooked_chicken": "2026-12-03 07:55:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/snow": {
+    "criteria": {
+      "has_snowball": "2026-12-03 07:14:49 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/hammer": {
+    "criteria": {
+      "has_hammer": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/diamond_kitchen_knife": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/get_fd_seed": {
+    "criteria": {
+      "onion": "2026-12-03 07:31:00 +0000"
+    },
+    "done": true
+  },
+  "irons_artifice:recipes/misc/musket": {
+    "criteria": {
+      "has_precursor": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "music_disc_maker:recipes/misc/blank_disc": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-03 07:48:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_chestplate": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/dripstone_pillar_trim": {
+    "criteria": {
+      "has_dripstone_pillar_trim": "2026-12-03 07:45:59 +0000"
+    },
+    "done": true
+  },
+  "music_disc_maker:recipes/misc/music_disc_maker": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_slab": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/shears": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "irons_artifice:recipes/misc/blackpowder_revolver": {
+    "criteria": {
+      "has_precursor": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "armageddon_mod:the_iron_keeper": {
+    "criteria": {
+      "the_iron_keeper_0": "2026-12-03 07:11:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/iron_block": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/clay": {
+    "criteria": {
+      "has_clay_ball": "2026-12-03 07:13:36 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/copperhacksawrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/cooking_pot": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/misc/trash_can": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "ribbits:recipes/mossy_oak_planks_slab_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-03 07:31:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/leather_horse_armor": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/target": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/osson_pendant_brown": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/netherite_backpack": {
+    "criteria": {
+      "has_diamond_backpack": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite_stairs_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/farmer_chest_plate": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/antique_map": {
+    "criteria": {
+      "has_map": "2026-12-03 07:14:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/goldhacksawrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/compass": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/meatgrinderrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/glass_vase_of_flowers": {
+    "criteria": {
+      "has_water_bucket": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/hopper": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/osson_pendant_racing_green": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_brick_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/backpack": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop": {
+    "criteria": {
+      "has_porkchop": "2026-12-03 07:35:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_stairs_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/misc/comb": {
+    "criteria": {
+      "has_item": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_boots": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/kitchen_shovel": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/polaroid_camera": {
+    "criteria": {
+      "has_spyglass": "2026-12-03 07:15:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tile_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/dumplings": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-03 07:31:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_shovel": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/item_frame": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/osson_pendant_red": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite": {
+    "criteria": {
+      "has_stone": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/farmer_boots": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "comforts:recipes/decorations/shapeless_rope_and_nail": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "irons_artifice:recipes/misc/flintlock": {
+    "criteria": {
+      "has_precursor": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/straw_hat_flower": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/brick": {
+    "criteria": {
+      "has_clay_ball": "2026-12-03 07:13:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/iron_trapdoor": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_block": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/bloodgraterecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_tile_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
+    "criteria": {
+      "has_porkchop": "2026-12-03 07:35:36 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/diorite_corner_trim": {
+    "criteria": {
+      "has_diorite_corner_trim": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_boots": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/metaltrayrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/andesite_pillar_trim": {
+    "criteria": {
+      "has_andesite_pillar_trim": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_stairs_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "irons_artifice:recipes/misc/blackpowder": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/ironskinningkniferecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "armageddon_mod:iron_remote_advancement": {
+    "criteria": {
+      "iron_remote_advancement_0": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite_slab_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/combat/iron_knife": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/osson_pendant_yellow": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oven": {
+    "criteria": {
+      "has_oven": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/shaker": {
+    "criteria": {
+      "has_bucket": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/heavy_weighted_pressure_plate": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/dioritebrickwallrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/oil_block": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/madonna_ottoman": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-03 07:48:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_leggings": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_leggings": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/fish_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-03 07:31:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget_from_smelting": {
+    "criteria": {
+      "has_iron_pickaxe": "2026-12-03 07:35:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/blue_dye": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-03 07:48:51 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/oil": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/enamel_basin": {
+    "criteria": {
+      "has_bucket": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/iron_tools": {
+    "criteria": {
+      "iron_pickaxe": "2026-12-03 07:35:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_chestplate": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "irons_artifice:recipes/misc/arquebus": {
+    "criteria": {
+      "has_precursor": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/osson_pendant_black": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "crittersandcompanions:recipes/combat/iron_dragonfly_armor": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bucket": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_slab": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/minecart": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_hoe": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/clock": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "music_disc_maker:recipes/misc/album": {
+    "criteria": {
+      "has_material": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/diorite_pillar_trim": {
+    "criteria": {
+      "has_diorite_pillar_trim": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bricks": {
+    "criteria": {
+      "has_brick": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/noodle_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-03 07:35:36 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/stockpot_lid": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/pastel_light": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/andesite_corner_trim": {
+    "criteria": {
+      "has_andesite_corner_trim": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/metalbutcherstablerecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/andesite_wall_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/smelt_iron": {
+    "criteria": {
+      "iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_deepslate_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_slab_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/basinrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/osson_pendant_sage_green": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-12-03 07:35:36 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/pumpkin_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-03 07:35:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobbled_deepslate_wall": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_deepslate_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/diorite_wall": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/barbecue_stick": {
+    "criteria": {
+      "has_onion": "2026-12-03 07:31:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smithing_table": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/dioritebricksrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/note_block": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/dripstone_corner_trim": {
+    "criteria": {
+      "has_dripstone_corner_trim": "2026-12-03 07:45:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "promenade:recipes/misc/bovine_banner_pattern": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/skillet": {
+    "criteria": {
+      "has_brick": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/farmer_leggings": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/hoppin_park_lantern": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-03 07:31:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_slab_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "mca:recipes/misc/whistle": {
+    "criteria": {
+      "has_item": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "ribbits:recipes/mossy_oak_planks_fence_gate_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-03 07:31:58 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/stockpot": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/decorated_pot_simple": {
+    "criteria": {
+      "has_brick": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_sword": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_pickaxe": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/office_supplies_a": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "ribbits:recipes/mossy_oak_planks_fence_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-03 07:31:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/shield": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_stairs_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/iron_bars": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/gold_kitchen_knife": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "ribbits:recipes/mossy_oak_planks_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-03 07:31:58 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/ironhacksawrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "justhammers:recipes/tools/iron_hammer": {
+    "criteria": {
+      "has_material": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "armageddon_mod:the_iron_colossus_treasure_bag_advancment": {
+    "criteria": {
+      "the_iron_colossus_treasure_bag_advancment_0": "2026-12-03 07:11:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "casinodeco:recipes/casino_chip_pile": {
+    "criteria": {
+      "has_ingredient": "2026-12-03 07:13:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/diorite_wall_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_stairs": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/bench": {
+    "criteria": {
+      "has_bench": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/upgrade_base": {
+    "criteria": {
+      "has_leather": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dropper": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "immersive_paintings:misc/graffiti": {
+    "criteria": {
+      "has_item": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/freezercrafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "irons_spellbooks:irons_spellbooks/spell_book_equip": {
+    "criteria": {
+      "requirement": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/osson_pendant_orange": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/oil_pot": {
+    "criteria": {
+      "has_bucket": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/redstone/pot": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/ratatouille": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-03 07:31:00 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/osson_pendant_white": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/moss_carpet": {
+    "criteria": {
+      "has_moss_block": "2026-12-03 07:31:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_axe": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "cluttered:recipes/misc/colosseo_wall_lantern": {
+    "criteria": {
+      "has_lantern": "2026-12-03 07:36:47 +0000"
+    },
+    "done": true
+  },
+  "artifacts:amateur_archaeologist": {
+    "criteria": {
+      "find_artifact": "2026-12-03 07:17:11 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget_from_blasting": {
+    "criteria": {
+      "has_iron_pickaxe": "2026-12-03 07:35:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_bricks_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "comforts:recipes/decorations/rope_and_nail": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/copperhammerrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/iron_kitchen_knife": {
+    "criteria": {
+      "has_ingot_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/flower_pot": {
+    "criteria": {
+      "has_brick": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/dioritebrickstairsrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "ribbits:recipes/mossy_oak_planks_stairs_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-03 07:31:58 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/copperskinningkniferecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/chicken_sandwich": {
+    "criteria": {
+      "has_cooked_chicken": "2026-12-03 07:55:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/andesite_wall": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_slab": {
+    "criteria": {
+      "has_andesite": "2026-12-03 07:43:04 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/hookrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_slab_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "exposure:recipes/tools/camera": {
+    "criteria": {
+      "has_iron": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "naturalist:recipes/food/cooked_piranha": {
+    "criteria": {
+      "has_piranha": "2026-12-03 07:42:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tiles_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-03 07:46:06 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/diorite_brickslabrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "roulettecasino:recipes/casino_guide": {
+    "criteria": {
+      "has_ingredient": "2026-12-03 07:14:24 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/onion_crate": {
+    "criteria": {
+      "has_onion": "2026-12-03 07:31:00 +0000"
+    },
+    "done": true
+  },
+  "butchery:recipes/ironhammerrecipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/vegetable_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-03 07:31:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_stairs": {
+    "criteria": {
+      "has_diorite": "2026-12-03 07:43:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_bricks_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-03 07:31:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/iron_door": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "irons_artifice:recipes/misc/six_shooter": {
+    "criteria": {
+      "has_precursor": "2026-12-03 07:34:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/snow_block": {
+    "criteria": {
+      "has_snowball": "2026-12-03 07:14:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/piston": {
+    "criteria": {
+      "has_redstone": "2026-12-03 07:48:18 +0000"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}

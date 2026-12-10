@@ -1,0 +1,103 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Ejemplo de Mochos NPCs. Impórtalo desde Administración > NPCs (Crear aquí, Importar desde archivo o desde el portapapeles): se crea delante de ti. mode sell = el comerciante vende (price en ceitiles y/o cost_a/cost_b en ítems); mode buy = el comerciante compra y paga price. server = sin dueño; unlimited = nunca se agota.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&eTomás &7el cambista",
+  "name_visible": true,
+  "glow": false,
+  "banker": false,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:wandering_trader",
+  "profession": "minecraft:none",
+  "biome": "minecraft:plains",
+  "server": true,
+  "unlimited": true,
+  "size": 108,
+  "notify": true,
+  "trades": [
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:coal",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:copper_ingot",
+        "count": 64
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:iron_ingot",
+        "count": 16
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:gold_ingot",
+        "count": 16
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:lapis_lazuli",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:redstone",
+        "count": 64
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:amethyst_shard",
+        "count": 32
+      },
+      "price": 8
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:quartz",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:diamond",
+        "count": 1
+      },
+      "price": 10
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:netherite_scrap",
+        "count": 1
+      },
+      "price": 50
+    }
+  ]
+}

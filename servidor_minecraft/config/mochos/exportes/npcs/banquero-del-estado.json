@@ -1,0 +1,22 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Banquero del estado: con clic derecho abre el banco. No muestra dueño bajo el nombre.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&e&lBanco Central",
+  "name_visible": true,
+  "glow": false,
+  "banker": true,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:villager",
+  "profession": "minecraft:librarian",
+  "biome": "minecraft:taiga",
+  "server": true,
+  "unlimited": true,
+  "size": 108,
+  "notify": true,
+  "trades": []
+}

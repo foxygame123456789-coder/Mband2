@@ -1,0 +1,309 @@
+#Modules: turn each feature on or off.
+[modules]
+	#Economy tab, Ceitil balance, bank and shop.
+	economy = true
+	#Bank: deposit, withdraw and transfer money.
+	bank = true
+	#Shop: buy and sell items.
+	shop = true
+	#Server warps.
+	warps = true
+	#Player homes.
+	homes = true
+	#Travel requests between players.
+	tpa = true
+	#The new chat (global, group and direct).
+	chat = true
+	#Friend groups for the chat.
+	groups = true
+	#Help pages.
+	help = true
+	#Land claims: protection, the claims tab and the claims shown on the map. Claims are kept when off.
+	claims = true
+	#Map: the map tab and what Diorama maps share (explored map, locations, players, claims).
+	map = true
+	#Keep the shared explored map of Mochos Esenciales on a dedicated server with Diorama 0.9.0 or later sharing its own map (share-map in diorama-server.properties). Off: Diorama's is used and ours stays paused (it keeps recording). Shared locations, players and claims are not affected.
+	mapOwnShared = true
+
+#Travel: warps, homes and travel requests.
+[travel]
+	#Seconds to wait before a teleport.
+	# Default: 3
+	# Range: 0 ~ 60
+	warmupSeconds = 3
+	#Cancel a pending teleport if the player moves.
+	cancelOnMove = true
+	#Travels open a portal the player walks through (its outline while waiting). Off: classic teleport.
+	portals = true
+	#Seconds a travel portal stays open (the way back too).
+	# Default: 5
+	# Range: 1 ~ 60
+	portalOpenSeconds = 5
+	#Creatures, items and other entities go through portals too (free; a player's mount and the creatures on their lead go along with them).
+	portalEntities = true
+	#Only entities whose hitbox fits in the portal go through it. Off: any size.
+	portalEntitiesFit = false
+	#Seconds a travel request stays open.
+	# Default: 60
+	# Range: 10 ~ 600
+	requestTimeoutSeconds = 60
+	#Homes per player (admins can change it per player).
+	# Default: 3
+	# Range: 0 ~ 100
+	homeLimit = 3
+	#Price in ceitiles of a warp travel.
+	# Default: 5
+	# Range: 0 ~ 1000000000
+	price_warp = 10
+	#Seconds between two warp travels.
+	# Default: 10
+	# Range: 0 ~ 86400
+	cooldown_warp = 10
+	#Price in ceitiles of a home travel.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	price_home = 5
+	#Seconds between two home travels.
+	# Default: 10
+	# Range: 0 ~ 86400
+	cooldown_home = 10
+	#Price in ceitiles of a tpa travel.
+	# Default: 5
+	# Range: 0 ~ 1000000000
+	price_tpa = 15
+	#Seconds between two tpa travels.
+	# Default: 30
+	# Range: 0 ~ 86400
+	cooldown_tpa = 30
+
+#Economy
+[economy]
+	#Ceitiles in the bank of a new player.
+	# Default: 100
+	# Range: 0 ~ 1000000000
+	startingBalance = 100
+	#Percent kept by the server on player sales.
+	# Default: 0
+	# Range: 0 ~ 100
+	shopTaxPercent = 0
+	#Shop listings a player can have.
+	# Default: 10
+	# Range: 0 ~ 200
+	maxListingsPerPlayer = 10
+	#Days the sales history of each shop is kept.
+	# Default: 7
+	# Range: 1 ~ 365
+	salesHistoryDays = 7
+
+#Chat
+[chat]
+	#Longest chat message.
+	# Default: 256
+	# Range: 16 ~ 1000
+	maxLength = 256
+	#Messages a player may send every 10 seconds.
+	# Default: 8
+	# Range: 1 ~ 100
+	spamLimit = 8
+	#Groups a player can own.
+	# Default: 5
+	# Range: 0 ~ 50
+	maxGroupsPerPlayer = 5
+	#Members per group.
+	# Default: 20
+	# Range: 2 ~ 200
+	maxGroupMembers = 20
+	#Direct messages kept per conversation (0 = none are kept).
+	# Default: 100
+	# Range: 0 ~ 1000
+	directHistory = 100
+	#Show the players' prefixes and suffixes (chips, icons, text) around their names in the chat.
+	prefixes = true
+
+#Admin commands: admin-only unless opened to every player, with a price and a cooldown.
+[commands]
+	#Every player may use /tps on themselves (admins always can).
+	tps_open = false
+	#Price in ceitiles of each /tps of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	tps_price = 0
+	#Seconds between two /tps of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	tps_cooldown = 0
+	#Every player may use /feed on themselves (admins always can).
+	feed_open = false
+	#Price in ceitiles of each /feed of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	feed_price = 0
+	#Seconds between two /feed of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	feed_cooldown = 0
+	#Every player may use /heal on themselves (admins always can).
+	heal_open = false
+	#Price in ceitiles of each /heal of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	heal_price = 0
+	#Seconds between two /heal of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	heal_cooldown = 0
+	#Every player may use /repair on themselves (admins always can).
+	repair_open = false
+	#Price in ceitiles of each /repair of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	repair_price = 0
+	#Seconds between two /repair of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	repair_cooldown = 0
+	#Every player may use /vanish on themselves (admins always can).
+	vanish_open = false
+	#Price in ceitiles of each /vanish of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	vanish_price = 0
+	#Seconds between two /vanish of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	vanish_cooldown = 0
+	#Every player may use /invsee on themselves (admins always can).
+	invsee_open = false
+	#Price in ceitiles of each /invsee of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	invsee_price = 0
+	#Seconds between two /invsee of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	invsee_cooldown = 0
+	#Every player may use /enderchest on themselves (admins always can).
+	enderchest_open = false
+	#Price in ceitiles of each /enderchest of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	enderchest_price = 0
+	#Seconds between two /enderchest of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	enderchest_cooldown = 0
+	#Every player may use /fly on themselves (admins always can).
+	fly_open = false
+	#Price in ceitiles of each /fly of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	fly_price = 0
+	#Seconds between two /fly of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	fly_cooldown = 0
+	#Every player may use /god on themselves (admins always can).
+	god_open = false
+	#Price in ceitiles of each /god of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	god_price = 0
+	#Seconds between two /god of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	god_cooldown = 0
+	#Every player may use /speed on themselves (admins always can).
+	speed_open = false
+	#Price in ceitiles of each /speed of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	speed_price = 0
+	#Seconds between two /speed of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	speed_cooldown = 0
+	#Every player may use /gamemode on themselves (admins always can).
+	gamemode_open = false
+	#Price in ceitiles of each /gamemode of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	gamemode_price = 0
+	#Seconds between two /gamemode of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	gamemode_cooldown = 0
+	#Every player may use /clearinv on themselves (admins always can).
+	clearinv_open = false
+	#Price in ceitiles of each /clearinv of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	clearinv_price = 0
+	#Seconds between two /clearinv of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	clearinv_cooldown = 0
+	#Every player may use /top on themselves (admins always can).
+	top_open = false
+	#Price in ceitiles of each /top of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	top_price = 0
+	#Seconds between two /top of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	top_cooldown = 0
+	#Every player may use /near on themselves (admins always can).
+	near_open = false
+	#Price in ceitiles of each /near of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	near_price = 0
+	#Seconds between two /near of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	near_cooldown = 0
+	#Every player may use /whois on themselves (admins always can).
+	whois_open = false
+	#Price in ceitiles of each /whois of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	whois_price = 0
+	#Seconds between two /whois of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	whois_cooldown = 0
+	#Every player may use /broadcast on themselves (admins always can).
+	broadcast_open = false
+	#Price in ceitiles of each /broadcast of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	broadcast_price = 0
+	#Seconds between two /broadcast of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	broadcast_cooldown = 0
+	#Every player may use /nick on themselves (admins always can).
+	nick_open = false
+	#Price in ceitiles of each /nick of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 1000000000
+	nick_price = 0
+	#Seconds between two /nick of a player who is not an admin.
+	# Default: 0
+	# Range: 0 ~ 86400
+	nick_cooldown = 0
+
+#General
+[general]
+	#Operator level needed to see the Administration tab and admin actions.
+	# Default: 3
+	# Range: 1 ~ 4
+	adminPermissionLevel = 3
+	#Percent of the players of a world that must sleep to skip the night (replaces the game rule).
+	# Default: 50
+	# Range: 0 ~ 100
+	sleepPercent = 50
+	#Seconds the sky takes to move to the morning when the night is skipped (0 = at once, like vanilla).
+	# Default: 5
+	# Range: 0 ~ 30
+	nightSkipSeconds = 5

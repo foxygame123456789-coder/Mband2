@@ -1,0 +1,38 @@
+[OptimizationSettings]
+	#Enable automatic high-speed flight corridors at server startup. Players return to normal loading when slowing down; commands override this for the current session.
+	flightChunksDefault = true
+	#Negotiate optional Zstd with matching clients; vanilla/older/unsupported clients keep zlib. Restart required.
+	negotiatedCompression = true
+	#Optional bundled libdeflate on Windows x86_64; self-test and Deflater fallback. Restart required.
+	nativeCompression = true
+	#Share validated ground paths between ordinary zombies chasing the same player; unsafe routes use vanilla.
+	flockAi = true
+	#Distance-based motion snapshots only for clients with this same JAR and completed handshake. Restart required.
+	distancePackets = true
+	#Use pooled direct buffers with Java Deflater. Restart server after changing network settings.
+	directCompression = true
+	#Batch selected entity/chunk flushes after login; other packet types flush immediately.
+	flushBatching = true
+	#Scheduling delay, not a hard latency guarantee if the event loop is overloaded.
+	# Default: 2
+	# Range: 1 ~ 5
+	flushDelayMillis = 2
+	# Default: 128
+	# Range: 2 ~ 1024
+	flushMaxRequests = 128
+	#Restore day-time after the server is empty for 5 minutes. This does not pause world simulation.
+	preserveEmptyDayTime = true
+	aiThrottle = true
+	# Default: 10
+	# Range: 2 ~ 100
+	aiIntervalTicks = 10
+	# Default: 28
+	# Range: 16 ~ 128
+	aiNearDistance = 28
+	# Default: 36
+	# Range: 17 ~ 192
+	aiFarDistance = 36
+	#Only these vanilla mob types may have idle tasks throttled. Villagers and pets are excluded.
+	aiTypes = ["minecraft:zombie", "minecraft:skeleton", "minecraft:creeper", "minecraft:cow", "minecraft:pig", "minecraft:sheep", "minecraft:chicken"]
+	#List of ITEMS to auto-set lifespan. Format: 'modid:item_id max_ticks'
+	entityAgeLimits = ["minecraft:item 6000", "minecraft:cobblestone 600", "minecraft:dirt 600", "minecraft:andesite 400", "minecraft:diorite 400", "minecraft:granite 400", "minecraft:tuff 400", "minecraft:deepslate 600", "minecraft:rotten_flesh 1200", "minecraft:bone 1200", "minecraft:string 1200", "minecraft:arrow 600", "minecraft:wheat_seeds 300", "minecraft:ender_pearl 1200", "minecraft:gold_nugget 1200"]

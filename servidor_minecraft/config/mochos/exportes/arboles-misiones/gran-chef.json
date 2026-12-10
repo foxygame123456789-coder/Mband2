@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "gastronomia",
+      "title": "Gran chef",
+      "description": "Prueba todo lo que se puede comer en Minecraft.",
+      "icon": "minecraft:cake",
+      "color": "#E88A4A"
+    }
+  ],
+  "quests": [
+    {
+      "id": "chef_huerto",
+      "chapter": "gastronomia",
+      "title": "Del huerto",
+      "description": "Frutas y verduras, crudas o al horno.",
+      "icon": "minecraft:carrot",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "chef_hambre"
+      ],
+      "objectives": [
+        {
+          "type": "eat",
+          "target": "minecraft:apple",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:carrot",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:potato",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:baked_potato",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:beetroot",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:melon_slice",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:sweet_berries",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:glow_berries",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:bread",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:dried_kelp",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 250
+        },
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "chef_carnes",
+      "chapter": "gastronomia",
+      "title": "Carnes",
+      "description": "Cruda o cocinada: probar no es lo mismo que recomendar.",
+      "icon": "minecraft:cooked_beef",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "chef_hambre"
+      ],
+      "objectives": [
+        {
+          "type": "eat",
+          "target": "minecraft:beef",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:cooked_beef",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:porkchop",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:cooked_porkchop",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:chicken",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:cooked_chicken",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:mutton",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:cooked_mutton",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:rabbit",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:cooked_rabbit",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 250
+        },
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "chef_pescados",
+      "chapter": "gastronomia",
+      "title": "Pescados",
+      "description": "Ojo con el pez globo: mejor ten leche a mano.",
+      "icon": "minecraft:cooked_cod",
+      "x": 3,
+      "y": 0,
+      "requires": [
+        "chef_hambre"
+      ],
+      "objectives": [
+        {
+          "type": "eat",
+          "target": "minecraft:cod",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:cooked_cod",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:salmon",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:cooked_salmon",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:tropical_fish",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:pufferfish",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 150
+        },
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "chef_cocina",
+      "chapter": "gastronomia",
+      "title": "De la cocina",
+      "description": "Recetas de mesa de trabajo y algo de miel.",
+      "icon": "minecraft:pumpkin_pie",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "chef_hambre"
+      ],
+      "objectives": [
+        {
+          "type": "eat",
+          "target": "minecraft:mushroom_stew",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:beetroot_soup",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:rabbit_stew",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:suspicious_stew",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:cookie",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:pumpkin_pie",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:honey_bottle",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 175
+        },
+        {
+          "type": "xp",
+          "count": 70
+        }
+      ]
+    },
+    {
+      "id": "chef_raros",
+      "chapter": "gastronomia",
+      "title": "Platos raros",
+      "description": "Lo que solo un valiente se come. La manzana de Notch se encuentra en cofres.",
+      "icon": "minecraft:chorus_fruit",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "chef_hambre"
+      ],
+      "objectives": [
+        {
+          "type": "eat",
+          "target": "minecraft:rotten_flesh",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:spider_eye",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:poisonous_potato",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:chorus_fruit",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:golden_carrot",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:golden_apple",
+          "count": 1
+        },
+        {
+          "type": "eat",
+          "target": "minecraft:enchanted_golden_apple",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 175
+        },
+        {
+          "type": "xp",
+          "count": 70
+        }
+      ]
+    },
+    {
+      "id": "chef_hambre",
+      "chapter": "gastronomia",
+      "title": "Hambre de aventura",
+      "description": "Come algo, lo que sea. Un buen chef empieza por probar.",
+      "icon": "minecraft:bread",
+      "x": 0,
+      "y": 0,
+      "objectives": [
+        {
+          "type": "eat",
+          "target": "*",
+          "count": 3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:bowl",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "chef_dieta",
+      "chapter": "gastronomia",
+      "title": "Dieta equilibrada",
+      "description": "Has comido de todo. El logro «Una dieta equilibrada» es tuyo.",
+      "icon": "minecraft:golden_apple",
+      "x": 4,
+      "y": 1,
+      "requires": [
+        "chef_huerto",
+        "chef_carnes",
+        "chef_pescados",
+        "chef_cocina",
+        "chef_raros"
+      ],
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:husbandry/balanced_diet",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:cake",
+          "count": 1
+        },
+        {
+          "type": "money",
+          "count": 1200
+        },
+        {
+          "type": "xp",
+          "count": 500
+        }
+      ]
+    }
+  ]
+}

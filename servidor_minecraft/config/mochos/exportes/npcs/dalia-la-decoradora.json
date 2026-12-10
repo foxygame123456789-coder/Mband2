@@ -1,0 +1,319 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Ejemplo de Mochos NPCs. Impórtalo desde Administración > NPCs (Crear aquí, Importar desde archivo o desde el portapapeles): se crea delante de ti. mode sell = el comerciante vende (price en ceitiles y/o cost_a/cost_b en ítems); mode buy = el comerciante compra y paga price. server = sin dueño; unlimited = nunca se agota.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&dDalia &7la decoradora",
+  "name_visible": true,
+  "glow": false,
+  "banker": false,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:villager",
+  "profession": "minecraft:shepherd",
+  "biome": "minecraft:savanna",
+  "server": true,
+  "unlimited": true,
+  "size": 108,
+  "notify": true,
+  "trades": [
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:white_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:light_gray_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:gray_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:black_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:brown_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:red_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:orange_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:yellow_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:lime_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:green_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cyan_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:light_blue_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:blue_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:purple_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:magenta_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:pink_dye",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:poppy",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:dandelion",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cornflower",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:allium",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:blue_orchid",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:lily_of_the_valley",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:sunflower",
+        "count": 4
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:oak_leaves",
+        "count": 32
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:moss_block",
+        "count": 32
+      },
+      "price": 48
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:vine",
+        "count": 16
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:lily_pad",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:white_carpet",
+        "count": 32
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:white_candle",
+        "count": 4
+      },
+      "price": 24
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:white_banner",
+        "count": 1
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:painting",
+        "count": 4
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:item_frame",
+        "count": 4
+      },
+      "price": 24
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:glow_item_frame",
+        "count": 4
+      },
+      "price": 48
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:flower_pot",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:armor_stand",
+        "count": 1
+      },
+      "price": 24
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:campfire",
+        "count": 1
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:jack_o_lantern",
+        "count": 4
+      },
+      "price": 24
+    }
+  ]
+}

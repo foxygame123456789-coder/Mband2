@@ -1,0 +1,438 @@
+{
+  "descentDays": 14,
+  "zombieKillConverts": true,
+  "residentialShare": 0.3,
+  "workshopMaxTotal": 8,
+  "taxBase": 10.0,
+  "taxLevelBonus": 0.125,
+  "libraryTaxBonus": 0.1,
+  "taxAdultAge": 18,
+  "taxCatchUpWeeks": 4,
+  "playerSharePercent": 20,
+  "overdraftGraceWeeks": 2,
+  "happinessEquilibrium": [
+    {
+      "maxRate": 0,
+      "value": 55
+    },
+    {
+      "maxRate": 10,
+      "value": 50
+    },
+    {
+      "maxRate": 15,
+      "value": 47
+    },
+    {
+      "maxRate": 20,
+      "value": 44
+    },
+    {
+      "maxRate": 25,
+      "value": 40
+    },
+    {
+      "maxRate": 100,
+      "value": 35
+    }
+  ],
+  "chapelHappinessBonus": 2,
+  "theaterHappinessBonus": 2,
+  "capitalHappinessBonus": 5,
+  "feastCostPerResident": 1.0,
+  "feastHappiness": 10,
+  "birthBonusCostPerBirth": 3,
+  "birthBonusChance": 0.5,
+  "renovationWeeks": 4,
+  "scholarshipCostPerApprentice": 1.0,
+  "scholarshipXpMultiplier": 2.0,
+  "settlersCallCostPerResident": 1.0,
+  "freeCareCostPerResident": 0.5,
+  "freeCareIllnessMultiplier": 0.5,
+  "guardCost": 10,
+  "guardsPerBarracks": 2,
+  "festivalCostPerResident": 3.0,
+  "festivalHappiness": 20,
+  "schoolXpMultiplier": 1.25,
+  "infirmaryIllnessMultiplier": 0.75,
+  "apprenticeMinAge": 14,
+  "terrainMap": true,
+  "marketDiscount": 0.1,
+  "natureStep": 25,
+  "marketDayOfWeek": 6,
+  "marketStartHour": 8,
+  "marketEndHour": 18,
+  "marketSpendPerResident": 1.0,
+  "marketSalePrice": 1.0,
+  "marketHappiness": 3,
+  "marketDiscountPercent": 20,
+  "marketMerchants": 2,
+  "marketMerchantTicks": 6000,
+  "orderLotPrice": 2,
+  "maxOrdersPerPlayer": 5,
+  "maxLotsPerOrder": 10,
+  "registrySize": 300,
+  "crimeHappiness": 20,
+  "crimeChance": 0.05,
+  "prisonCrimeMultiplier": 0.5,
+  "theftMax": 5,
+  "arrestChancePerGuard": 0.25,
+  "arrestMaxChance": 0.9,
+  "judgmentDays": 3,
+  "prisonDays": 7,
+  "prisonHappiness": 10,
+  "pardonHappiness": 10,
+  "natureUnitsPerEmerald": {
+    "minecraft:wheat": 20,
+    "minecraft:potato": 26,
+    "minecraft:carrot": 22,
+    "minecraft:beetroot": 15,
+    "minecraft:pumpkin": 6,
+    "minecraft:melon_slice": 16,
+    "minecraft:bread": 6,
+    "minecraft:egg": 16,
+    "minecraft:cod": 15,
+    "minecraft:salmon": 13,
+    "minecraft:chicken": 14,
+    "minecraft:porkchop": 7,
+    "minecraft:beef": 10,
+    "minecraft:mutton": 7,
+    "minecraft:leather": 6,
+    "minecraft:white_wool": 18,
+    "minecraft:iron_ingot": 4,
+    "minecraft:coal": 15,
+    "minecraft:paper": 24,
+    "minecraft:oak_log": 16,
+    "minecraft:spruce_log": 16,
+    "minecraft:birch_log": 16,
+    "minecraft:jungle_log": 16,
+    "minecraft:acacia_log": 16,
+    "minecraft:dark_oak_log": 16,
+    "minecraft:mangrove_log": 16,
+    "minecraft:cherry_log": 16
+  },
+  "qualityMultipliers": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "beautifulSurface": 1.5,
+  "beautifulWindows": 2,
+  "beautifulDecor": 6,
+  "magnificentSurface": 2.0,
+  "magnificentWindows": 4,
+  "magnificentDecor": 12,
+  "publicBuildings": [
+    "inn",
+    "town_hall",
+    "storage",
+    "chapel",
+    "market",
+    "school",
+    "infirmary",
+    "armory",
+    "library",
+    "theater"
+  ],
+  "familiesPerWeek": [
+    0.25,
+    0.3333333333333333,
+    0.5,
+    1.0,
+    1.5
+  ],
+  "familyMinSize": 2,
+  "familyMaxSize": 4,
+  "ranks": [
+    {
+      "prestige": 0,
+      "population": 1,
+      "keyBuilding": "",
+      "taxMultiplier": 0.5,
+      "maxTaxRate": 10
+    },
+    {
+      "prestige": 15,
+      "population": 5,
+      "keyBuilding": "town_hall",
+      "taxMultiplier": 1.0,
+      "maxTaxRate": 15
+    },
+    {
+      "prestige": 35,
+      "population": 12,
+      "keyBuilding": "market",
+      "taxMultiplier": 1.3,
+      "maxTaxRate": 20
+    },
+    {
+      "prestige": 70,
+      "population": 22,
+      "keyBuilding": "armory",
+      "taxMultiplier": 1.6,
+      "maxTaxRate": 25
+    },
+    {
+      "prestige": 120,
+      "population": 35,
+      "keyBuilding": "*magnificent_public*",
+      "taxMultiplier": 2.0,
+      "maxTaxRate": 30
+    }
+  ],
+  "buildings": {
+    "house": {
+      "rank": 0,
+      "points": 1,
+      "maxCount": 20,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": true,
+      "workshop": false
+    },
+    "big_house": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 10,
+      "minSurface": 25,
+      "upkeep": 0,
+      "residential": true,
+      "workshop": false
+    },
+    "armorer": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "bakery": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "blacksmith": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "bookkeeper": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "butcher": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "cartographer": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "fishermans_hut": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "fletcher": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "leatherworker": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "mason": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "music_store": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "toolsmith": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "weaponsmith": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "weaving_mill": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": true
+    },
+    "graveyard": {
+      "rank": 0,
+      "points": 2,
+      "maxCount": 1,
+      "minSurface": 0,
+      "upkeep": 0,
+      "residential": false,
+      "workshop": false
+    },
+    "inn": {
+      "rank": 0,
+      "points": 3,
+      "maxCount": 2,
+      "minSurface": 30,
+      "upkeep": 1,
+      "residential": false,
+      "workshop": false
+    },
+    "town_hall": {
+      "rank": 1,
+      "points": 6,
+      "maxCount": 1,
+      "minSurface": 25,
+      "upkeep": 2,
+      "residential": false,
+      "workshop": false
+    },
+    "storage": {
+      "rank": 1,
+      "points": 3,
+      "maxCount": 2,
+      "minSurface": 0,
+      "upkeep": 1,
+      "residential": false,
+      "workshop": false
+    },
+    "chapel": {
+      "rank": 1,
+      "points": 4,
+      "maxCount": 1,
+      "minSurface": 25,
+      "upkeep": 1,
+      "residential": false,
+      "workshop": false
+    },
+    "market": {
+      "rank": 2,
+      "points": 6,
+      "maxCount": 1,
+      "minSurface": 0,
+      "upkeep": 2,
+      "residential": false,
+      "workshop": false
+    },
+    "school": {
+      "rank": 2,
+      "points": 5,
+      "maxCount": 2,
+      "minSurface": 25,
+      "upkeep": 2,
+      "residential": false,
+      "workshop": false
+    },
+    "infirmary": {
+      "rank": 2,
+      "points": 5,
+      "maxCount": 2,
+      "minSurface": 30,
+      "upkeep": 2,
+      "residential": false,
+      "workshop": false
+    },
+    "armory": {
+      "rank": 3,
+      "points": 6,
+      "maxCount": 2,
+      "minSurface": 36,
+      "upkeep": 3,
+      "residential": false,
+      "workshop": false
+    },
+    "library": {
+      "rank": 3,
+      "points": 5,
+      "maxCount": 2,
+      "minSurface": 25,
+      "upkeep": 2,
+      "residential": false,
+      "workshop": false
+    },
+    "theater": {
+      "rank": 4,
+      "points": 10,
+      "maxCount": 1,
+      "minSurface": 64,
+      "upkeep": 4,
+      "residential": false,
+      "workshop": false
+    },
+    "prison": {
+      "rank": 2,
+      "points": 4,
+      "maxCount": 1,
+      "minSurface": 9,
+      "upkeep": 2,
+      "residential": false,
+      "workshop": false
+    }
+  }
+}

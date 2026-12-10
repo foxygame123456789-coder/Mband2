@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "jefes",
+      "title": "Jefes y desafíos",
+      "description": "Los enemigos más duros del juego, para cuando quieras más.",
+      "icon": "minecraft:wither_skeleton_skull",
+      "color": "#707080"
+    }
+  ],
+  "quests": [
+    {
+      "id": "guardian",
+      "chapter": "jefes",
+      "title": "El guardián anciano",
+      "description": "Los monumentos oceánicos tienen 3 guardianes ancianos que causan fatiga minera. Lleva pociones de respiración acuática.",
+      "icon": "minecraft:prismarine_shard",
+      "x": 0,
+      "y": 0,
+      "requires": [
+        "armadura_hierro"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:elder_guardian",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:sponge",
+          "count": 4
+        },
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "calaveras",
+      "chapter": "jefes",
+      "title": "Tres calaveras",
+      "description": "Los esqueletos wither de las fortalezas a veces sueltan su calavera. Necesitas 3.",
+      "icon": "minecraft:wither_skeleton_skull",
+      "x": 0,
+      "y": 2,
+      "requires": [
+        "fortaleza"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:wither_skeleton_skull",
+          "count": 3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "wither",
+      "chapter": "jefes",
+      "title": "El Wither",
+      "description": "4 de arena de almas en T y las 3 calaveras encima. ¡Hazlo lejos de casa! Suelta una estrella del Nether.",
+      "icon": "minecraft:nether_star",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "calaveras"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:wither",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1500
+        },
+        {
+          "type": "xp",
+          "count": 800
+        }
+      ]
+    },
+    {
+      "id": "faro",
+      "chapter": "jefes",
+      "title": "Un faro",
+      "description": "La estrella del Nether hace un faro: efectos para toda tu base.",
+      "icon": "minecraft:beacon",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "wither"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:beacon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "camaras",
+      "chapter": "jefes",
+      "title": "Cámaras de desafío",
+      "description": "Bajo tierra hay cámaras de cobre con generadores de desafío y breezes.",
+      "icon": "minecraft:trial_key",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "herramientas_hierro"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:breeze",
+          "count": 3
+        },
+        {
+          "type": "item",
+          "target": "minecraft:trial_key",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "ciudad_antigua",
+      "chapter": "jefes",
+      "title": "La ciudad antigua",
+      "description": "En la oscuridad profunda, bajo las montañas, hay ciudades en ruinas llenas de sculk. Camina agachado: los chilladores llaman al Warden.",
+      "icon": "minecraft:sculk_catalyst",
+      "x": 0,
+      "y": 4,
+      "requires": [
+        "herramientas_hierro"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:ancient_city",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:echo_shard",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "warden",
+      "chapter": "jefes",
+      "title": "El Warden",
+      "description": "Es ciego, te encuentra por el ruido y el olfato, y golpea a través de los escudos. Mejor esquivarlo... pero si quieres el desafío: armadura de netherite, pociones de fuerza y arcos.",
+      "icon": "minecraft:sculk_shrieker",
+      "x": 1,
+      "y": 4,
+      "requires": [
+        "ciudad_antigua"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "minecraft:warden",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:netherite_upgrade_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "money",
+          "count": 2500
+        },
+        {
+          "type": "xp",
+          "count": 1200
+        }
+      ]
+    },
+    {
+      "id": "sigilo",
+      "chapter": "jefes",
+      "title": "Sigilo",
+      "description": "Agáchate junto a un sensor o un chillador de sculk sin que te detecte.",
+      "icon": "minecraft:sculk_sensor",
+      "x": 2,
+      "y": 4,
+      "requires": [
+        "ciudad_antigua"
+      ],
+      "optional": true,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/avoid_vibration",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    }
+  ]
+}

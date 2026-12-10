@@ -1,0 +1,392 @@
+{
+  "mochos": "server_shop",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Tienda de ejemplo. Un poco de todo en una sola tienda: comida, construcción, equipo de hierro y granja; compra cosechas, botín de monstruos y algunos minerales a precio bajo. Para más variedad usa las tiendas temáticas (mercado, construcción, decoración, aventurero y cambio). Cárgala desde Administración > Configuraciones > Tienda del servidor. Es una tienda completa por sí sola: cárgala con «Reemplazar», no junto a las temáticas. price = lo que paga el jugador por un lote; buy_price = lo que paga el servidor por un lote (0 = no compra); lot = objetos por lote.",
+  "data": {
+    "listings": [
+      {
+        "item": "minecraft:bread",
+        "lot": 16,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cooked_beef",
+        "lot": 16,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:baked_potato",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:golden_carrot",
+        "lot": 8,
+        "price": 160,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cake",
+        "lot": 1,
+        "price": 30,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:oak_log",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:spruce_log",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:stone_bricks",
+        "lot": 64,
+        "price": 96,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:glass",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:white_wool",
+        "lot": 16,
+        "price": 48,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bricks",
+        "lot": 64,
+        "price": 160,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:torch",
+        "lot": 32,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:lantern",
+        "lot": 4,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_pickaxe",
+        "lot": 1,
+        "price": 180,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_axe",
+        "lot": 1,
+        "price": 180,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_chestplate",
+        "lot": 1,
+        "price": 360,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:shield",
+        "lot": 1,
+        "price": 90,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bow",
+        "lot": 1,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:arrow",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": {
+          "id": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:efficiency": 2
+              }
+            }
+          }
+        },
+        "lot": 1,
+        "price": 450,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": {
+          "id": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:unbreaking": 2
+              }
+            }
+          }
+        },
+        "lot": 1,
+        "price": 450,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:shears",
+        "lot": 1,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:fishing_rod",
+        "lot": 1,
+        "price": 45,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bucket",
+        "lot": 1,
+        "price": 60,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:map",
+        "lot": 1,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:lead",
+        "lot": 1,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:name_tag",
+        "lot": 1,
+        "price": 250,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:saddle",
+        "lot": 1,
+        "price": 300,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:redstone",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:hopper",
+        "lot": 1,
+        "price": 140,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:rail",
+        "lot": 32,
+        "price": 96,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:wheat_seeds",
+        "lot": 32,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bone_meal",
+        "lot": 32,
+        "price": 48,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:oak_sapling",
+        "lot": 8,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:wheat",
+        "lot": 32,
+        "price": 48,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:carrot",
+        "lot": 16,
+        "price": 24,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:potato",
+        "lot": 16,
+        "price": 24,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:sugar_cane",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 4,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:pumpkin",
+        "lot": 8,
+        "price": 24,
+        "buy_price": 4,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:melon_slice",
+        "lot": 32,
+        "price": 24,
+        "buy_price": 4,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:leather",
+        "lot": 8,
+        "price": 32,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:feather",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:rotten_flesh",
+        "lot": 64,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bone",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:string",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:gunpowder",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 24,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:spider_eye",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "lot": 4,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:coal",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 24,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 24,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:diamond",
+        "lot": 1,
+        "price": 0,
+        "buy_price": 10,
+        "infinite": true
+      }
+    ]
+  }
+}

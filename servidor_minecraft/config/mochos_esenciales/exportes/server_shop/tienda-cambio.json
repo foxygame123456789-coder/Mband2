@@ -1,0 +1,80 @@
+{
+  "mochos": "server_shop",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Casa de cambio. OPCIONAL. Solo compra minerales, a un precio muy por debajo de lo que paga el trabajo de Minero. Si tu servidor tiene granjas de hierro (gólems) o de oro (piglins), quita esas dos líneas: darían dinero sin límite. Cárgala desde Administración > Configuraciones > Tienda del servidor. Las tiendas temáticas no repiten objetos: carga la primera con «Reemplazar» y las demás con «Añadir». price = lo que paga el jugador por un lote; buy_price = lo que paga el servidor por un lote (0 = no compra); lot = objetos por lote.",
+  "data": {
+    "listings": [
+      {
+        "item": "minecraft:coal",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "lot": 64,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 24,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "lot": 16,
+        "price": 0,
+        "buy_price": 24,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:lapis_lazuli",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:redstone",
+        "lot": 64,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:amethyst_shard",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:quartz",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:diamond",
+        "lot": 1,
+        "price": 0,
+        "buy_price": 10,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:netherite_scrap",
+        "lot": 1,
+        "price": 0,
+        "buy_price": 50,
+        "infinite": true
+      }
+    ]
+  }
+}

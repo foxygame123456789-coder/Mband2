@@ -1,0 +1,290 @@
+{
+  "mochos": "server_shop",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Mercado de la plaza. Comida, semillas, retoños y útiles de granja. Compra las cosechas y productos de granja a precio bajo (un cuarto de lo que paga el trabajo de Granjero). Cárgala desde Administración > Configuraciones > Tienda del servidor. Las tiendas temáticas no repiten objetos: carga la primera con «Reemplazar» y las demás con «Añadir». price = lo que paga el jugador por un lote; buy_price = lo que paga el servidor por un lote (0 = no compra); lot = objetos por lote.",
+  "data": {
+    "listings": [
+      {
+        "item": "minecraft:bread",
+        "lot": 16,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:baked_potato",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cooked_beef",
+        "lot": 16,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cooked_porkchop",
+        "lot": 16,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cooked_chicken",
+        "lot": 16,
+        "price": 56,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cooked_cod",
+        "lot": 16,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:pumpkin_pie",
+        "lot": 8,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cookie",
+        "lot": 32,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:golden_carrot",
+        "lot": 8,
+        "price": 160,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cake",
+        "lot": 1,
+        "price": 30,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:egg",
+        "lot": 16,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:wheat_seeds",
+        "lot": 32,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:beetroot_seeds",
+        "lot": 32,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:pumpkin_seeds",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:melon_seeds",
+        "lot": 8,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:wheat",
+        "lot": 32,
+        "price": 48,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:carrot",
+        "lot": 16,
+        "price": 24,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:potato",
+        "lot": 16,
+        "price": 24,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:beetroot",
+        "lot": 32,
+        "price": 48,
+        "buy_price": 12,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:sugar_cane",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 4,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:pumpkin",
+        "lot": 8,
+        "price": 24,
+        "buy_price": 4,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:melon_slice",
+        "lot": 32,
+        "price": 24,
+        "buy_price": 4,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cocoa_beans",
+        "lot": 16,
+        "price": 32,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:sweet_berries",
+        "lot": 16,
+        "price": 16,
+        "buy_price": 4,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:apple",
+        "lot": 16,
+        "price": 48,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bone_meal",
+        "lot": 32,
+        "price": 48,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:oak_sapling",
+        "lot": 8,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:spruce_sapling",
+        "lot": 8,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:birch_sapling",
+        "lot": 8,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:acacia_sapling",
+        "lot": 8,
+        "price": 24,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:jungle_sapling",
+        "lot": 8,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:dark_oak_sapling",
+        "lot": 8,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cherry_sapling",
+        "lot": 8,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:leather",
+        "lot": 8,
+        "price": 32,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:feather",
+        "lot": 32,
+        "price": 0,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:honeycomb",
+        "lot": 8,
+        "price": 0,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_hoe",
+        "lot": 1,
+        "price": 100,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:shears",
+        "lot": 1,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bucket",
+        "lot": 1,
+        "price": 60,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:lead",
+        "lot": 1,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "coleccionista",
+      "title": "Coleccionista",
+      "description": "Discos de música, fragmentos de cerámica y plantillas de herrería. Basta con tenerlos una vez.",
+      "icon": "minecraft:music_disc_cat",
+      "color": "#9C6ADE"
+    }
+  ],
+  "quests": [
+    {
+      "id": "col_vitrina",
+      "chapter": "coleccionista",
+      "title": "Una vitrina",
+      "description": "Un coleccionista necesita dónde exhibir: marcos y un tocadiscos.",
+      "icon": "minecraft:item_frame",
+      "x": 0,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:item_frame",
+          "count": 4
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:jukebox",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "col_discos_1",
+      "chapter": "coleccionista",
+      "title": "Discos (I)",
+      "description": "Los esqueletos sueltan discos si los mata un creeper. Otros salen de cofres de mazmorras y fortalezas.",
+      "icon": "minecraft:music_disc_13",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "col_vitrina"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_13",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_cat",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_blocks",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_chirp",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_far",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_mall",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_mellohi",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_stal",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_strad",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_ward",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "col_discos_2",
+      "chapter": "coleccionista",
+      "title": "Discos (II)",
+      "description": "Pigstep está en los bastiones, Otherside y 5 en la ciudad antigua, Relic en las ruinas de los caminos y Creator y Precipice en las cámaras de desafío.",
+      "icon": "minecraft:music_disc_pigstep",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "col_discos_1"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_11",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_wait",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_otherside",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_5",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_pigstep",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_relic",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_creator",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_creator_music_box",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:music_disc_precipice",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 600
+        },
+        {
+          "type": "xp",
+          "count": 300
+        }
+      ]
+    },
+    {
+      "id": "col_ceramica_1",
+      "chapter": "coleccionista",
+      "title": "Fragmentos de cerámica (I)",
+      "description": "Cepilla grava y arena sospechosas en ruinas y pirámides.",
+      "icon": "minecraft:brush",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "col_vitrina"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:angler_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:archer_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:arms_up_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:blade_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:brewer_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:burn_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:danger_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:explorer_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:flow_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:friend_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:guster_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:heart_pottery_sherd",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "col_ceramica_2",
+      "chapter": "coleccionista",
+      "title": "Fragmentos de cerámica (II)",
+      "description": "Cepilla grava y arena sospechosas en ruinas y pirámides.",
+      "icon": "minecraft:brush",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "col_ceramica_1"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:heartbreak_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:howl_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:miner_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:mourner_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:plenty_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:prize_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:scrape_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:sheaf_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:shelter_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:skull_pottery_sherd",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:snort_pottery_sherd",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "col_adornos_1",
+      "chapter": "coleccionista",
+      "title": "Adornos de armadura (I)",
+      "description": "Las plantillas de adorno salen de puestos, templos, fortalezas, bastiones, monumentos, ciudades antiguas, cámaras de desafío y ciudades del End.",
+      "icon": "minecraft:sentry_armor_trim_smithing_template",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "col_vitrina"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:sentry_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:dune_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:coast_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:wild_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:ward_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:eye_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:vex_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:tide_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:snout_armor_trim_smithing_template",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 500
+        },
+        {
+          "type": "xp",
+          "count": 250
+        }
+      ]
+    },
+    {
+      "id": "col_adornos_2",
+      "chapter": "coleccionista",
+      "title": "Adornos de armadura (II)",
+      "description": "Las plantillas de adorno salen de puestos, templos, fortalezas, bastiones, monumentos, ciudades antiguas, cámaras de desafío y ciudades del End.",
+      "icon": "minecraft:sentry_armor_trim_smithing_template",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "col_adornos_1"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:rib_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:spire_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:wayfinder_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:shaper_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:silence_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:raiser_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:host_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:flow_armor_trim_smithing_template",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:bolt_armor_trim_smithing_template",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 500
+        },
+        {
+          "type": "xp",
+          "count": 250
+        }
+      ]
+    },
+    {
+      "id": "col_museo",
+      "chapter": "coleccionista",
+      "title": "El museo",
+      "description": "Todos los discos, fragmentos y adornos. Tu colección merece un edificio propio.",
+      "icon": "minecraft:decorated_pot",
+      "x": 3,
+      "y": 1,
+      "requires": [
+        "col_discos_2",
+        "col_ceramica_2",
+        "col_adornos_2"
+      ],
+      "objectives": [
+        {
+          "type": "check",
+          "count": 1,
+          "label": "Inaugura tu museo"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:diamond_block",
+          "count": 1
+        },
+        {
+          "type": "money",
+          "count": 2000
+        },
+        {
+          "type": "xp",
+          "count": 600
+        }
+      ]
+    }
+  ]
+}

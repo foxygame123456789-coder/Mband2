@@ -1,0 +1,253 @@
+{
+  "_help": "Misiones aleatorias de Mochos NPCs. Se editan desde Administración → NPCs → Misiones aleatorias. Sirven ids de otros mods; seconds es el tiempo de una misión común y time_bonus el tiempo extra de cada epicidad en %.",
+  "version": 2,
+  "kinds": {
+    "kill_players": {
+      "weight": 1,
+      "min": 1,
+      "max": 3,
+      "seconds": 1200
+    },
+    "hunt_player": {
+      "weight": 1,
+      "min": 1,
+      "max": 1,
+      "seconds": 900
+    },
+    "kill_mobs": {
+      "weight": 1,
+      "min": 5,
+      "max": 12,
+      "seconds": 900,
+      "targets": [
+        "minecraft:zombie",
+        "minecraft:skeleton",
+        "minecraft:spider",
+        "minecraft:creeper",
+        "minecraft:enderman",
+        "minecraft:witch",
+        "minecraft:slime",
+        "minecraft:drowned",
+        "minecraft:husk",
+        "minecraft:stray",
+        "minecraft:pillager",
+        "minecraft:blaze"
+      ]
+    },
+    "collect": {
+      "weight": 1,
+      "min": 8,
+      "max": 32,
+      "seconds": 1200,
+      "targets": [
+        "minecraft:wheat",
+        "minecraft:carrot",
+        "minecraft:potato",
+        "minecraft:oak_log",
+        "minecraft:cobblestone",
+        "minecraft:iron_ingot",
+        "minecraft:sugar_cane",
+        "minecraft:pumpkin",
+        "minecraft:melon_slice",
+        "minecraft:kelp",
+        "minecraft:bamboo",
+        "minecraft:cactus",
+        "minecraft:sweet_berries",
+        "minecraft:leather",
+        "minecraft:feather",
+        "minecraft:string",
+        "minecraft:bone",
+        "minecraft:gunpowder",
+        "minecraft:copper_ingot",
+        "minecraft:glow_berries"
+      ]
+    },
+    "milk_mooshroom": {
+      "weight": 1,
+      "min": 1,
+      "max": 3,
+      "seconds": 3600
+    },
+    "grow_azalea": {
+      "weight": 1,
+      "min": 1,
+      "max": 2,
+      "seconds": 2400
+    },
+    "go_to": {
+      "weight": 1,
+      "min": 3,
+      "max": 8,
+      "seconds": 600
+    },
+    "find_structure": {
+      "weight": 1,
+      "min": 1,
+      "max": 1,
+      "seconds": 2700,
+      "targets": [
+        "minecraft:village_plains",
+        "minecraft:village_desert",
+        "minecraft:village_savanna",
+        "minecraft:village_taiga",
+        "minecraft:village_snowy",
+        "minecraft:pillager_outpost",
+        "minecraft:desert_pyramid",
+        "minecraft:jungle_pyramid",
+        "minecraft:swamp_hut",
+        "minecraft:igloo",
+        "minecraft:ruined_portal",
+        "minecraft:shipwreck",
+        "minecraft:mineshaft",
+        "minecraft:trail_ruins"
+      ]
+    },
+    "craft": {
+      "weight": 1,
+      "min": 2,
+      "max": 8,
+      "seconds": 900,
+      "targets": [
+        "minecraft:bread",
+        "minecraft:cake",
+        "minecraft:torch",
+        "minecraft:chest",
+        "minecraft:bookshelf",
+        "minecraft:lantern",
+        "minecraft:campfire",
+        "minecraft:iron_pickaxe",
+        "minecraft:golden_carrot",
+        "minecraft:cookie",
+        "minecraft:painting",
+        "minecraft:composter",
+        "minecraft:barrel",
+        "minecraft:pumpkin_pie",
+        "minecraft:spyglass"
+      ]
+    },
+    "mine": {
+      "weight": 1,
+      "min": 16,
+      "max": 48,
+      "seconds": 900,
+      "targets": [
+        "minecraft:stone",
+        "minecraft:deepslate",
+        "minecraft:coal_ore",
+        "minecraft:iron_ore",
+        "minecraft:copper_ore",
+        "minecraft:oak_log",
+        "minecraft:birch_log",
+        "minecraft:spruce_log",
+        "minecraft:sand",
+        "minecraft:gravel",
+        "minecraft:clay"
+      ]
+    },
+    "fish": {
+      "weight": 1,
+      "min": 3,
+      "max": 8,
+      "seconds": 1200
+    },
+    "breed": {
+      "weight": 1,
+      "min": 2,
+      "max": 5,
+      "seconds": 900,
+      "targets": [
+        "minecraft:cow",
+        "minecraft:sheep",
+        "minecraft:pig",
+        "minecraft:chicken",
+        "minecraft:rabbit",
+        "minecraft:goat"
+      ]
+    }
+  },
+  "rarities": {
+    "common": {
+      "weight": 45,
+      "scale": 1.0,
+      "time_bonus": 0,
+      "money": 40,
+      "xp": 10,
+      "items": 1,
+      "rewards": [
+        "minecraft:bread 8",
+        "minecraft:iron_ingot 4",
+        "minecraft:coal 16",
+        "minecraft:arrow 16",
+        "minecraft:torch 16",
+        "minecraft:cooked_porkchop 6",
+        "minecraft:oak_log 16"
+      ]
+    },
+    "uncommon": {
+      "weight": 28,
+      "scale": 1.4,
+      "time_bonus": 35,
+      "money": 100,
+      "xp": 25,
+      "items": 1,
+      "rewards": [
+        "minecraft:gold_ingot 6",
+        "minecraft:iron_ingot 10",
+        "minecraft:lapis_lazuli 12",
+        "minecraft:redstone 16",
+        "minecraft:cooked_beef 16",
+        "minecraft:experience_bottle 8",
+        "minecraft:emerald 4"
+      ]
+    },
+    "rare": {
+      "weight": 16,
+      "scale": 1.9,
+      "time_bonus": 70,
+      "money": 250,
+      "xp": 60,
+      "items": 2,
+      "rewards": [
+        "minecraft:diamond 2",
+        "minecraft:emerald 10",
+        "minecraft:golden_apple 2",
+        "minecraft:ender_pearl 4",
+        "minecraft:name_tag 1",
+        "minecraft:saddle 1",
+        "minecraft:blaze_rod 4"
+      ]
+    },
+    "epic": {
+      "weight": 8,
+      "scale": 2.6,
+      "time_bonus": 105,
+      "money": 600,
+      "xp": 120,
+      "items": 2,
+      "rewards": [
+        "minecraft:diamond 5",
+        "minecraft:netherite_scrap 2",
+        "minecraft:totem_of_undying 1",
+        "minecraft:golden_apple 6",
+        "minecraft:experience_bottle 32",
+        "minecraft:shulker_shell 2"
+      ]
+    },
+    "legendary": {
+      "weight": 3,
+      "scale": 3.5,
+      "time_bonus": 140,
+      "money": 1500,
+      "xp": 250,
+      "items": 2,
+      "rewards": [
+        "minecraft:netherite_ingot 1",
+        "minecraft:enchanted_golden_apple 1",
+        "minecraft:diamond_block 2",
+        "minecraft:totem_of_undying 2",
+        "minecraft:heart_of_the_sea 1",
+        "minecraft:shulker_shell 4"
+      ]
+    }
+  }
+}

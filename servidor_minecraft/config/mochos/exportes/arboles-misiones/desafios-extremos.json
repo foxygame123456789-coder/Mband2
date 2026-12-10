@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "extremos",
+      "title": "Desafíos extremos",
+      "description": "Los logros más difíciles del juego, para quien ya lo ha visto todo.",
+      "icon": "minecraft:totem_of_undying",
+      "color": "#D04848"
+    }
+  ],
+  "quests": [
+    {
+      "id": "ext_totem",
+      "chapter": "extremos",
+      "title": "Más allá de la muerte",
+      "description": "Usa un tótem de la inmortalidad (los evocadores lo sueltan).",
+      "icon": "minecraft:totem_of_undying",
+      "x": 0,
+      "y": 0,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/totem_of_undying",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "ext_francotirador",
+      "chapter": "extremos",
+      "title": "Duelo de francotiradores",
+      "description": "Mata a un esqueleto desde 50 bloques o más.",
+      "icon": "minecraft:bow",
+      "x": 1,
+      "y": 0,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/sniper_duel",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "ext_ballesta",
+      "chapter": "extremos",
+      "title": "Ballestero",
+      "description": "Cinco criaturas distintas con un solo disparo de ballesta perforante.",
+      "icon": "minecraft:crossbow",
+      "x": 2,
+      "y": 0,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/arbalistic",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 500
+        },
+        {
+          "type": "xp",
+          "count": 250
+        }
+      ]
+    },
+    {
+      "id": "ext_dos_pajaros",
+      "chapter": "extremos",
+      "title": "Dos pájaros, una flecha",
+      "description": "Dos fantasmas con una flecha perforante.",
+      "icon": "minecraft:phantom_membrane",
+      "x": 3,
+      "y": 0,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/two_birds_one_arrow",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "ext_heroe",
+      "chapter": "extremos",
+      "title": "Héroe de la aldea",
+      "description": "Defiende una aldea de un asalto completo.",
+      "icon": "minecraft:white_banner",
+      "x": 4,
+      "y": 0,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/hero_of_the_village",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "ext_cazador",
+      "chapter": "extremos",
+      "title": "Cazador de monstruos",
+      "description": "Derrota a cada monstruo del juego al menos una vez.",
+      "icon": "minecraft:diamond_sword",
+      "x": 5,
+      "y": 0,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/kill_all_mobs",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1500
+        },
+        {
+          "type": "xp",
+          "count": 750
+        }
+      ]
+    },
+    {
+      "id": "ext_parejas",
+      "chapter": "extremos",
+      "title": "Dos por dos",
+      "description": "Cría a todos los animales que se pueden criar.",
+      "icon": "minecraft:golden_carrot",
+      "x": 0,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:husbandry/bred_all_animals",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1200
+        },
+        {
+          "type": "xp",
+          "count": 600
+        }
+      ]
+    },
+    {
+      "id": "ext_gatos",
+      "chapter": "extremos",
+      "title": "Un catálogo completo",
+      "description": "Domestica a todas las variantes de gato.",
+      "icon": "minecraft:cod",
+      "x": 1,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:husbandry/complete_catalogue",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 800
+        },
+        {
+          "type": "xp",
+          "count": 400
+        }
+      ]
+    },
+    {
+      "id": "ext_lobos",
+      "chapter": "extremos",
+      "title": "Toda la manada",
+      "description": "Domestica a todas las variantes de lobo.",
+      "icon": "minecraft:bone",
+      "x": 2,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:husbandry/whole_pack",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 800
+        },
+        {
+          "type": "xp",
+          "count": 400
+        }
+      ]
+    },
+    {
+      "id": "ext_ranas",
+      "chapter": "extremos",
+      "title": "Ranas con correa",
+      "description": "Lleva con correa a una rana de cada variante a la vez.",
+      "icon": "minecraft:lead",
+      "x": 3,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:husbandry/leash_all_frog_variants",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 500
+        },
+        {
+          "type": "xp",
+          "count": 250
+        }
+      ]
+    },
+    {
+      "id": "ext_efectos",
+      "chapter": "extremos",
+      "title": "¿Cómo hemos llegado aquí?",
+      "description": "Ten todos los efectos a la vez.",
+      "icon": "minecraft:potion",
+      "x": 4,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:nether/all_effects",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 2500
+        },
+        {
+          "type": "xp",
+          "count": 1250
+        }
+      ]
+    },
+    {
+      "id": "ext_netherite",
+      "chapter": "extremos",
+      "title": "Cúbreme de escombros",
+      "description": "Una armadura completa de netherite.",
+      "icon": "minecraft:netherite_chestplate",
+      "x": 5,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:nether/netherite_armor",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1500
+        },
+        {
+          "type": "xp",
+          "count": 750
+        }
+      ]
+    },
+    {
+      "id": "ext_azada",
+      "chapter": "extremos",
+      "title": "Dedicación seria",
+      "description": "Una azada de netherite. ¿Por qué? Porque sí.",
+      "icon": "minecraft:netherite_hoe",
+      "x": 0,
+      "y": 2,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:husbandry/obtain_netherite_hoe",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 600
+        },
+        {
+          "type": "xp",
+          "count": 300
+        }
+      ]
+    },
+    {
+      "id": "ext_faro",
+      "chapter": "extremos",
+      "title": "Faro completo",
+      "description": "Un faro con la pirámide entera.",
+      "icon": "minecraft:beacon",
+      "x": 1,
+      "y": 2,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:nether/create_full_beacon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1000
+        },
+        {
+          "type": "xp",
+          "count": 500
+        }
+      ]
+    },
+    {
+      "id": "ext_estilo",
+      "chapter": "extremos",
+      "title": "Herrería con estilo",
+      "description": "Aplica los adornos exclusivos: agujas, hocico, costilla, guardián, silencio, vex, marea y explorador.",
+      "icon": "minecraft:silence_armor_trim_smithing_template",
+      "x": 2,
+      "y": 2,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/trim_with_all_exclusive_armor_patterns",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1500
+        },
+        {
+          "type": "xp",
+          "count": 750
+        }
+      ]
+    },
+    {
+      "id": "ext_caida",
+      "chapter": "extremos",
+      "title": "Cuevas y acantilados",
+      "description": "Cae desde el techo del mundo hasta el fondo... y sobrevive.",
+      "icon": "minecraft:water_bucket",
+      "x": 3,
+      "y": 2,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/fall_from_world_height",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 500
+        },
+        {
+          "type": "xp",
+          "count": 250
+        }
+      ]
+    },
+    {
+      "id": "ext_maza",
+      "chapter": "extremos",
+      "title": "Exceso de fuerza",
+      "description": "Haz 50 corazones de daño de un golpe con la maza.",
+      "icon": "minecraft:mace",
+      "x": 4,
+      "y": 2,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/overoverkill",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1500
+        },
+        {
+          "type": "xp",
+          "count": 750
+        }
+      ]
+    },
+    {
+      "id": "ext_dragon",
+      "chapter": "extremos",
+      "title": "La segunda vez",
+      "description": "Haz que el dragón vuelva y derrótalo otra vez.",
+      "icon": "minecraft:end_crystal",
+      "x": 5,
+      "y": 2,
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:end/respawn_dragon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 1000
+        },
+        {
+          "type": "xp",
+          "count": 500
+        }
+      ]
+    },
+    {
+      "id": "ext_leyenda",
+      "chapter": "extremos",
+      "title": "Leyenda",
+      "description": "Has superado todos los desafíos extremos.",
+      "icon": "minecraft:dragon_head",
+      "x": 6,
+      "y": 1,
+      "requires": [
+        "ext_totem",
+        "ext_francotirador",
+        "ext_ballesta",
+        "ext_dos_pajaros",
+        "ext_heroe",
+        "ext_cazador",
+        "ext_parejas",
+        "ext_gatos",
+        "ext_lobos",
+        "ext_ranas",
+        "ext_efectos",
+        "ext_netherite",
+        "ext_azada",
+        "ext_faro",
+        "ext_estilo",
+        "ext_caida",
+        "ext_maza",
+        "ext_dragon"
+      ],
+      "objectives": [
+        {
+          "type": "check",
+          "count": 1,
+          "label": "Firma en el muro de las leyendas"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:netherite_ingot",
+          "count": 2
+        },
+        {
+          "type": "money",
+          "count": 5000
+        },
+        {
+          "type": "xp",
+          "count": 2000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1077 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "explorador",
+      "title": "Explorador del mundo",
+      "description": "Todos los biomas y todas las estructuras del juego. Lleva comida, una cama y un mapa.",
+      "icon": "minecraft:filled_map",
+      "color": "#3FA9D6"
+    }
+  ],
+  "quests": [
+    {
+      "id": "exp_praderas",
+      "chapter": "explorador",
+      "title": "Praderas y bosques",
+      "description": "Los biomas templados: los más comunes cerca del punto de aparición.",
+      "icon": "minecraft:oak_sapling",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:plains",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:sunflower_plains",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:meadow",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:forest",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:flower_forest",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:birch_forest",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:old_growth_birch_forest",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:dark_forest",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:cherry_grove",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 360
+        },
+        {
+          "type": "xp",
+          "count": 180
+        }
+      ]
+    },
+    {
+      "id": "exp_frio",
+      "chapter": "explorador",
+      "title": "Tierras del frío",
+      "description": "Taigas, nieve y hielo. Una armadura de cuero evita hundirte en la nieve polvo.",
+      "icon": "minecraft:spruce_sapling",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:taiga",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:old_growth_pine_taiga",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:old_growth_spruce_taiga",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:snowy_taiga",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:snowy_plains",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:ice_spikes",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:snowy_beach",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:frozen_river",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:grove",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:snowy_slopes",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "exp_montanas",
+      "chapter": "explorador",
+      "title": "Las montañas",
+      "description": "Sube alto: los picos más altos rozan el techo del mundo.",
+      "icon": "minecraft:stone",
+      "x": 3,
+      "y": 0,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:windswept_hills",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:windswept_gravelly_hills",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:windswept_forest",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:jagged_peaks",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:frozen_peaks",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:stony_peaks",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:stony_shore",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 280
+        },
+        {
+          "type": "xp",
+          "count": 140
+        }
+      ]
+    },
+    {
+      "id": "exp_calor",
+      "chapter": "explorador",
+      "title": "Tierras del calor",
+      "description": "Desiertos, sabanas y mesetas de terracota. Lleva agua... o mejor, leche.",
+      "icon": "minecraft:dead_bush",
+      "x": 4,
+      "y": 0,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:desert",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:savanna",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:savanna_plateau",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:windswept_savanna",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:badlands",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:wooded_badlands",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:eroded_badlands",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 280
+        },
+        {
+          "type": "xp",
+          "count": 140
+        }
+      ]
+    },
+    {
+      "id": "exp_selvas",
+      "chapter": "explorador",
+      "title": "Selvas y pantanos",
+      "description": "Selvas espesas, manglares y la rara isla de champiñones (en medio del océano).",
+      "icon": "minecraft:jungle_sapling",
+      "x": 5,
+      "y": 0,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:jungle",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:sparse_jungle",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:bamboo_jungle",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:swamp",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:mangrove_swamp",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:mushroom_fields",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 240
+        },
+        {
+          "type": "xp",
+          "count": 120
+        }
+      ]
+    },
+    {
+      "id": "exp_mares",
+      "chapter": "explorador",
+      "title": "Costas y océanos",
+      "description": "Un bote y mucha paciencia: los océanos cambian con la temperatura.",
+      "icon": "minecraft:oak_boat",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:beach",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:river",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:ocean",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:deep_ocean",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:warm_ocean",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:lukewarm_ocean",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:deep_lukewarm_ocean",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:cold_ocean",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:deep_cold_ocean",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:frozen_ocean",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:deep_frozen_ocean",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 440
+        },
+        {
+          "type": "xp",
+          "count": 220
+        }
+      ]
+    },
+    {
+      "id": "exp_cuevas",
+      "chapter": "explorador",
+      "title": "Bajo tus pies",
+      "description": "Las cuevas también son biomas. En la oscuridad profunda, no hagas ruido.",
+      "icon": "minecraft:pointed_dripstone",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:dripstone_caves",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:lush_caves",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:deep_dark",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 120
+        },
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "exp_nether",
+      "chapter": "explorador",
+      "title": "Biomas del Nether",
+      "description": "Los cinco biomas del Nether. Lleva protección contra el fuego.",
+      "icon": "minecraft:netherrack",
+      "x": 3,
+      "y": 1,
+      "requires": [
+        "exp_mochila",
+        "exp_portal"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:nether_wastes",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:crimson_forest",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:warped_forest",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:soul_sand_valley",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:basalt_deltas",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 200
+        },
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "exp_end",
+      "chapter": "explorador",
+      "title": "Biomas del End",
+      "description": "Más allá del dragón: las islas exteriores del End (por los portales de acceso).",
+      "icon": "minecraft:end_stone",
+      "x": 4,
+      "y": 1,
+      "requires": [
+        "exp_mochila",
+        "exp_end_puerta"
+      ],
+      "objectives": [
+        {
+          "type": "biome",
+          "target": "minecraft:the_end",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:end_highlands",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:end_midlands",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:end_barrens",
+          "count": 1
+        },
+        {
+          "type": "biome",
+          "target": "minecraft:small_end_islands",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 200
+        },
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "exp_mochila",
+      "chapter": "explorador",
+      "title": "Mochila al hombro",
+      "description": "Prepara el viaje: un mapa para no perderte, una cama para dormir donde caiga la noche y comida.\nConsejo: los mapas se crean en la mesa de cartografía.",
+      "icon": "minecraft:compass",
+      "x": 0,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:map",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "#minecraft:beds",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "target": "minecraft:bread",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:spyglass",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": "exp_portal",
+      "chapter": "explorador",
+      "title": "Un portal propio",
+      "description": "Para los biomas del Nether hace falta un portal: 10 de obsidiana y un mechero.",
+      "icon": "minecraft:obsidian",
+      "x": 3,
+      "y": 2,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "target": "minecraft:the_nether",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "id": "exp_end_puerta",
+      "chapter": "explorador",
+      "title": "La puerta exterior",
+      "description": "Tras vencer al dragón aparece un portal pequeño: lanza una perla de ender dentro para llegar a las islas exteriores.",
+      "icon": "minecraft:ender_pearl",
+      "x": 5,
+      "y": 2,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:end/enter_end_gateway",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "est_aldeas",
+      "chapter": "explorador",
+      "title": "Todas las aldeas",
+      "description": "Hay cinco estilos de aldea, uno por clima.",
+      "icon": "minecraft:bell",
+      "x": 1,
+      "y": 4,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:village_plains",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:village_desert",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:village_savanna",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:village_snowy",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:village_taiga",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "est_templos",
+      "chapter": "explorador",
+      "title": "Templos y ruinas",
+      "description": "Pirámides con trampas, la cabaña de la bruja, iglús (mira bajo la alfombra) y ruinas para cepillar.",
+      "icon": "minecraft:mossy_cobblestone",
+      "x": 2,
+      "y": 4,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:desert_pyramid",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:jungle_pyramid",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:swamp_hut",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:igloo",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:trail_ruins",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:pillager_outpost",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 480
+        },
+        {
+          "type": "xp",
+          "count": 240
+        }
+      ]
+    },
+    {
+      "id": "est_mansion",
+      "chapter": "explorador",
+      "title": "La mansión del bosque",
+      "description": "Muy lejos, en un bosque oscuro. Los cartógrafos de las aldeas venden el mapa. Cuidado con los evocadores.",
+      "icon": "minecraft:dark_oak_planks",
+      "x": 3,
+      "y": 4,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:mansion",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 80
+        },
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "est_mar",
+      "chapter": "explorador",
+      "title": "Bajo el mar",
+      "description": "Ruinas frías y cálidas, barcos hundidos (y alguno varado en la playa) y el monumento de los guardianes.",
+      "icon": "minecraft:prismarine_bricks",
+      "x": 4,
+      "y": 4,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:monument",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ocean_ruin_cold",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ocean_ruin_warm",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:shipwreck",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:shipwreck_beached",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "est_portales",
+      "chapter": "explorador",
+      "title": "Portales en ruinas",
+      "description": "Siete variantes: normal, desierto, selva, montaña, océano, pantano y el del Nether.",
+      "icon": "minecraft:crying_obsidian",
+      "x": 1,
+      "y": 5,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:ruined_portal",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ruined_portal_desert",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ruined_portal_jungle",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ruined_portal_mountain",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ruined_portal_ocean",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ruined_portal_swamp",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ruined_portal_nether",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 560
+        },
+        {
+          "type": "xp",
+          "count": 280
+        }
+      ]
+    },
+    {
+      "id": "est_profundidades",
+      "chapter": "explorador",
+      "title": "Las profundidades",
+      "description": "Minas abandonadas (también las de las mesetas), la fortaleza del portal, las cámaras de desafío y la ciudad antigua, donde duerme el Warden.",
+      "icon": "minecraft:rail",
+      "x": 2,
+      "y": 5,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:mineshaft",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:mineshaft_mesa",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:stronghold",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:trial_chambers",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:ancient_city",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "est_nether",
+      "chapter": "explorador",
+      "title": "Estructuras del Nether",
+      "description": "Fortalezas con blazes, bastiones de piglins y fósiles en el valle de almas.",
+      "icon": "minecraft:nether_bricks",
+      "x": 3,
+      "y": 5,
+      "requires": [
+        "exp_mochila",
+        "exp_portal"
+      ],
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:fortress",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:bastion_remnant",
+          "count": 1
+        },
+        {
+          "type": "structure",
+          "target": "minecraft:nether_fossil",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 240
+        },
+        {
+          "type": "xp",
+          "count": 120
+        }
+      ]
+    },
+    {
+      "id": "est_end",
+      "chapter": "explorador",
+      "title": "La ciudad del End",
+      "description": "En las islas exteriores: shulkers, botín y, con suerte, unas élitros.",
+      "icon": "minecraft:purpur_block",
+      "x": 4,
+      "y": 5,
+      "requires": [
+        "exp_mochila",
+        "exp_end_puerta"
+      ],
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "minecraft:end_city",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 80
+        },
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "est_tesoro",
+      "chapter": "explorador",
+      "title": "Tesoro enterrado",
+      "description": "Los mapas del tesoro de los naufragios y las ruinas marcan un cofre enterrado en la playa. Dentro hay un corazón del mar.",
+      "icon": "minecraft:heart_of_the_sea",
+      "x": 5,
+      "y": 4,
+      "requires": [
+        "exp_mochila"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:heart_of_the_sea",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 250
+        },
+        {
+          "type": "xp",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "exp_cartografo",
+      "chapter": "explorador",
+      "title": "Cartógrafo del mundo",
+      "description": "Has pisado todos los biomas y todas las estructuras. ¡Pocos pueden decirlo!",
+      "icon": "minecraft:cartography_table",
+      "x": 6,
+      "y": 1,
+      "requires": [
+        "exp_praderas",
+        "exp_frio",
+        "exp_montanas",
+        "exp_calor",
+        "exp_selvas",
+        "exp_mares",
+        "exp_cuevas",
+        "exp_nether",
+        "exp_end",
+        "est_aldeas",
+        "est_templos",
+        "est_mansion",
+        "est_mar",
+        "est_portales",
+        "est_profundidades",
+        "est_nether",
+        "est_end",
+        "est_tesoro"
+      ],
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/adventuring_time",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:diamond",
+          "count": 5
+        },
+        {
+          "type": "money",
+          "count": 2000
+        },
+        {
+          "type": "xp",
+          "count": 800
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "mochos": "server_shop",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Almacén del constructor. Bloques de construcción del Overworld, madera, vidrio, hormigón e iluminación. Compra troncos y arcilla; no compra piedra (los generadores de roca la dan gratis). Cárgala desde Administración > Configuraciones > Tienda del servidor. Las tiendas temáticas no repiten objetos: carga la primera con «Reemplazar» y las demás con «Añadir». price = lo que paga el jugador por un lote; buy_price = lo que paga el servidor por un lote (0 = no compra); lot = objetos por lote.",
+  "data": {
+    "listings": [
+      {
+        "item": "minecraft:oak_log",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:spruce_log",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:birch_log",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:jungle_log",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:acacia_log",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:dark_oak_log",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:mangrove_log",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cherry_log",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 16,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:cobblestone",
+        "lot": 64,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:stone",
+        "lot": 64,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:stone_bricks",
+        "lot": 64,
+        "price": 96,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:smooth_stone",
+        "lot": 64,
+        "price": 96,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:polished_andesite",
+        "lot": 64,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:polished_diorite",
+        "lot": 64,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:polished_granite",
+        "lot": 64,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:deepslate_bricks",
+        "lot": 64,
+        "price": 128,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:bricks",
+        "lot": 64,
+        "price": 160,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:mud_bricks",
+        "lot": 64,
+        "price": 96,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:dirt",
+        "lot": 64,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:gravel",
+        "lot": 64,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:sand",
+        "lot": 64,
+        "price": 48,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:sandstone",
+        "lot": 64,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:clay_ball",
+        "lot": 32,
+        "price": 48,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:terracotta",
+        "lot": 64,
+        "price": 128,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:glass",
+        "lot": 32,
+        "price": 64,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:glass_pane",
+        "lot": 32,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:white_wool",
+        "lot": 16,
+        "price": 48,
+        "buy_price": 8,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:white_concrete",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:light_gray_concrete",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:gray_concrete",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:black_concrete",
+        "lot": 32,
+        "price": 80,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:iron_bars",
+        "lot": 16,
+        "price": 48,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:torch",
+        "lot": 32,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:lantern",
+        "lot": 4,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:ladder",
+        "lot": 32,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:scaffolding",
+        "lot": 32,
+        "price": 48,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:chest",
+        "lot": 4,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:barrel",
+        "lot": 4,
+        "price": 32,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:oak_door",
+        "lot": 4,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:spruce_door",
+        "lot": 4,
+        "price": 16,
+        "buy_price": 0,
+        "infinite": true
+      },
+      {
+        "item": "minecraft:white_bed",
+        "lot": 1,
+        "price": 40,
+        "buy_price": 0,
+        "infinite": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Ejemplo de Mochos NPCs. Impórtalo desde Administración > NPCs (Crear aquí, Importar desde archivo o desde el portapapeles): se crea delante de ti. mode sell = el comerciante vende (price en ceitiles y/o cost_a/cost_b en ítems); mode buy = el comerciante compra y paga price. server = sin dueño; unlimited = nunca se agota.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&#C8A060Bruno &7el constructor",
+  "name_visible": true,
+  "glow": false,
+  "banker": false,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:villager",
+  "profession": "minecraft:mason",
+  "biome": "minecraft:desert",
+  "server": true,
+  "unlimited": true,
+  "size": 108,
+  "notify": true,
+  "trades": [
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:oak_log",
+        "count": 32
+      },
+      "price": 64
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:oak_log",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:spruce_log",
+        "count": 32
+      },
+      "price": 64
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:spruce_log",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:birch_log",
+        "count": 32
+      },
+      "price": 64
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:birch_log",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:jungle_log",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:jungle_log",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:acacia_log",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:acacia_log",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:dark_oak_log",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:dark_oak_log",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:mangrove_log",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:mangrove_log",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cherry_log",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:cherry_log",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cobblestone",
+        "count": 64
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:stone",
+        "count": 64
+      },
+      "price": 64
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:stone_bricks",
+        "count": 64
+      },
+      "price": 96
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:smooth_stone",
+        "count": 64
+      },
+      "price": 96
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:polished_andesite",
+        "count": 64
+      },
+      "price": 64
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:polished_diorite",
+        "count": 64
+      },
+      "price": 64
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:polished_granite",
+        "count": 64
+      },
+      "price": 64
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:deepslate_bricks",
+        "count": 64
+      },
+      "price": 128
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:bricks",
+        "count": 64
+      },
+      "price": 160
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:mud_bricks",
+        "count": 64
+      },
+      "price": 96
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:dirt",
+        "count": 64
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:gravel",
+        "count": 64
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:sand",
+        "count": 64
+      },
+      "price": 48
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:sandstone",
+        "count": 64
+      },
+      "price": 64
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:clay_ball",
+        "count": 32
+      },
+      "price": 48
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:clay_ball",
+        "count": 32
+      },
+      "price": 8
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:terracotta",
+        "count": 64
+      },
+      "price": 128
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:glass",
+        "count": 32
+      },
+      "price": 64
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:glass_pane",
+        "count": 32
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:white_wool",
+        "count": 16
+      },
+      "price": 48
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:white_wool",
+        "count": 16
+      },
+      "price": 8
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:white_concrete",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:light_gray_concrete",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:gray_concrete",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:black_concrete",
+        "count": 32
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_bars",
+        "count": 16
+      },
+      "price": 48
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:torch",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:lantern",
+        "count": 4
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:ladder",
+        "count": 32
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:scaffolding",
+        "count": 32
+      },
+      "price": 48
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:chest",
+        "count": 4
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:barrel",
+        "count": 4
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:oak_door",
+        "count": 4
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:spruce_door",
+        "count": 4
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:white_bed",
+        "count": 1
+      },
+      "price": 40
+    }
+  ]
+}

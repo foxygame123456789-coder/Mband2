@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "players": {
+    "8e5ed90e-cbb6-3aeb-8a3e-ce63c7bc6a4c": {
+      "nickname": "",
+      "name": "ToonClown_",
+      "lastSeen": 1796012052995
+    },
+    "8bb85719-03d7-3d48-9534-a56cb8478760": {
+      "nickname": "",
+      "name": "NelyKun0009",
+      "lastSeen": 1796184650330
+    },
+    "9bf09ccf-b123-3925-b90c-6529bd889197": {
+      "nickname": "",
+      "name": "RaideX_VT",
+      "lastSeen": 1796278952543
+    },
+    "068f323e-839a-3f3a-ad52-5f34bb29d633": {
+      "nickname": "Gojira_Kiryu",
+      "name": "GojiraKiryu",
+      "lastSeen": 1796281551654
+    },
+    "c6f20c12-73a6-3e75-b4bb-cb577591a24e": {
+      "nickname": "",
+      "name": "Doorkun2B",
+      "lastSeen": 1796281552692
+    },
+    "f061f317-e371-3d07-b5d0-d0ce14371f9b": {
+      "nickname": "",
+      "name": "Reloger0",
+      "lastSeen": 1796870955471
+    },
+    "eea1cc73-2ca4-3f52-b852-ce4cf1a5e48a": {
+      "nickname": "",
+      "name": "Foxi_Castillo",
+      "lastSeen": 1796871171198
+    }
+  }
+}

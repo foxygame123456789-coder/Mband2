@@ -1,0 +1,67 @@
+{
+  "packs": [
+    {
+      "id": "1e8rpvm8",
+      "name": "Icons v.1.14",
+      "source": "file",
+      "sha1": "febb55bee872325eaeaa1d361c275d212762c902",
+      "size": 9414964,
+      "description": "1.20 - 26.3 By WeNAN Studios",
+      "enabled": false,
+      "required": false,
+      "updated": 1795541017484
+    },
+    {
+      "id": "tnero1np",
+      "name": "FreshAnimations v1.11.2 1.20+",
+      "source": "file",
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+      "size": 742790,
+      "description": "■ 1.11.2 BASE■ By FreshLX",
+      "enabled": false,
+      "required": false,
+      "updated": 1795541009511
+    },
+    {
+      "id": "1rysry8l",
+      "name": "MandalasGUI+Dakmode 1.21.6 v2.1",
+      "source": "file",
+      "sha1": "f1ab13b8b0ddf2130aff86f100dbf1f83a76ba66",
+      "size": 726042,
+      "description": "By: CesarZorak1.20.5 to 1.21.5",
+      "enabled": false,
+      "required": false,
+      "updated": 1795541003674
+    },
+    {
+      "id": "1fpwdjdj",
+      "name": "Alternative Ores 1.1.0 MC1.21.1",
+      "source": "file",
+      "sha1": "4941ef0a0f4f85b62c787eaa1d388647744ab929",
+      "size": 3082646,
+      "description": "Crystalline ores by Artemis",
+      "enabled": false,
+      "required": false,
+      "updated": 1795540995899
+    },
+    {
+      "id": "1enfbxfc",
+      "name": "Fluid & Foolish 1.0.1",
+      "source": "file",
+      "sha1": "45a52f5456bc56686e1587dcc182c3e4601baec8",
+      "size": 1881476,
+      "description": "Fluid & Foolish brings Silly Moves backon Punchy API, Move fluid, act foolish!",
+      "enabled": false,
+      "required": false,
+      "updated": 1795540976723
+    }
+  ],
+  "port": 25580,
+  "publicAddress": "",
+  "sendOnJoin": true,
+  "promptRequired": "",
+  "promptOptional": "",
+  "kickMessage": "",
+  "maxUploadMb": 250,
+  "linkWarningSeen": false
+}

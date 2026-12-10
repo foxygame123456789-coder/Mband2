@@ -1,0 +1,9 @@
+{
+  "format": "mochos_forja_recetas",
+  "version": 1,
+  "recipes": [],
+  "blocked": [
+    "minecraft:compass",
+    "portablemobs:master_capture_cell"
+  ]
+}

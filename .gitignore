@@ -1,0 +1,22 @@
+work_area*/
+tailscale-cs/
+composer.*
+respaldos/
+Modgest/
+Python*/
+msx*.py
+*.output
+vendor
+thanos/
+msx.py
+thanos
+bkdir/
+*.exe
+*.msi
+*.pyc
+*.msp
+*.msx
+java_win/
+
+# GitHub OAuth token
+msx_session.bin

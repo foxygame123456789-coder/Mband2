@@ -1,0 +1,81 @@
+{
+  "id": "cofre_raro",
+  "nombre": "&3Cofre Raro",
+  "modo": "llave",
+  "aspecto": "block:lootr:lootr_chest",
+  "aspectoAbierto": "",
+  "escala": 1.0,
+  "llave": {
+    "objeto": "mochos_botines:llave",
+    "nombre": "&3Llave Rara",
+    "descripcion": [],
+    "color": "55E6E6",
+    "brillo": true,
+    "modelo": 0,
+    "enInventario": true
+  },
+  "vistaPrevia": true,
+  "premios": [
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:bread",
+        "count": 16
+      },
+      "peso": 45,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "dinero",
+      "cantidad": 100,
+      "peso": 34,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "xp",
+      "cantidad": 20,
+      "peso": 24,
+      "rareza": "poco_comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "nenus_pop_plushies:teto_plushie",
+        "count": 1
+      },
+      "peso": 4,
+      "rareza": "legendario"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "nenus_pop_plushies:miku_plushie",
+        "count": 1
+      },
+      "peso": 4,
+      "rareza": "legendario"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:iron_ingot",
+        "count": 10
+      },
+      "peso": 60,
+      "rareza": "poco_comun"
+    }
+  ],
+  "tiradas": 1,
+  "repetir": false,
+  "animacion": "ruleta",
+  "espera": 2,
+  "particulas": "minecraft:flame",
+  "particulasPremio": "minecraft:firework",
+  "anuncio": "",
+  "anuncioDesde": "epico",
+  "titulo": [
+    "&3&lCofre Raro"
+  ],
+  "alturaTitulo": 0.35,
+  "escalaTitulo": 1.0
+}

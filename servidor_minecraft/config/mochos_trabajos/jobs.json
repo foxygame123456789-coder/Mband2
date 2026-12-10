@@ -1,0 +1,1293 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "minero",
+      "name": "Minero",
+      "description": "Pica piedra y minerales en las profundidades. Cuanto más raro el mineral, mejor paga.",
+      "icon": "minecraft:iron_pickaxe",
+      "color": "#8FA3B8",
+      "enabled": true,
+      "actions": [
+        {
+          "type": "break",
+          "target": "#minecraft:base_stone_overworld",
+          "xp": 0.5,
+          "money": 0.05,
+          "mission": 256
+        },
+        {
+          "type": "break",
+          "target": "minecraft:netherrack",
+          "xp": 0.2,
+          "money": 0.02,
+          "mission": 0
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:base_stone_nether",
+          "xp": 0.4,
+          "money": 0.04,
+          "mission": 0
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:coal_ores",
+          "xp": 4.0,
+          "money": 0.6,
+          "mission": 32
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:copper_ores",
+          "xp": 3.0,
+          "money": 0.4,
+          "mission": 32
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:iron_ores",
+          "xp": 6.0,
+          "money": 1.2,
+          "mission": 24
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:redstone_ores",
+          "xp": 5.0,
+          "money": 0.8,
+          "mission": 24
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:lapis_ores",
+          "xp": 8.0,
+          "money": 1.5,
+          "mission": 12
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:gold_ores",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 12
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:diamond_ores",
+          "xp": 25.0,
+          "money": 8.0,
+          "mission": 4
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:emerald_ores",
+          "xp": 30.0,
+          "money": 10.0,
+          "mission": 0
+        },
+        {
+          "type": "break",
+          "target": "minecraft:nether_quartz_ore",
+          "xp": 4.0,
+          "money": 0.6,
+          "mission": 32
+        },
+        {
+          "type": "break",
+          "target": "minecraft:ancient_debris",
+          "xp": 60.0,
+          "money": 25.0,
+          "mission": 0
+        },
+        {
+          "type": "break",
+          "target": "minecraft:obsidian",
+          "xp": 5.0,
+          "money": 0.8,
+          "mission": 0
+        },
+        {
+          "type": "break",
+          "target": "minecraft:amethyst_cluster",
+          "xp": 3.0,
+          "money": 0.5,
+          "mission": 0
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:haste"
+        },
+        {
+          "level": 10,
+          "type": "pay",
+          "value": 5.0
+        },
+        {
+          "level": 15,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 20,
+          "type": "xp",
+          "value": 10.0
+        },
+        {
+          "level": 25,
+          "type": "effect",
+          "value": 1.0,
+          "effect": "minecraft:haste"
+        },
+        {
+          "level": 30,
+          "type": "pay",
+          "value": 10.0
+        },
+        {
+          "level": 35,
+          "type": "cap",
+          "value": 25.0
+        },
+        {
+          "level": 40,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 50,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:night_vision"
+        }
+      ]
+    },
+    {
+      "id": "lenador",
+      "name": "Leñador",
+      "description": "Tala árboles y replanta el bosque. Paga por troncos y por plantar brotes.",
+      "icon": "minecraft:iron_axe",
+      "color": "#B07A45",
+      "enabled": true,
+      "actions": [
+        {
+          "type": "break",
+          "target": "#minecraft:logs",
+          "xp": 2.0,
+          "money": 0.3,
+          "mission": 128
+        },
+        {
+          "type": "break",
+          "target": "#minecraft:leaves",
+          "xp": 0.1,
+          "money": 0.01,
+          "mission": 0
+        },
+        {
+          "type": "break",
+          "target": "minecraft:mushroom_stem",
+          "xp": 1.0,
+          "money": 0.1,
+          "mission": 0
+        },
+        {
+          "type": "place",
+          "target": "#minecraft:saplings",
+          "xp": 1.0,
+          "money": 0.15,
+          "mission": 24
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "pay",
+          "value": 5.0
+        },
+        {
+          "level": 10,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:haste"
+        },
+        {
+          "level": 15,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 25,
+          "type": "xp",
+          "value": 10.0
+        },
+        {
+          "level": 30,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 35,
+          "type": "cap",
+          "value": 25.0
+        },
+        {
+          "level": 40,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:strength"
+        },
+        {
+          "level": 50,
+          "type": "pay",
+          "value": 15.0
+        }
+      ]
+    },
+    {
+      "id": "agricultor",
+      "name": "Agricultor",
+      "description": "Cosecha cultivos maduros, cría animales y doma compañeros.",
+      "icon": "minecraft:iron_hoe",
+      "color": "#7BC043",
+      "enabled": true,
+      "actions": [
+        {
+          "type": "harvest",
+          "target": "minecraft:wheat",
+          "xp": 1.5,
+          "money": 0.25,
+          "mission": 64
+        },
+        {
+          "type": "harvest",
+          "target": "minecraft:carrots",
+          "xp": 1.5,
+          "money": 0.25,
+          "mission": 64
+        },
+        {
+          "type": "harvest",
+          "target": "minecraft:potatoes",
+          "xp": 1.5,
+          "money": 0.25,
+          "mission": 64
+        },
+        {
+          "type": "harvest",
+          "target": "minecraft:beetroots",
+          "xp": 1.5,
+          "money": 0.25,
+          "mission": 64
+        },
+        {
+          "type": "harvest",
+          "target": "minecraft:nether_wart",
+          "xp": 1.5,
+          "money": 0.25,
+          "mission": 48
+        },
+        {
+          "type": "harvest",
+          "target": "minecraft:cocoa",
+          "xp": 1.5,
+          "money": 0.3,
+          "mission": 32
+        },
+        {
+          "type": "break",
+          "target": "minecraft:pumpkin",
+          "xp": 2.0,
+          "money": 0.35,
+          "mission": 32
+        },
+        {
+          "type": "break",
+          "target": "minecraft:melon",
+          "xp": 2.0,
+          "money": 0.35,
+          "mission": 32
+        },
+        {
+          "type": "break",
+          "target": "minecraft:sugar_cane",
+          "xp": 0.5,
+          "money": 0.06,
+          "mission": 64
+        },
+        {
+          "type": "place",
+          "target": "#minecraft:crops",
+          "xp": 0.2,
+          "money": 0.02,
+          "mission": 0
+        },
+        {
+          "type": "breed",
+          "target": "minecraft:cow",
+          "xp": 4.0,
+          "money": 1.0,
+          "mission": 8
+        },
+        {
+          "type": "breed",
+          "target": "minecraft:sheep",
+          "xp": 4.0,
+          "money": 1.0,
+          "mission": 8
+        },
+        {
+          "type": "breed",
+          "target": "minecraft:pig",
+          "xp": 4.0,
+          "money": 1.0,
+          "mission": 8
+        },
+        {
+          "type": "breed",
+          "target": "minecraft:chicken",
+          "xp": 3.0,
+          "money": 0.8,
+          "mission": 8
+        },
+        {
+          "type": "breed",
+          "target": "*",
+          "xp": 2.0,
+          "money": 0.5,
+          "mission": 0
+        },
+        {
+          "type": "tame",
+          "target": "minecraft:wolf",
+          "xp": 10.0,
+          "money": 3.0,
+          "mission": 0
+        },
+        {
+          "type": "tame",
+          "target": "minecraft:cat",
+          "xp": 10.0,
+          "money": 3.0,
+          "mission": 0
+        },
+        {
+          "type": "tame",
+          "target": "*",
+          "xp": 6.0,
+          "money": 2.0,
+          "mission": 2
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "pay",
+          "value": 5.0
+        },
+        {
+          "level": 10,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:speed"
+        },
+        {
+          "level": 15,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 20,
+          "type": "xp",
+          "value": 10.0
+        },
+        {
+          "level": 30,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 35,
+          "type": "cap",
+          "value": 25.0
+        },
+        {
+          "level": 40,
+          "type": "pay",
+          "value": 15.0
+        }
+      ]
+    },
+    {
+      "id": "cazador",
+      "name": "Cazador",
+      "description": "Acaba con las criaturas hostiles. Los monstruos más peligrosos pagan mucho más.",
+      "icon": "minecraft:iron_sword",
+      "color": "#D9534F",
+      "enabled": true,
+      "actions": [
+        {
+          "type": "kill",
+          "target": "minecraft:zombie",
+          "xp": 3.0,
+          "money": 0.6,
+          "mission": 24
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:husk",
+          "xp": 3.0,
+          "money": 0.7,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:drowned",
+          "xp": 3.0,
+          "money": 0.7,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:zombie_villager",
+          "xp": 3.0,
+          "money": 0.6,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:skeleton",
+          "xp": 3.0,
+          "money": 0.7,
+          "mission": 24
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:stray",
+          "xp": 3.0,
+          "money": 0.8,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:spider",
+          "xp": 3.0,
+          "money": 0.6,
+          "mission": 16
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:cave_spider",
+          "xp": 3.0,
+          "money": 0.6,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:creeper",
+          "xp": 4.0,
+          "money": 0.9,
+          "mission": 12
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:enderman",
+          "xp": 6.0,
+          "money": 1.5,
+          "mission": 8
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:witch",
+          "xp": 6.0,
+          "money": 1.5,
+          "mission": 4
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:slime",
+          "xp": 1.0,
+          "money": 0.2,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:magma_cube",
+          "xp": 1.0,
+          "money": 0.2,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:blaze",
+          "xp": 7.0,
+          "money": 1.6,
+          "mission": 8
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:wither_skeleton",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 4
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:ghast",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:hoglin",
+          "xp": 5.0,
+          "money": 1.2,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:piglin_brute",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:phantom",
+          "xp": 5.0,
+          "money": 1.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:pillager",
+          "xp": 5.0,
+          "money": 1.2,
+          "mission": 8
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:vindicator",
+          "xp": 6.0,
+          "money": 1.5,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:evoker",
+          "xp": 12.0,
+          "money": 4.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:ravager",
+          "xp": 20.0,
+          "money": 6.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:guardian",
+          "xp": 6.0,
+          "money": 1.5,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:elder_guardian",
+          "xp": 50.0,
+          "money": 20.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:shulker",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:silverfish",
+          "xp": 1.0,
+          "money": 0.1,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:endermite",
+          "xp": 1.0,
+          "money": 0.1,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:breeze",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:bogged",
+          "xp": 3.0,
+          "money": 0.8,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:warden",
+          "xp": 100.0,
+          "money": 40.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:wither",
+          "xp": 300.0,
+          "money": 100.0,
+          "mission": 0
+        },
+        {
+          "type": "kill",
+          "target": "minecraft:ender_dragon",
+          "xp": 500.0,
+          "money": 200.0,
+          "mission": 0
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "pay",
+          "value": 5.0
+        },
+        {
+          "level": 10,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:strength"
+        },
+        {
+          "level": 15,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 20,
+          "type": "xp",
+          "value": 10.0
+        },
+        {
+          "level": 30,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:resistance"
+        },
+        {
+          "level": 35,
+          "type": "cap",
+          "value": 25.0
+        },
+        {
+          "level": 40,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 50,
+          "type": "pay",
+          "value": 15.0
+        }
+      ]
+    },
+    {
+      "id": "pescador",
+      "name": "Pescador",
+      "description": "Pesca con caña. Los tesoros del fondo valen más que el pescado.",
+      "icon": "minecraft:fishing_rod",
+      "color": "#3FA7D6",
+      "enabled": true,
+      "actions": [
+        {
+          "type": "fish",
+          "target": "minecraft:cod",
+          "xp": 4.0,
+          "money": 0.8,
+          "mission": 16
+        },
+        {
+          "type": "fish",
+          "target": "minecraft:salmon",
+          "xp": 5.0,
+          "money": 1.0,
+          "mission": 12
+        },
+        {
+          "type": "fish",
+          "target": "minecraft:tropical_fish",
+          "xp": 6.0,
+          "money": 1.5,
+          "mission": 0
+        },
+        {
+          "type": "fish",
+          "target": "minecraft:pufferfish",
+          "xp": 6.0,
+          "money": 1.5,
+          "mission": 0
+        },
+        {
+          "type": "fish",
+          "target": "minecraft:name_tag",
+          "xp": 10.0,
+          "money": 4.0,
+          "mission": 0
+        },
+        {
+          "type": "fish",
+          "target": "minecraft:nautilus_shell",
+          "xp": 10.0,
+          "money": 4.0,
+          "mission": 0
+        },
+        {
+          "type": "fish",
+          "target": "minecraft:saddle",
+          "xp": 8.0,
+          "money": 3.0,
+          "mission": 0
+        },
+        {
+          "type": "fish",
+          "target": "minecraft:enchanted_book",
+          "xp": 12.0,
+          "money": 5.0,
+          "mission": 0
+        },
+        {
+          "type": "fish",
+          "target": "*",
+          "xp": 3.0,
+          "money": 0.6,
+          "mission": 20
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "pay",
+          "value": 5.0
+        },
+        {
+          "level": 10,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:luck"
+        },
+        {
+          "level": 15,
+          "type": "xp",
+          "value": 10.0
+        },
+        {
+          "level": 20,
+          "type": "double_drop",
+          "value": 5.0
+        },
+        {
+          "level": 25,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:water_breathing"
+        },
+        {
+          "level": 30,
+          "type": "pay",
+          "value": 15.0
+        },
+        {
+          "level": 35,
+          "type": "cap",
+          "value": 25.0
+        },
+        {
+          "level": 40,
+          "type": "effect",
+          "value": 1.0,
+          "effect": "minecraft:luck"
+        }
+      ]
+    },
+    {
+      "id": "constructor",
+      "name": "Constructor",
+      "description": "Levanta edificios: paga por cada bloque colocado, más por los materiales trabajados.",
+      "icon": "minecraft:bricks",
+      "color": "#E0A050",
+      "enabled": true,
+      "actions": [
+        {
+          "type": "place",
+          "target": "#minecraft:stone_bricks",
+          "xp": 0.8,
+          "money": 0.1,
+          "mission": 128
+        },
+        {
+          "type": "place",
+          "target": "#minecraft:planks",
+          "xp": 0.6,
+          "money": 0.08,
+          "mission": 128
+        },
+        {
+          "type": "place",
+          "target": "minecraft:bricks",
+          "xp": 1.0,
+          "money": 0.15,
+          "mission": 64
+        },
+        {
+          "type": "place",
+          "target": "#minecraft:wool",
+          "xp": 0.6,
+          "money": 0.08,
+          "mission": 0
+        },
+        {
+          "type": "place",
+          "target": "minecraft:glass",
+          "xp": 0.8,
+          "money": 0.1,
+          "mission": 64
+        },
+        {
+          "type": "place",
+          "target": "#minecraft:terracotta",
+          "xp": 0.8,
+          "money": 0.1,
+          "mission": 0
+        },
+        {
+          "type": "place",
+          "target": "#minecraft:stairs",
+          "xp": 0.8,
+          "money": 0.1,
+          "mission": 64
+        },
+        {
+          "type": "place",
+          "target": "#minecraft:slabs",
+          "xp": 0.6,
+          "money": 0.08,
+          "mission": 0
+        },
+        {
+          "type": "place",
+          "target": "minecraft:quartz_block",
+          "xp": 1.5,
+          "money": 0.3,
+          "mission": 0
+        },
+        {
+          "type": "place",
+          "target": "*",
+          "xp": 0.3,
+          "money": 0.03,
+          "mission": 256
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "pay",
+          "value": 5.0
+        },
+        {
+          "level": 10,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:haste"
+        },
+        {
+          "level": 20,
+          "type": "xp",
+          "value": 10.0
+        },
+        {
+          "level": 30,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:jump_boost"
+        },
+        {
+          "level": 35,
+          "type": "cap",
+          "value": 25.0
+        },
+        {
+          "level": 40,
+          "type": "pay",
+          "value": 15.0
+        }
+      ]
+    },
+    {
+      "id": "herrero",
+      "name": "Herrero",
+      "description": "Funde metales en el horno y forja herramientas y armaduras.",
+      "icon": "minecraft:anvil",
+      "color": "#9AA5B1",
+      "enabled": true,
+      "actions": [
+        {
+          "type": "smelt",
+          "target": "minecraft:iron_ingot",
+          "xp": 3.0,
+          "money": 0.6,
+          "mission": 32
+        },
+        {
+          "type": "smelt",
+          "target": "minecraft:gold_ingot",
+          "xp": 3.0,
+          "money": 0.6,
+          "mission": 16
+        },
+        {
+          "type": "smelt",
+          "target": "minecraft:copper_ingot",
+          "xp": 1.5,
+          "money": 0.3,
+          "mission": 32
+        },
+        {
+          "type": "smelt",
+          "target": "minecraft:netherite_scrap",
+          "xp": 30.0,
+          "money": 10.0,
+          "mission": 0
+        },
+        {
+          "type": "smelt",
+          "target": "minecraft:glass",
+          "xp": 0.5,
+          "money": 0.08,
+          "mission": 64
+        },
+        {
+          "type": "smelt",
+          "target": "minecraft:brick",
+          "xp": 0.5,
+          "money": 0.08,
+          "mission": 0
+        },
+        {
+          "type": "smelt",
+          "target": "*",
+          "xp": 0.3,
+          "money": 0.03,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_pickaxe",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 2
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_axe",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_sword",
+          "xp": 6.0,
+          "money": 1.5,
+          "mission": 2
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_shovel",
+          "xp": 3.0,
+          "money": 0.6,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_hoe",
+          "xp": 5.0,
+          "money": 1.0,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_helmet",
+          "xp": 10.0,
+          "money": 2.5,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_chestplate",
+          "xp": 16.0,
+          "money": 4.0,
+          "mission": 1
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_leggings",
+          "xp": 14.0,
+          "money": 3.5,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:iron_boots",
+          "xp": 8.0,
+          "money": 2.0,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_pickaxe",
+          "xp": 20.0,
+          "money": 6.0,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_sword",
+          "xp": 15.0,
+          "money": 4.0,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:diamond_chestplate",
+          "xp": 35.0,
+          "money": 9.0,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:anvil",
+          "xp": 20.0,
+          "money": 5.0,
+          "mission": 0
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:shield",
+          "xp": 4.0,
+          "money": 1.0,
+          "mission": 2
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:bucket",
+          "xp": 6.0,
+          "money": 1.4,
+          "mission": 4
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:shears",
+          "xp": 4.0,
+          "money": 0.8,
+          "mission": 0
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "pay",
+          "value": 5.0
+        },
+        {
+          "level": 10,
+          "type": "xp",
+          "value": 10.0
+        },
+        {
+          "level": 20,
+          "type": "pay",
+          "value": 10.0
+        },
+        {
+          "level": 30,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:fire_resistance"
+        },
+        {
+          "level": 35,
+          "type": "cap",
+          "value": 25.0
+        },
+        {
+          "level": 40,
+          "type": "xp",
+          "value": 15.0
+        }
+      ]
+    },
+    {
+      "id": "encantador",
+      "name": "Encantador",
+      "description": "Encanta objetos en la mesa de encantamientos. Paga por cada nivel de encantamiento.",
+      "icon": "minecraft:enchanting_table",
+      "color": "#A05BD6",
+      "enabled": true,
+      "actions": [
+        {
+          "type": "enchant",
+          "target": "minecraft:enchanted_book",
+          "xp": 4.0,
+          "money": 0.8,
+          "mission": 10
+        },
+        {
+          "type": "enchant",
+          "target": "#minecraft:enchantable/armor",
+          "xp": 5.0,
+          "money": 1.0,
+          "mission": 10
+        },
+        {
+          "type": "enchant",
+          "target": "*",
+          "xp": 4.0,
+          "money": 0.8,
+          "mission": 15
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "pay",
+          "value": 5.0
+        },
+        {
+          "level": 10,
+          "type": "xp",
+          "value": 10.0
+        },
+        {
+          "level": 20,
+          "type": "pay",
+          "value": 10.0
+        },
+        {
+          "level": 30,
+          "type": "xp",
+          "value": 15.0
+        },
+        {
+          "level": 35,
+          "type": "cap",
+          "value": 25.0
+        },
+        {
+          "level": 40,
+          "type": "pay",
+          "value": 15.0
+        }
+      ]
+    },
+    {
+      "id": "explorador",
+      "name": "Explorador",
+      "description": "Descubre tierras nuevas: paga por cada chunk que pisas por primera vez, más en biomas raros.",
+      "icon": "minecraft:compass",
+      "color": "#4FC1A6",
+      "enabled": false,
+      "actions": [
+        {
+          "type": "explore",
+          "target": "minecraft:mushroom_fields",
+          "xp": 20.0,
+          "money": 5.0,
+          "mission": 0
+        },
+        {
+          "type": "explore",
+          "target": "minecraft:cherry_grove",
+          "xp": 4.0,
+          "money": 0.8,
+          "mission": 0
+        },
+        {
+          "type": "explore",
+          "target": "#minecraft:is_jungle",
+          "xp": 4.0,
+          "money": 0.8,
+          "mission": 0
+        },
+        {
+          "type": "explore",
+          "target": "#minecraft:is_badlands",
+          "xp": 4.0,
+          "money": 0.8,
+          "mission": 0
+        },
+        {
+          "type": "explore",
+          "target": "#minecraft:is_nether",
+          "xp": 4.0,
+          "money": 0.8,
+          "mission": 32
+        },
+        {
+          "type": "explore",
+          "target": "#minecraft:is_end",
+          "xp": 5.0,
+          "money": 1.0,
+          "mission": 0
+        },
+        {
+          "type": "explore",
+          "target": "*",
+          "xp": 2.0,
+          "money": 0.3,
+          "mission": 64
+        }
+      ],
+      "perks": [
+        {
+          "level": 5,
+          "type": "effect",
+          "value": 0.0,
+          "effect": "minecraft:speed"
+        },
+        {
+          "level": 15,
+          "type": "pay",
+          "value": 10.0
+        },
+        {
+          "level": 25,
+          "type": "effect",
+          "value": 1.0,
+          "effect": "minecraft:speed"
+        },
+        {
+          "level": 35,
+          "type": "xp",
+          "value": 15.0
+        }
+      ]
+    }
+  ]
+}

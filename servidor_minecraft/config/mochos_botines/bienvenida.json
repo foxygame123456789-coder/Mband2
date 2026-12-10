@@ -1,0 +1,91 @@
+{
+  "activo": false,
+  "nombre": "&6&lBotín de bienvenida",
+  "descripcion": [
+    "&7Un regalo del servidor para empezar.",
+    "&eClic derecho para abrirlo."
+  ],
+  "mensajeAlDar": "&6¡Bienvenido, {player}! &7Tienes un &6Botín de bienvenida &7en la mano: haz clic derecho.",
+  "mensajeAlAbrir": "&a¡Que lo disfrutes, {player}!",
+  "particulas": "minecraft:happy_villager",
+  "contenido": [
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:stone_sword",
+        "count": 1
+      },
+      "peso": 0,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:stone_pickaxe",
+        "count": 1
+      },
+      "peso": 0,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:stone_axe",
+        "count": 1
+      },
+      "peso": 0,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:stone_shovel",
+        "count": 1
+      },
+      "peso": 0,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:bread",
+        "count": 16
+      },
+      "peso": 0,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:torch",
+        "count": 32
+      },
+      "peso": 0,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:red_bed",
+        "count": 1
+      },
+      "peso": 0,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:oak_log",
+        "count": 16
+      },
+      "peso": 0,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "dinero",
+      "cantidad": 100,
+      "peso": 0,
+      "rareza": "comun"
+    }
+  ]
+}

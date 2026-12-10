@@ -1,0 +1,431 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Ejemplo de Mochos NPCs. Impórtalo desde Administración > NPCs (Crear aquí, Importar desde archivo o desde el portapapeles): se crea delante de ti. mode sell = el comerciante vende (price en ceitiles y/o cost_a/cost_b en ítems); mode buy = el comerciante compra y paga price. server = sin dueño; unlimited = nunca se agota.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&6Marta &7la granjera",
+  "name_visible": true,
+  "glow": false,
+  "banker": false,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:villager",
+  "profession": "minecraft:farmer",
+  "biome": "minecraft:plains",
+  "server": true,
+  "unlimited": true,
+  "size": 108,
+  "notify": true,
+  "trades": [
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:bread",
+        "count": 16
+      },
+      "price": 40
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:baked_potato",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cooked_beef",
+        "count": 16
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cooked_porkchop",
+        "count": 16
+      },
+      "price": 80
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cooked_chicken",
+        "count": 16
+      },
+      "price": 56
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cooked_cod",
+        "count": 16
+      },
+      "price": 40
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:pumpkin_pie",
+        "count": 8
+      },
+      "price": 40
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cookie",
+        "count": 32
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:golden_carrot",
+        "count": 8
+      },
+      "price": 160
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cake",
+        "count": 1
+      },
+      "price": 30
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:egg",
+        "count": 16
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:wheat_seeds",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:beetroot_seeds",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:pumpkin_seeds",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:melon_seeds",
+        "count": 8
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:wheat",
+        "count": 32
+      },
+      "price": 48
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:wheat",
+        "count": 32
+      },
+      "price": 16
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:carrot",
+        "count": 16
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:carrot",
+        "count": 16
+      },
+      "price": 8
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:potato",
+        "count": 16
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:potato",
+        "count": 16
+      },
+      "price": 8
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:beetroot",
+        "count": 32
+      },
+      "price": 48
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:beetroot",
+        "count": 32
+      },
+      "price": 12
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:sugar_cane",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:sugar_cane",
+        "count": 16
+      },
+      "price": 4
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:pumpkin",
+        "count": 8
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:pumpkin",
+        "count": 8
+      },
+      "price": 4
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:melon_slice",
+        "count": 32
+      },
+      "price": 24
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:melon_slice",
+        "count": 32
+      },
+      "price": 4
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cocoa_beans",
+        "count": 16
+      },
+      "price": 32
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:cocoa_beans",
+        "count": 16
+      },
+      "price": 8
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:sweet_berries",
+        "count": 16
+      },
+      "price": 16
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:sweet_berries",
+        "count": 16
+      },
+      "price": 4
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:apple",
+        "count": 16
+      },
+      "price": 48
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:apple",
+        "count": 16
+      },
+      "price": 8
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:bone_meal",
+        "count": 32
+      },
+      "price": 48
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:oak_sapling",
+        "count": 8
+      },
+      "price": 24
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:spruce_sapling",
+        "count": 8
+      },
+      "price": 24
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:birch_sapling",
+        "count": 8
+      },
+      "price": 24
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:acacia_sapling",
+        "count": 8
+      },
+      "price": 24
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:jungle_sapling",
+        "count": 8
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:dark_oak_sapling",
+        "count": 8
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cherry_sapling",
+        "count": 8
+      },
+      "price": 32
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:leather",
+        "count": 8
+      },
+      "price": 32
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:leather",
+        "count": 8
+      },
+      "price": 8
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:feather",
+        "count": 32
+      },
+      "price": 8
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:honeycomb",
+        "count": 8
+      },
+      "price": 8
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:iron_hoe",
+        "count": 1
+      },
+      "price": 100
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:shears",
+        "count": 1
+      },
+      "price": 40
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:bucket",
+        "count": 1
+      },
+      "price": 60
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:lead",
+        "count": 1
+      },
+      "price": 40
+    }
+  ]
+}

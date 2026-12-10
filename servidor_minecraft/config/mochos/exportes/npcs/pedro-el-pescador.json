@@ -1,0 +1,73 @@
+{
+  "mochos": "npc",
+  "version": 1,
+  "exported": "2026-11-05T12:00:00",
+  "_info": "Comerciante con inventario limitado: vende pescado cocinado de su inventario y compra pescado crudo pagando con las monedas de su inventario (2 bolsas = 200 ceitiles). Al importarlo, el dueño es quien lo importa.",
+  "entity": "mochos_npcs:comerciante",
+  "name": "&3Pedro &7el pescador",
+  "name_visible": true,
+  "glow": false,
+  "banker": false,
+  "scale": 1.0,
+  "look": true,
+  "baby": false,
+  "appearance": "minecraft:villager",
+  "profession": "minecraft:fisherman",
+  "biome": "minecraft:swamp",
+  "server": false,
+  "unlimited": false,
+  "size": 108,
+  "notify": true,
+  "trades": [
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cooked_cod",
+        "count": 8
+      },
+      "price": 20
+    },
+    {
+      "mode": "sell",
+      "item": {
+        "id": "minecraft:cooked_salmon",
+        "count": 8
+      },
+      "price": 24,
+      "cost_a": {
+        "id": "minecraft:emerald",
+        "count": 2
+      }
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:cod",
+        "count": 16
+      },
+      "price": 12
+    },
+    {
+      "mode": "buy",
+      "item": {
+        "id": "minecraft:salmon",
+        "count": 16
+      },
+      "price": 16
+    }
+  ],
+  "stock": [
+    {
+      "id": "minecraft:cooked_cod",
+      "count": 64
+    },
+    {
+      "id": "minecraft:cooked_salmon",
+      "count": 32
+    },
+    {
+      "id": "mochos_esenciales:bolsa_ceitiles",
+      "count": 2
+    }
+  ]
+}

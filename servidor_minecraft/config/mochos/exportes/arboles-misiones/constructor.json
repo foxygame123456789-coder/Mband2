@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "constructor",
+      "title": "Constructor",
+      "description": "De la choza al castillo: coloca bloques y fabrica lo que decora una base.",
+      "icon": "minecraft:bricks",
+      "color": "#B0B0B0"
+    }
+  ],
+  "quests": [
+    {
+      "id": "con_primeros",
+      "chapter": "constructor",
+      "title": "Primeros cimientos",
+      "description": "Coloca tus primeros bloques.",
+      "icon": "minecraft:cobblestone",
+      "x": 0,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "place",
+          "target": "*",
+          "count": 200
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:torch",
+          "count": 16
+        },
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "con_casa",
+      "chapter": "constructor",
+      "title": "Una casa de verdad",
+      "description": "Puertas, ventanas y escaleras: lo básico de una casa.",
+      "icon": "minecraft:oak_door",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "con_primeros"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "#minecraft:wooden_doors",
+          "count": 1
+        },
+        {
+          "type": "craft",
+          "target": "#minecraft:stairs",
+          "count": 8
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:glass_pane",
+          "count": 16
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 100
+        },
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "con_ladrillos",
+      "chapter": "constructor",
+      "title": "Ladrillos",
+      "description": "Funde arcilla para hacer ladrillos y piedra lisa para construcciones elegantes.",
+      "icon": "minecraft:bricks",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "con_primeros"
+      ],
+      "objectives": [
+        {
+          "type": "smelt",
+          "target": "minecraft:brick",
+          "count": 64
+        },
+        {
+          "type": "smelt",
+          "target": "minecraft:smooth_stone",
+          "count": 32
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 150
+        },
+        {
+          "type": "xp",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "con_luz",
+      "chapter": "constructor",
+      "title": "Iluminación",
+      "description": "Faroles y antorchas para que nada aparezca en tu base.",
+      "icon": "minecraft:lantern",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "con_casa"
+      ],
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "minecraft:lantern",
+          "count": 8
+        },
+        {
+          "type": "place",
+          "target": "#minecraft:candles",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 120
+        },
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "con_jardin",
+      "chapter": "constructor",
+      "title": "El jardín",
+      "description": "Flores, macetas y hojas: un poco de color.",
+      "icon": "minecraft:poppy",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "con_ladrillos"
+      ],
+      "objectives": [
+        {
+          "type": "place",
+          "target": "#minecraft:flowers",
+          "count": 16
+        },
+        {
+          "type": "craft",
+          "target": "minecraft:flower_pot",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 120
+        },
+        {
+          "type": "xp",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "con_mil",
+      "chapter": "constructor",
+      "title": "Mil bloques",
+      "description": "Una construcción grande se nota.",
+      "icon": "minecraft:stone_bricks",
+      "x": 3,
+      "y": 1,
+      "requires": [
+        "con_luz",
+        "con_jardin"
+      ],
+      "objectives": [
+        {
+          "type": "place",
+          "target": "*",
+          "count": 1000
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 400
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "con_castillo",
+      "chapter": "constructor",
+      "title": "El castillo",
+      "description": "Diez mil bloques colocados. Eres un arquitecto.",
+      "icon": "minecraft:chiseled_stone_bricks",
+      "x": 4,
+      "y": 1,
+      "requires": [
+        "con_mil"
+      ],
+      "objectives": [
+        {
+          "type": "place",
+          "target": "*",
+          "count": 10000
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:diamond",
+          "count": 3
+        },
+        {
+          "type": "money",
+          "count": 1500
+        },
+        {
+          "type": "xp",
+          "count": 500
+        }
+      ]
+    }
+  ]
+}

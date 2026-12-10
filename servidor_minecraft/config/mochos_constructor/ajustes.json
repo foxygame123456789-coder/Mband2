@@ -1,0 +1,9 @@
+{
+  "jugadores": [],
+  "msPorTick": 12,
+  "maxBloquesOps": 16000000,
+  "maxBloques": 500000,
+  "historial": 15,
+  "maxSubidaMb": 16,
+  "protecciones": true
+}

@@ -1,0 +1,242 @@
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-11-24 05:46:44
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Mod loading issue for: mochos_trabajos --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-trabajos-1.21.1-0.5.0.jar
+	Failure message: Mod mochos_trabajos requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.5.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_carteles --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-carteles-1.21.1-0.2.0.jar
+	Failure message: Mod mochos_carteles requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.2.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_misiones --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-misiones-1.21.1-0.7.1.jar
+	Failure message: Mod mochos_misiones requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.7.1
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: diegesis --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/diegesis-neoforge-1.21.1-1.0.0-beta.18.jar
+	Failure message: Mod diegesis requires neoforge 21.1.253 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 1.0.0-beta.18
+	Mod issues URL: https://github.com/Pocky-l/diegesis/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_anuncios --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-anuncios-1.21.1-0.5.0.jar
+	Failure message: Mod mochos_anuncios requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.5.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_recursos --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-recursos-1.21.1-0.1.0.jar
+	Failure message: Mod mochos_recursos requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.1.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_tareas --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-tareas-1.21.1-0.2.0.jar
+	Failure message: Mod mochos_tareas requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.2.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_acciones --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-acciones-1.21.1-0.4.0.jar
+	Failure message: Mod mochos_acciones requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.4.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: curios --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/curios-neoforge-9.6.0+1.21.1.jar
+	Failure message: Mod curios requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 9.6.0+1.21.1
+	Mod issues URL: https://github.com/TheIllusiveC4/Curios/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_npcs --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-npcs-1.21.1-0.9.0.jar
+	Failure message: Mod mochos_npcs requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.9.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_constructor --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-constructor-1.21.1-0.1.0.jar
+	Failure message: Mod mochos_constructor requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.1.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_forja --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-forja-1.21.1-0.5.0.jar
+	Failure message: Mod mochos_forja requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.5.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_tiempo --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-tiempo-1.21.1-0.2.0.jar
+	Failure message: Mod mochos_tiempo requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.2.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: almanac --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/almanac-neoforge-1.21.1-1.26.11.1.jar
+	Failure message: Mod almanac requires neoforge 21.1.262 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 1.26.11.1
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: handson_delight --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/handson_delight-neoforge-1.21.1-1.7.1.jar
+	Failure message: Mod handson_delight requires neoforge 21.1.253 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 1.7.1
+	Mod issues URL: https://github.com/Pocky-l/handson-delight/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_permisos --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-permisos-1.21.1-0.1.0.jar
+	Failure message: Mod mochos_permisos requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.1.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: letmedespawn --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/letmedespawn-neoforge-1.21.1-1.26.11.1.jar
+	Failure message: Mod letmedespawn requires neoforge 21.1.262 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 1.26.11.1
+	Mod issues URL: https://github.com/frikinjay/let-me-despawn/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: mochos_esenciales --
+Details:
+	Mod file: /workspaces/MBand/servidor_minecraft/mods/mochos-esenciales-1.21.1-0.29.0.jar
+	Failure message: Mod mochos_esenciales requires neoforge 21.1.265 or above
+		Currently, neoforge is 21.1.249
+		
+	Mod version: 0.29.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Linux (amd64) version 6.8.0-1070-azure
+	Java Version: 21.0.13.0.3, Ubuntu
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Ubuntu
+	Memory: 1678160096 bytes (1600 MiB) / 2147483648 bytes (2048 MiB) up to 15032385536 bytes (14336 MiB)
+	CPUs: 4
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD EPYC 7763 64-Core Processor
+	Identifier: AuthenticAMD Family 25 Model 1 Stepping 1
+	Microarchitecture: Zen 3
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 2
+	Number of logical CPUs: 4
+	Graphics card #0 name: unknown
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 7996.78
+	Virtual memory used (MiB): 4911.73
+	Swap memory total (MiB): 0.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 110638.80, total: 120377.56
+	Space in storage for workdir (MiB): available: 15707.69, total: 32077.81
+	JVM Flags: 2 total; -Xms2G -Xmx14G
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeserver
+	ModLauncher services: 
+		sponge-mixin-0.15.2+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.44.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.44.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.44.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		kotlinforforge@5.13.0
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		server-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: NOSIGNATURE
+		neoforge-21.1.249-universal.jar                   |NeoForge                      |neoforge                      |21.1.249            |Manifest: NOSIGNATURE

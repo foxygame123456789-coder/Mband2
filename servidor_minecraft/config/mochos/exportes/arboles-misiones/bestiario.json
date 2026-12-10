@@ -1,0 +1,744 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "bestiario",
+      "title": "Bestiario",
+      "description": "Conoce a todas las criaturas del juego: basta con verlas de cerca (a 16 bloques o menos).",
+      "icon": "minecraft:spider_eye",
+      "color": "#C8743C"
+    }
+  ],
+  "quests": [
+    {
+      "id": "bes_granja",
+      "chapter": "bestiario",
+      "title": "La granja",
+      "description": "Los animales de toda la vida. Las mulas nacen de un caballo y un burro.",
+      "icon": "minecraft:wheat",
+      "x": 1,
+      "y": 0,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:cow",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:pig",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:sheep",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:chicken",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:horse",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:donkey",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:mule",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:rabbit",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:goat",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:llama",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "bes_bosque",
+      "chapter": "bestiario",
+      "title": "Bosques y praderas",
+      "description": "Los zorros salen de noche, los pandas viven entre bambúes y los armadillos en la sabana.",
+      "icon": "minecraft:sweet_berries",
+      "x": 2,
+      "y": 0,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:wolf",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:fox",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:cat",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:ocelot",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:bee",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:panda",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:parrot",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:armadillo",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:bat",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 270
+        },
+        {
+          "type": "xp",
+          "count": 135
+        }
+      ]
+    },
+    {
+      "id": "bes_agua",
+      "chapter": "bestiario",
+      "title": "Ríos y mares",
+      "description": "Los ajolotes viven en las cuevas frondosas; las ranas y sus renacuajos, en pantanos.",
+      "icon": "minecraft:tropical_fish_bucket",
+      "x": 3,
+      "y": 0,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:cod",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:salmon",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:tropical_fish",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:pufferfish",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:squid",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:glow_squid",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:dolphin",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:turtle",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:axolotl",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:frog",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:tadpole",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 330
+        },
+        {
+          "type": "xp",
+          "count": 165
+        }
+      ]
+    },
+    {
+      "id": "bes_viajeros",
+      "chapter": "bestiario",
+      "title": "Gente y viajeros",
+      "description": "Aldeanos, el comerciante errante y sus llamas, gólems y los allays (en puestos de saqueadores).",
+      "icon": "minecraft:emerald",
+      "x": 1,
+      "y": 1,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:villager",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:wandering_trader",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:trader_llama",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:iron_golem",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:snow_golem",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:allay",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 180
+        },
+        {
+          "type": "xp",
+          "count": 90
+        }
+      ]
+    },
+    {
+      "id": "bes_raros",
+      "chapter": "bestiario",
+      "title": "Lugares lejanos",
+      "description": "Osos polares en el hielo, champiñacas en su isla, camellos en desiertos con aldea, caballos esqueleto en las tormentas... y el sniffer, que nace de un huevo de las ruinas cálidas.",
+      "icon": "minecraft:mushroom_stem",
+      "x": 2,
+      "y": 1,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:polar_bear",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:mooshroom",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:camel",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:skeleton_horse",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:sniffer",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 150
+        },
+        {
+          "type": "xp",
+          "count": 75
+        }
+      ]
+    },
+    {
+      "id": "bes_noche",
+      "chapter": "bestiario",
+      "title": "Criaturas de la noche",
+      "description": "Lo que sale de noche y en las cuevas. Los fantasmas aparecen si no duermes en 3 días.",
+      "icon": "minecraft:rotten_flesh",
+      "x": 1,
+      "y": 2,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:zombie",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:skeleton",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:spider",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:creeper",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:enderman",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:witch",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:slime",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:phantom",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:zombie_villager",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:cave_spider",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:silverfish",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 330
+        },
+        {
+          "type": "xp",
+          "count": 165
+        }
+      ]
+    },
+    {
+      "id": "bes_bioma",
+      "chapter": "bestiario",
+      "title": "Variantes del clima",
+      "description": "Momias en el desierto, ahogados en el agua, los bogged de los pantanos y las breezes de las cámaras.",
+      "icon": "minecraft:sand",
+      "x": 2,
+      "y": 2,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:husk",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:stray",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:drowned",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:bogged",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:guardian",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:breeze",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 180
+        },
+        {
+          "type": "xp",
+          "count": 90
+        }
+      ]
+    },
+    {
+      "id": "bes_illagers",
+      "chapter": "bestiario",
+      "title": "Los illagers",
+      "description": "Patrullas, asaltos y la mansión del bosque.",
+      "icon": "minecraft:crossbow",
+      "x": 3,
+      "y": 2,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:pillager",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:vindicator",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:evoker",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:vex",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:ravager",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 150
+        },
+        {
+          "type": "xp",
+          "count": 75
+        }
+      ]
+    },
+    {
+      "id": "bes_nether",
+      "chapter": "bestiario",
+      "title": "Criaturas del Nether",
+      "description": "Lleva oro puesto para que los piglins no te ataquen.",
+      "icon": "minecraft:blaze_rod",
+      "x": 1,
+      "y": 3,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:blaze",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:ghast",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:magma_cube",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:piglin",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:piglin_brute",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:hoglin",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:zoglin",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:zombified_piglin",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:wither_skeleton",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:strider",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 300
+        },
+        {
+          "type": "xp",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "bes_end",
+      "chapter": "bestiario",
+      "title": "Criaturas del End",
+      "description": "Los shulkers viven en las ciudades del End.",
+      "icon": "minecraft:chorus_fruit",
+      "x": 2,
+      "y": 3,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:endermite",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:shulker",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:ender_dragon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 90
+        },
+        {
+          "type": "xp",
+          "count": 45
+        }
+      ]
+    },
+    {
+      "id": "bes_temibles",
+      "chapter": "bestiario",
+      "title": "Los más temibles",
+      "description": "Mira, pero desde lejos: el guardián anciano, el Wither y el Warden.",
+      "icon": "minecraft:sculk_shrieker",
+      "x": 3,
+      "y": 3,
+      "requires": [
+        "bes_libreta"
+      ],
+      "objectives": [
+        {
+          "type": "encounter",
+          "target": "minecraft:elder_guardian",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:wither",
+          "count": 1
+        },
+        {
+          "type": "encounter",
+          "target": "minecraft:warden",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "money",
+          "count": 90
+        },
+        {
+          "type": "xp",
+          "count": 45
+        }
+      ]
+    },
+    {
+      "id": "bes_libreta",
+      "chapter": "bestiario",
+      "title": "La libreta del naturalista",
+      "description": "Apunta cada criatura que veas. Este capítulo se completa mirando: no hace falta pelear.",
+      "icon": "minecraft:writable_book",
+      "x": 0,
+      "y": 1,
+      "objectives": [
+        {
+          "type": "item",
+          "target": "minecraft:writable_book",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:spyglass",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "bes_naturalista",
+      "chapter": "bestiario",
+      "title": "Naturalista",
+      "description": "Has visto a todas las criaturas del juego.",
+      "icon": "minecraft:spyglass",
+      "x": 4,
+      "y": 2,
+      "requires": [
+        "bes_granja",
+        "bes_bosque",
+        "bes_agua",
+        "bes_viajeros",
+        "bes_raros",
+        "bes_noche",
+        "bes_bioma",
+        "bes_illagers",
+        "bes_nether",
+        "bes_end",
+        "bes_temibles"
+      ],
+      "objectives": [
+        {
+          "type": "check",
+          "count": 1,
+          "label": "Revisa tu bestiario completo"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "target": "minecraft:emerald_block",
+          "count": 3
+        },
+        {
+          "type": "money",
+          "count": 2500
+        },
+        {
+          "type": "xp",
+          "count": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "comun",
+  "nombre": "Cofre común",
+  "modo": "llave",
+  "aspecto": "block:minecraft:chest",
+  "aspectoAbierto": "",
+  "escala": 1.0,
+  "llave": {
+    "objeto": "mochos_botines:llave",
+    "nombre": "&fLlave común",
+    "descripcion": [
+      "&7Abre un &fCofre común&7."
+    ],
+    "color": "D8D8D8",
+    "brillo": true,
+    "modelo": 0,
+    "enInventario": true
+  },
+  "vistaPrevia": true,
+  "premios": [
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:bread",
+        "count": 16
+      },
+      "peso": 30,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:torch",
+        "count": 32
+      },
+      "peso": 30,
+      "rareza": "comun"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:iron_ingot",
+        "count": 8
+      },
+      "peso": 20,
+      "rareza": "poco_comun"
+    },
+    {
+      "tipo": "dinero",
+      "cantidad": 25,
+      "peso": 20,
+      "rareza": "poco_comun"
+    },
+    {
+      "tipo": "xp",
+      "cantidad": 5,
+      "peso": 12,
+      "rareza": "raro"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:diamond",
+        "count": 2
+      },
+      "peso": 5,
+      "rareza": "epico"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": {
+        "id": "minecraft:enchanted_golden_apple",
+        "count": 1
+      },
+      "peso": 1,
+      "rareza": "legendario"
+    }
+  ],
+  "tiradas": 1,
+  "repetir": false,
+  "animacion": "ruleta",
+  "espera": 2,
+  "particulas": "minecraft:end_rod",
+  "particulasPremio": "minecraft:totem_of_undying",
+  "anuncio": "&6{player} &7sacó &e{premio} &7de un &f{cofre}&7!",
+  "anuncioDesde": "raro",
+  "titulo": [
+    "&f&lCofre común"
+  ],
+  "alturaTitulo": 0.35,
+  "escalaTitulo": 1.0
+}
